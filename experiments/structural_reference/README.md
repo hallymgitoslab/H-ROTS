@@ -86,3 +86,11 @@ Recorded server run association_results_20261130_165929 (header_association_metr
 | Exact coordinate-set match (micro) | 18.17% | 60.67% |
 
 HiTab is not independently annotated ground truth. FP means extra coordinates relative to that reference, not necessarily incorrect semantic relations. No baseline association F1 is evaluated. Recorded aggregate metrics come from the server log; full cell-level association details remain on the experiment server. Exact evaluator SHA-256: 702e1a4d57b12bb96dc72a0fecf421ab307e1882a064eb295d5dea71790012d8.
+
+## License
+
+The original H-ROTS software and original project documentation are licensed under the [Apache License 2.0](../../LICENSE) (SPDX: Apache-2.0). Third-party datasets, source tables, materials, and dependencies retain their original licenses and applicable use and redistribution conditions. This license does not grant additional rights to those materials. See [dataset/README.md](../../dataset/README.md) for source-data rights.
+
+## Acknowledgments (지원 및 사사)
+
+본 과제(결과물)는 2026년도 교육부 및 강원특별자치도의 재원으로 강원앵커센터의 지원을 받아 수행된 지역성장 인재양성체계(앵커) 글로컬대학 30의 결과입니다.(2026-ANCHOR-10-009)

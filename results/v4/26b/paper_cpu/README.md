@@ -22,3 +22,11 @@ This private research snapshot records the CPU experiment and integrated statist
 The source archives and some unexposed individual members (including all 600 serialization/hash rows and original baseline table-count files) are retained separately, not committed by this transfer. The GitHub connector accepts text, and binary archive transfer is unavailable. The 194 MiB paper_analysis.tar.gz is not duplicated here. The downloaded HROTS_CPU_final_analysis.zip includes the full integrated analysis and analysis scripts. Original archives are required to independently repeat all source-level checks. Historical semantic judgments are single-LLM verdicts, not independent human validation. Roundtrip guarantees apply to parsed records, not lossless preservation of the original HTML. Multiheader classification is a source-HTML proxy. Results are conditional on the evaluated tables and do not establish held-out generalization. Keep this private pending verification of upstream source-data rights.
 
 For original audit code, see paper/ (PR #24). To reproduce the integrated analyses from the full research archive, use bootstrap/bootstrap.py and merge_paper_cpu.py in HROTS_CPU_final_analysis.zip. Do not use summary results as substitutes for raw evaluation inputs.
+
+## License
+
+The original H-ROTS software and original project documentation are licensed under the [Apache License 2.0](../../../../LICENSE) (SPDX: Apache-2.0). Third-party datasets, source tables, materials, and dependencies retain their original licenses and applicable use and redistribution conditions. This license does not grant additional rights to those materials. See [dataset/README.md](../../../../dataset/README.md) for source-data rights.
+
+## Acknowledgments (지원 및 사사)
+
+본 과제(결과물)는 2026년도 교육부 및 강원특별자치도의 재원으로 강원앵커센터의 지원을 받아 수행된 지역성장 인재양성체계(앵커) 글로컬대학 30의 결과입니다.(2026-ANCHOR-10-009)

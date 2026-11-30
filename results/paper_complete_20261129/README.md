@@ -37,3 +37,11 @@ unzip cpu_and_original_summaries.zip -d source_evidence
 
 ## Remaining limitations
 The original compressed source archives, full retrieval contexts/chunks, logs, and all unselected per-response fields are not included. Preserve the original files separately; the source-member hashes make later verification possible. Private blind-review keys were intentionally not published in this PR. No semantic scores are inferred from EM/Numeric. The original uploads lack complete combined 26B/31B semantic adjudication, newly judged GPU triples, final semantic bootstrap and Holm correction outputs; existing branch-level semantic reports and 26B/31B embedding verdicts are retained exactly. The source artifacts do not demonstrate independent human validation. Do not treat this commit as a complete reproduction archive.
+
+## License
+
+The original H-ROTS software and original project documentation are licensed under the [Apache License 2.0](../../LICENSE) (SPDX: Apache-2.0). Third-party datasets, source tables, materials, and dependencies retain their original licenses and applicable use and redistribution conditions. This license does not grant additional rights to those materials. See [dataset/README.md](../../dataset/README.md) for source-data rights.
+
+## Acknowledgments (지원 및 사사)
+
+본 과제(결과물)는 2026년도 교육부 및 강원특별자치도의 재원으로 강원앵커센터의 지원을 받아 수행된 지역성장 인재양성체계(앵커) 글로컬대학 30의 결과입니다.(2026-ANCHOR-10-009)

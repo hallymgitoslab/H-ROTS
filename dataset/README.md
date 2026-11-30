@@ -45,3 +45,11 @@ For full reproduction, record the actual evaluator commit, dependency and model 
 * HiTab: Zhoujun Cheng et al., *HiTab: A Hierarchical Table Dataset for Question Answering and Natural Language Generation* (ACL 2022), [upstream repository](https://github.com/microsoft/HiTab), [Computational Use of Data Agreement v1.0](https://github.com/microsoft/HiTab/blob/main/LICENSE). Source collections include Statistics Canada, NSF and Wikipedia/ToTTo. HiTab data may be used and redistributed only in accordance with the C-UDA, including downstream terms and preservation of all received attribution. See upstream license sections 2 and 3.
 
 The source-data rights are separate from the repository's software license. This snapshot is staged for private research reproducibility, not an unconditional public release. Before public redistribution, verify all upstream attribution, source-specific rights and the mechanism for binding recipients to C-UDA terms. No additional rights to third-party source material are asserted.
+
+## License
+
+The original H-ROTS software and original project documentation are licensed under the [Apache License 2.0](../LICENSE) (SPDX: Apache-2.0). Third-party datasets, source tables, materials, and dependencies retain their original licenses and applicable use and redistribution conditions. This license does not grant additional rights to those materials. See [dataset/README.md](../dataset/README.md) for source-data rights.
+
+## Acknowledgments (지원 및 사사)
+
+본 과제(결과물)는 2026년도 교육부 및 강원특별자치도의 재원으로 강원앵커센터의 지원을 받아 수행된 지역성장 인재양성체계(앵커) 글로컬대학 30의 결과입니다.(2026-ANCHOR-10-009)

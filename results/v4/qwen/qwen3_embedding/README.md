@@ -28,3 +28,11 @@ python reproduce.py '/path/to/paper_embedding_results.tar(1).gz' --output qa_res
 ```
 
 The full scored QA CSV and new unique verdict CSV with review reasons are delivered separately in the local result ZIP. They are not duplicated as plain text in this commit. The complete per-unique label index is committed, not just aggregates. Keep private pending source data rights review. Parser, original experiment outputs, and paper unchanged.
+
+## License
+
+The original H-ROTS software and original project documentation are licensed under the [Apache License 2.0](../../../../LICENSE) (SPDX: Apache-2.0). Third-party datasets, source tables, materials, and dependencies retain their original licenses and applicable use and redistribution conditions. This license does not grant additional rights to those materials. See [dataset/README.md](../../../../dataset/README.md) for source-data rights.
+
+## Acknowledgments (지원 및 사사)
+
+본 과제(결과물)는 2026년도 교육부 및 강원특별자치도의 재원으로 강원앵커센터의 지원을 받아 수행된 지역성장 인재양성체계(앵커) 글로컬대학 30의 결과입니다.(2026-ANCHOR-10-009)

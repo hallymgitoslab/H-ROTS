@@ -28,3 +28,11 @@ sha256sum qa_rescored.csv
 Expected SHA-256: 8681b0deef8513466483ead71e89e898353685290e7dbdd0085c226eff8341c3 (7,241,812 bytes; 8,915 records excluding header). Each uploaded data blob was verified against its local source Git blob SHA. The original binary archives and full retrieval contexts are retained separately, not included in this PR. Source archive SHA-256: a6732c27614bee24841ac00d82670c85990d2166e222cb1e5bb4f5c8fabe2e16. Semantic ZIP SHA-256: 4d43b0a163f0b8bff14a1c444a1894f9037385be8c1468debb2410db898e8496.
 
 The embedding revision is 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3. The full cross-model experiment is still in progress; 31B and Qwen generator results are not included. Final cross-model context equality remains to be verified. Keep this private pending source-data rights review. No changes to experiment code or previous results.
+
+## License
+
+The original H-ROTS software and original project documentation are licensed under the [Apache License 2.0](../../../../LICENSE) (SPDX: Apache-2.0). Third-party datasets, source tables, materials, and dependencies retain their original licenses and applicable use and redistribution conditions. This license does not grant additional rights to those materials. See [dataset/README.md](../../../../dataset/README.md) for source-data rights.
+
+## Acknowledgments (지원 및 사사)
+
+본 과제(결과물)는 2026년도 교육부 및 강원특별자치도의 재원으로 강원앵커센터의 지원을 받아 수행된 지역성장 인재양성체계(앵커) 글로컬대학 30의 결과입니다.(2026-ANCHOR-10-009)

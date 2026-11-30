@@ -29,3 +29,11 @@ Source archive `paper_embedding_31b_results.tar.gz` SHA-256: `680f69ad892e35c640
 Analysis archive `HROTS_embedding_31b_semantic_results.zip` SHA-256: `be61d0c1752ce78ba74c0f574d9ccebe4f21439811b07301a8466cf98f2cc7c6`.
 
 Binary archives and full retrieval context payloads are not committed here. The scored QA includes context hashes and judgment provenance. See README.txt, config.json, embedding_manifest.json and verification.json for the original analysis metadata.
+
+## License
+
+The original H-ROTS software and original project documentation are licensed under the [Apache License 2.0](../../../../LICENSE) (SPDX: Apache-2.0). Third-party datasets, source tables, materials, and dependencies retain their original licenses and applicable use and redistribution conditions. This license does not grant additional rights to those materials. See [dataset/README.md](../../../../dataset/README.md) for source-data rights.
+
+## Acknowledgments (지원 및 사사)
+
+본 과제(결과물)는 2026년도 교육부 및 강원특별자치도의 재원으로 강원앵커센터의 지원을 받아 수행된 지역성장 인재양성체계(앵커) 글로컬대학 30의 결과입니다.(2026-ANCHOR-10-009)
