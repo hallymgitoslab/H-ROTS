@@ -1,0 +1,10 @@
+{
+  "rows": 7132,
+  "missing_geometry": [],
+  "missing_model": 0,
+  "missing_semantic": 7132,
+  "inputs": [
+    "auto=paper/rs/v4_link/qa_26b.jsonl"
+  ],
+  "model_filter": "26b"
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "staff",
+    "category": "simple",
+    "title": "직원 정보",
+    "html": "<table><thead><tr><th>이름</th><th>나이</th></tr></thead><tbody><tr><td>홍길동</td><td>25</td></tr><tr><td>김철수</td><td>30</td></tr></tbody></table>",
+    "gold_triples": [
+      {
+        "path": [
+          "이름"
+        ],
+        "value": "홍길동"
+      },
+      {
+        "path": [
+          "나이"
+        ],
+        "value": "25"
+      },
+      {
+        "path": [
+          "이름"
+        ],
+        "value": "김철수"
+      },
+      {
+        "path": [
+          "나이"
+        ],
+        "value": "30"
+      }
+    ],
+    "qas": [
+      {
+        "question": "직원 정보에서 홍길동의 나이는?",
+        "answer": "25"
+      },
+      {
+        "question": "직원 정보에 있는 김철수의 나이는?",
+        "answer": "30"
+      }
+    ]
+  },
+  {
+    "id": "sales",
+    "category": "two_axis_headers",
+    "title": "분기별 실적",
+    "html": "<table><tr><th></th><th>Q1</th><th>Q2</th></tr><tr><th>매출</th><td>100</td><td>120</td></tr><tr><th>영업이익</th><td>30</td><td>40</td></tr></table>",
+    "gold_triples": [
+      {
+        "path": [
+          "매출",
+          "Q1"
+        ],
+        "value": "100"
+      },
+      {
+        "path": [
+          "매출",
+          "Q2"
+        ],
+        "value": "120"
+      },
+      {
+        "path": [
+          "영업이익",
+          "Q1"
+        ],
+        "value": "30"
+      },
+      {
+        "path": [
+          "영업이익",
+          "Q2"
+        ],
+        "value": "40"
+      }
+    ],
+    "qas": [
+      {
+        "question": "분기별 실적 표에서 매출의 Q2 값은?",
+        "answer": "120"
+      },
+      {
+        "question": "분기별 실적 표에서 영업이익 Q1 값은?",
+        "answer": "30"
+      }
+    ]
+  },
+  {
+    "id": "hierarchy",
+    "category": "multi_level",
+    "title": "2026년 실적",
+    "html": "<table><thead><tr><th rowspan=\"2\"></th><th colspan=\"2\">2026년</th></tr><tr><th>Q1</th><th>Q2</th></tr></thead><tbody><tr><th>매출</th><td>100</td><td>120</td></tr><tr><th>이익</th><td>30</td><td>40</td></tr></tbody></table>",
+    "gold_triples": [
+      {
+        "path": [
+          "매출",
+          "2026년",
+          "Q1"
+        ],
+        "value": "100"
+      },
+      {
+        "path": [
+          "매출",
+          "2026년",
+          "Q2"
+        ],
+        "value": "120"
+      },
+      {
+        "path": [
+          "이익",
+          "2026년",
+          "Q1"
+        ],
+        "value": "30"
+      },
+      {
+        "path": [
+          "이익",
+          "2026년",
+          "Q2"
+        ],
+        "value": "40"
+      }
+    ],
+    "qas": [
+      {
+        "question": "2026년 실적 표의 매출 Q1은?",
+        "answer": "100"
+      },
+      {
+        "question": "2026년 실적 표의 이익 Q2는?",
+        "answer": "40"
+      }
+    ]
+  },
+  {
+    "id": "dynamic",
+    "category": "dynamic_schema",
+    "title": "반기별 변경 지표",
+    "html": "<table><thead><tr><th>항목</th><th>Q1</th><th>Q2</th></tr></thead><tbody><tr><td colspan=\"3\">상반기</td></tr><tr><td>매출</td><td>101</td><td>121</td></tr><tr><th>항목</th><th>Q3</th><th>Q4</th></tr><tr><td>영업이익</td><td>31</td><td>41</td></tr></tbody></table>",
+    "qas": [
+      {
+        "question": "반기별 변경 지표에서 영업이익 Q4 값은?",
+        "answer": "41"
+      }
+    ]
+  }
+]

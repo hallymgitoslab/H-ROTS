@@ -1,0 +1,50 @@
+name: Table token benchmark
+
+on:
+  pull_request:
+    paths:
+      - "experiments/**"
+      - "tests/**"
+      - "html_table.py"
+      - ".github/workflows/table-token-benchmark.yml"
+  push:
+    branches: [main]
+    paths:
+      - "experiments/**"
+      - "tests/**"
+      - "html_table.py"
+      - ".github/workflows/table-token-benchmark.yml"
+
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install benchmark dependencies
+        run: python -m pip install beautifulsoup4 fastapi "tiktoken>=0.7,<1" "pandas==2.3.3" lxml tabulate jinja2 openpyxl "table2rules==0.6.4" "ltem-core==0.1.1" "langchain-community==0.4.2"
+      - name: Check out original TableProvider
+        run: |
+          git clone --no-checkout https://github.com/microsoft/TableProvider.git "$RUNNER_TEMP/TableProvider"
+          git -C "$RUNNER_TEMP/TableProvider" checkout --detach 8cf2329208b8299875944ce2934ec69dd85a668a
+          echo "TABLEPROVIDER_ROOT=$RUNNER_TEMP/TableProvider" >> "$GITHUB_ENV"
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -p "test_*.py"
+      - name: Compare Markdown and Full-Path token counts
+        run: python experiments/compare_markdown_tokens.py --out-dir benchmark_results
+      - name: Evaluate triple F1 and tokens (QA explicitly skipped in CI)
+        run: python experiments/evaluate_tables.py --qa-mode skip --out-dir combined_results
+      - name: Upload all-in-one experiment outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: combined-table-evaluation-results
+          path: combined_results/
+      - name: Upload comparison outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: markdown-vs-fullpath-token-results
+          path: benchmark_results/

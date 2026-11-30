@@ -1,0 +1,9 @@
+{
+  "variant": "no_td_inference",
+  "tables": 300,
+  "errors": 0,
+  "empty": 0,
+  "fullpath_changed": 97,
+  "compact_changed": 97,
+  "roundtrip_pass": 300
+}

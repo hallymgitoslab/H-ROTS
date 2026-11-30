@@ -1,0 +1,18 @@
+{
+  "model": "Qwen/Qwen3-Embedding-0.6B",
+  "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "snapshot": "/home/yuko/.cache/huggingface/hub/models--Qwen--Qwen3-Embedding-0.6B/snapshots/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "dimension": 1024,
+  "query_prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery: ",
+  "document_prefix": "",
+  "dtype": "float32",
+  "max_input_tokens": 8192,
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.24.1",
+    "sentence-transformers": "6.3.0",
+    "huggingface-hub": "2.4.0",
+    "numpy": "2.5.5"
+  },
+  "extension_sha256": "2141e6f31adad964b0fbeda154be098d3222c5d46d9b097925c4b56bf02ba2aa"
+}

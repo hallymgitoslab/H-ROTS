@@ -1,0 +1,22 @@
+{
+  "bootstrap/accuracy_bootstrap.csv": "285f8616c731e345aba35c5ef49b81105c3d1ac7",
+  "bootstrap/paired_bootstrap.csv": "cfd37450c44f0e72866a53e3409eacd99170eeef",
+  "analysis/ablation_target_coverage.csv": "e8d76661001d70f924f40a9704c3838e207d7e85",
+  "analysis/branch_accuracy_all_methods.csv": "6060e31121d0d97f16c178e7a71221ddf5067474",
+  "analysis/events.csv": "cf455ef39635a804ba1d3e84735228973e1b56b6",
+  "analysis/fallback_accuracy_all_methods.csv": "c1d51e92b639f647e6ee4233a323ed9aad6442f0",
+  "analysis/multiheader_accuracy_all_methods.csv": "8861b9103c02e5997c5ed4e2fad376f6baa010cd",
+  "analysis/no_schema_refresh_affected_tables.csv": "5ed006e493a1ca2cf581c132eba0cafef2324617",
+  "analysis/no_td_inference_affected_tables.csv": "339182252e4bb409ea822beae22914b93deed460",
+  "analysis/performance.csv": "4726fb4c79e49956018754346ff5b24abbad4c0b",
+  "analysis/proposed_qa_with_structure.csv": "db4e37e741091d36bec36ef8beab078f9e060df6",
+  "cpu/intrinsic/summary.json": "6e7cf120647679b4a8a00833923264ea452d51e4",
+  "cpu/v4_link/summary.json": "4b6ec0675c00b771a208b1ccb7f214ae54bc136a",
+  "cpu/qa_stats/coverage.json": "3d108138894a2ac7a2a10cb1138911cfa4fba3c6",
+  "cpu/ablation_preflight/no_td_inference.json": "e4799a9deadb568e391736219ea59fb814b5929e",
+  "cpu/ablation_preflight/no_schema_refresh.json": "1c348e6883b73e26c407daa683541d81e40588af",
+  "cpu/human_review_pending/sample_manifest.json": "f292f6ce8c39fa0b3ae2407a65aa9937a37b42bc",
+  "cpu/intrinsic/branches.csv": "c1c90755a67f9195336cfb32efc63964175d83b1",
+  "analysis/verification.json": "ecdef50875b390a1ecda2e66bfa287c099a00673",
+  "bootstrap/metadata.json": "386970ff2e39f6d9dd2c4d61a1bc7f50672331b6"
+}

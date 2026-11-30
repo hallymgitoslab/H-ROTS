@@ -1,0 +1,17 @@
+{
+  "source_sha256": "97774ec335a6569d66b20da7f9527d83050d281791f31194f565d9ed57ddd670",
+  "rows": 7132,
+  "table_rows": 4927,
+  "condition_rows": 9854,
+  "complete_methods": 23,
+  "partial_methods": 1,
+  "bootstrap_replicates": 10000,
+  "seed": 42,
+  "bootstrap_unit": "table; stratified by dataset; both retrievers kept together in combined scope",
+  "paired_scope": "equal table IDs and per-table response counts verified, individual baseline QA identity not independently verified from aggregate archive",
+  "blind_pool": 2229,
+  "blind_sample": 150,
+  "blind_key_status": "reconstructed with same triple hashing and seed; compare all hashes/IDs with server private_key.csv before use",
+  "semantic_scope": "historical LLM verdicts, not independent human labels",
+  "intervals": "pointwise percentile 95%; no multiple comparison adjustment; conditional on evaluated tables, not held-out generalization"
+}

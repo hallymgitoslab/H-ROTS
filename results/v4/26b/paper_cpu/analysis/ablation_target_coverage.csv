@@ -1,0 +1,3 @@
+variant,changed_tables,changed_eval_target_tables,unique_target_questions,original_proposed_responses
+no_schema_refresh,3,3,28,112
+no_td_inference,97,21,33,132

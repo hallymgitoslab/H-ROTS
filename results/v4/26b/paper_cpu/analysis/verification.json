@@ -1,0 +1,15 @@
+{
+  "matched_raw_qa": 7132,
+  "raw_qa_mismatches": 0,
+  "unique_triples": 2229,
+  "blind_sample_hashes_matched": 150,
+  "human_labels_present": 0,
+  "serialization_matches": 600,
+  "roundtrip_pass": 300,
+  "all_method_responses": 83924,
+  "methods": 24,
+  "evaluation_tables": 209,
+  "source_cpu_sha256": "e1ebf07031b035b811eb4390a9acb430b3da3a00795a9937e668fb0c2aa12d7c",
+  "source_evaluation_sha256": "97774ec335a6569d66b20da7f9527d83050d281791f31194f565d9ed57ddd670",
+  "scope": "Recorded single-LLM semantic judgments, not independent validation. Multiheader is source HTML proxy; branch is H-ROTS accepted outer route. Baseline subgroup counts are table aggregates, not per-question audit. Ablation affected targets do not bound retrieval corpus effects."
+}

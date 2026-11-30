@@ -1,0 +1,69 @@
+{
+  "parser": "/home/yuko/tables/table_Preprocessor/html_table.py",
+  "parser_sha256": "84d5e83d82e4d5b0261f234b653a9c106b796f89d77feb9ebad012bc0c8a128f",
+  "datasets": [
+    "wtq=dataset/wtq.json",
+    "hitab=dataset/hitab.json",
+    "realhitbench=dataset/realhitbench.json"
+  ],
+  "stored_sources": [],
+  "tables": 300,
+  "expected_tables": 300,
+  "roundtrip_pass": 300,
+  "empty": 0,
+  "errors": 0,
+  "hash_status": {
+    "fullpath": {
+      "missing": 300
+    },
+    "compact": {
+      "missing": 300
+    }
+  },
+  "extra_stored": 0,
+  "examples_found": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+  ],
+  "token_encoding": "o200k_base",
+  "header_definition": "max(explicit THEAD rows, leading all-TH rows)>1; proxy, not gold",
+  "memory_definition": "tracemalloc Python allocations only",
+  "fallback_tables": 13,
+  "fallback_ratio": 0.043333333333333335,
+  "reproduction_verified": false,
+  "paper_examples_match": {
+    "A": {
+      "fullpath": true,
+      "compact": true
+    },
+    "B": {
+      "fullpath": true,
+      "compact": true
+    },
+    "C": {
+      "fullpath": true,
+      "compact": true
+    },
+    "F": {
+      "fullpath": true,
+      "compact": true
+    },
+    "D": {
+      "fullpath": true,
+      "compact": true
+    },
+    "E": {
+      "fullpath": true,
+      "compact": true
+    },
+    "G": {
+      "fullpath": true,
+      "compact": true
+    }
+  }
+}

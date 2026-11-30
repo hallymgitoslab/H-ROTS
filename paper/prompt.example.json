@@ -1,0 +1,5 @@
+{
+  "system": "Answer the question using only the supplied table context. Perform calculations when necessary. Return only the shortest answer, without explanation. If the answer cannot be determined, return UNKNOWN.",
+  "user_template": "Table context:\n{context}\n\nQuestion: {question}",
+  "generation": {"temperature": 0}
+}

@@ -1,0 +1,10 @@
+branch,tables
+inferred_th_header,90
+mixed_matrix,5
+td_matrix,87
+explicit_thead,103
+td_legacy_fallback,5
+td_report,2
+td_offset_fallback,1
+td_typed_fallback,5
+td_spanned_fallback,2

@@ -1,0 +1,15 @@
+{
+  "datasets": {
+    "wtq": "dataset/wtq.json",
+    "hitab": "dataset/hitab.json",
+    "realhitbench": "REPLACE_WITH_FROZEN_REALHITBENCH_JSON"
+  },
+  "serializations": [],
+  "qa": [],
+  "expected_tables": 300,
+  "encoding": "o200k_base",
+  "model_filter": "26b",
+  "bootstrap": 2000,
+  "repeats": 3,
+  "human_sample": 150
+}

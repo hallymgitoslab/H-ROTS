@@ -1,0 +1,12 @@
+{
+  "312_totto35881-3": {
+    "expected_top_header_rows": 3,
+    "top_header_rows": 2,
+    "reason": "Reconstructed HTML inspection: the third row is a club/season statistics record; the first two rows define the column hierarchy."
+  },
+  "342_totto38911-1": {
+    "expected_top_header_rows": 3,
+    "top_header_rows": 2,
+    "reason": "Reconstructed HTML inspection: the third row is a year/games statistics record; the first two rows define the rushing/receiving column hierarchy."
+  }
+}

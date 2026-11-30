@@ -1,0 +1,16 @@
+dataset,method,n,semantic_correct,exact_correct,numeric_correct,semantic_micro_pct
+hitab,ltem_official,919,753,732,736,81.93688792165398
+hitab,pandas_csv,919,769,613,750,83.67791077257888
+hitab,proposed_compact,919,831,812,813,90.42437431991294
+hitab,proposed_fullpath,919,836,821,824,90.96844396082699
+hitab,table2rules_official,919,743,727,731,80.8487486398259
+realhitbench,ltem_official,34,20,15,16,58.8235294117647
+realhitbench,pandas_csv,34,22,16,19,64.70588235294117
+realhitbench,proposed_compact,34,27,23,25,79.41176470588235
+realhitbench,proposed_fullpath,34,21,18,20,61.76470588235294
+realhitbench,table2rules_official,34,20,15,17,58.8235294117647
+wtq,ltem_official,830,698,601,601,84.09638554216868
+wtq,pandas_csv,830,713,569,628,85.90361445783132
+wtq,proposed_compact,830,746,658,658,89.87951807228916
+wtq,proposed_fullpath,830,750,662,662,90.36144578313252
+wtq,table2rules_official,830,717,643,643,86.3855421686747

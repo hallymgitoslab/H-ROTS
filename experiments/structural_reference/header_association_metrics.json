@@ -1,0 +1,135 @@
+{
+  "parser_sha256": "84d5e83d82e4d5b0261f234b653a9c106b796f89d77feb9ebad012bc0c8a128f",
+  "dataset_sha256": "204b0d0c2d33a1a62ecf7aa1dd46edd229b42a329f1ba86eb96d368d7c312f6e",
+  "prior_mapped_cells": 10520,
+  "prior_eligible_cells": 11072,
+  "trace_coverage_of_prior_mapped": 1,
+  "resolved_coverage_of_prior_mapped": 1,
+  "diagnostics": {
+    "previous_mapped_cells": 10520,
+    "traced_cells": 10520,
+    "cells_with_unattributed_fragments": 0
+  },
+  "metrics": {
+    "explicit_all_traced": {
+      "micro": {
+        "tp": 29173,
+        "fp": 129,
+        "fn": 15255,
+        "row_hit": 9616,
+        "row_total": 24871,
+        "col_hit": 19557,
+        "col_total": 19557,
+        "exact": 1911,
+        "cells": 10520,
+        "precision": 0.9955975701317317,
+        "recall": 0.6566354551183938,
+        "f1": 0.7913468059134681,
+        "row_reference_recall": 0.3866350367898356,
+        "column_reference_recall": 1,
+        "exact_association_match": 0.18165399239543725
+      },
+      "table_macro": {
+        "precision": 0.9935199860935765,
+        "recall": 0.6641819728537546,
+        "f1": 0.7800336204959651,
+        "row_reference_recall": 0.33893482587669965,
+        "column_reference_recall": 1,
+        "exact_association_match": 0.17485226396147632
+      },
+      "tables": 95
+    },
+    "explicit_resolved": {
+      "micro": {
+        "tp": 29173,
+        "fp": 129,
+        "fn": 15255,
+        "row_hit": 9616,
+        "row_total": 24871,
+        "col_hit": 19557,
+        "col_total": 19557,
+        "exact": 1911,
+        "cells": 10520,
+        "precision": 0.9955975701317317,
+        "recall": 0.6566354551183938,
+        "f1": 0.7913468059134681,
+        "row_reference_recall": 0.3866350367898356,
+        "column_reference_recall": 1,
+        "exact_association_match": 0.18165399239543725
+      },
+      "table_macro": {
+        "precision": 0.9935199860935765,
+        "recall": 0.6641819728537546,
+        "f1": 0.7800336204959651,
+        "row_reference_recall": 0.33893482587669965,
+        "column_reference_recall": 1,
+        "exact_association_match": 0.17485226396147632
+      },
+      "tables": 95
+    },
+    "contextual_decoder_all_traced": {
+      "micro": {
+        "tp": 39358,
+        "fp": 129,
+        "fn": 5070,
+        "row_hit": 19801,
+        "row_total": 24871,
+        "col_hit": 19557,
+        "col_total": 19557,
+        "exact": 6383,
+        "cells": 10520,
+        "precision": 0.9967331020335807,
+        "recall": 0.8858827766273522,
+        "f1": 0.9380444497408091,
+        "row_reference_recall": 0.796148124321499,
+        "column_reference_recall": 1,
+        "exact_association_match": 0.6067490494296578
+      },
+      "table_macro": {
+        "precision": 0.9946475589310257,
+        "recall": 0.8899503111961852,
+        "f1": 0.9344745076516828,
+        "row_reference_recall": 0.7972240032201491,
+        "column_reference_recall": 1,
+        "exact_association_match": 0.598800364364296
+      },
+      "tables": 95
+    },
+    "contextual_decoder_resolved": {
+      "micro": {
+        "tp": 39358,
+        "fp": 129,
+        "fn": 5070,
+        "row_hit": 19801,
+        "row_total": 24871,
+        "col_hit": 19557,
+        "col_total": 19557,
+        "exact": 6383,
+        "cells": 10520,
+        "precision": 0.9967331020335807,
+        "recall": 0.8858827766273522,
+        "f1": 0.9380444497408091,
+        "row_reference_recall": 0.796148124321499,
+        "column_reference_recall": 1,
+        "exact_association_match": 0.6067490494296578
+      },
+      "table_macro": {
+        "precision": 0.9946475589310257,
+        "recall": 0.8899503111961852,
+        "f1": 0.9344745076516828,
+        "row_reference_recall": 0.7972240032201491,
+        "column_reference_recall": 1,
+        "exact_association_match": 0.598800364364296
+      },
+      "tables": 95
+    }
+  },
+  "errors": [],
+  "limitations": [
+    "HiTab reference, not independent human ground truth",
+    "Combined coordinate association set, not separately predicted row/column roles",
+    "All-traced scores ignore unattributed fragments; resolved scores exclude affected cells",
+    "Contextual decoder adds independently defined leading TH fields; separate from explicit parser associations",
+    "Reference omissions and extra legitimate metadata can appear as false positives relative to HiTab"
+  ]
+}

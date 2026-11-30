@@ -1,0 +1,4 @@
+dataset,table_id,nonempty,roundtrip,fullpath_changed,compact_changed,branch,multiheader,fallback
+wtq,csv/203-csv/477.csv,True,True,True,True,inferred_th_header,False,False
+wtq,csv/204-csv/8.csv,True,True,True,True,inferred_th_header,False,False
+wtq,csv/202-csv/268.csv,True,True,True,True,inferred_th_header,True,False

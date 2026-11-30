@@ -1,0 +1,71 @@
+{
+  "source": "Recorded server evaluation results_20261130_161248; not a new run of portable scripts",
+  "parser_sha256": "84d5e83d82e4d5b0261f234b653a9c106b796f89d77feb9ebad012bc0c8a128f",
+  "dataset_sha256": "204b0d0c2d33a1a62ecf7aa1dd46edd229b42a329f1ba86eb96d368d7c312f6e",
+  "requested_tables": 100,
+  "verified_tables": 95,
+  "reference_error_tables": 0,
+  "reference_cells": 11928,
+  "unresolved_reference": 728,
+  "merged_data_review": 128,
+  "eligible": 11072,
+  "mapped": 10520,
+  "table_unverified": 552,
+  "value_match": 10520,
+  "column_path_contained": 10520,
+  "row_path_contained": 20,
+  "strict_combined_key_match": 18,
+  "coordinate_aware": 4999,
+  "metadata_aware": 8585,
+  "record_aware": 8882,
+  "record_aware_macro": 0.823671,
+  "metadata_aware_macro": 0.77479,
+  "coordinate_aware_macro": 0.49256254115770026,
+  "individual_row_label_occurrences": 24871,
+  "individual_row_label_matched": 23173,
+  "final_row_path_label_occurrences": 10520,
+  "final_row_path_label_matched": 10520,
+  "final_row_path_label_sources": {
+    "coordinate_field": 8307,
+    "target_path": 2213
+  },
+  "final_row_label_outside_left_header_columns": 2111,
+  "complete_record_aware_tables": 71,
+  "record_aware_failures": 1638,
+  "unresolved_header_occurrences": 1698,
+  "unresolved_header_occurrence_types": {
+    "ancestor_row_with_data": 1474,
+    "ancestor_row_without_data": 156,
+    "outside_left_header_region": 68
+  },
+  "header_evidence_sources": {
+    "coordinate_field": 13213,
+    "target_path": 4652,
+    "section_metadata": 3818,
+    "unit_metadata": 1193,
+    "row_identifier_key": 297,
+    "unresolved": 1698
+  },
+  "alignment_failures": [
+    [
+      "hitab:501_totto57234-0",
+      "Cell mismatch: 17,0"
+    ],
+    [
+      "hitab:196_92_tab1",
+      "Cell mismatch: 0,1"
+    ],
+    [
+      "hitab:102_53_nsf19315-tab001",
+      "Cell mismatch: 0,1"
+    ],
+    [
+      "hitab:105_54_nsf19316-tab003",
+      "Cell mismatch: 1,0"
+    ],
+    [
+      "hitab:526_totto60126-0",
+      "Cell mismatch: 13,1"
+    ]
+  ]
+}

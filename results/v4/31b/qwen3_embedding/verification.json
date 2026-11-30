@@ -1,0 +1,26 @@
+{
+  "source_sha256": "680f69ad892e35c6408d91ab11e499da3c8d2f8c129ebf2b80b4bcf689a34158",
+  "conditions": 15,
+  "responses": 8915,
+  "unique_triples": 2793,
+  "context_matches_26b": 8915,
+  "judge_source_response_counts": {
+    "historical_exact_triple": 8419,
+    "chatgpt_question_aware_review": 340,
+    "deterministic_equivalence_or_clear_mismatch": 156
+  },
+  "judge_source_unique_counts": {
+    "historical_exact_triple": 2449,
+    "deterministic_equivalence_or_clear_mismatch": 116,
+    "chatgpt_question_aware_review": 228
+  },
+  "pending": 0,
+  "bootstrap_seed": 42,
+  "bootstrap_repetitions": 10000,
+  "human_validation": false,
+  "historical_sources": [
+    "HROTS_embedding_26b_semantic/qa_rescored.csv",
+    "HROTS_GPU_analysis/new_qa_pending_semantic.csv (nonmissing historical_verdict)",
+    "v4_26b_evaluation.zip/v4_all_qa_rescored.csv"
+  ]
+}

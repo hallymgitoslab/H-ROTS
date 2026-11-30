@@ -1,0 +1,6 @@
+rs/
+variants/
+inputs.json
+prompt.json
+__pycache__/
+gpu.json

@@ -1,0 +1,111 @@
+{
+  "dataset_hashes": {
+    "wtq": "33a0330d8e978eaff6981e07116b82c61aaa48e8a2ae2e293b79e6262f73d537",
+    "hitab": "204b0d0c2d33a1a62ecf7aa1dd46edd229b42a329f1ba86eb96d368d7c312f6e",
+    "realhitbench": "88b05876b3292d69669447bcc1760cc38745b27a2a211f1147d3b53ad46161a3"
+  },
+  "source": "/home/yuko/tables/table_Preprocessor/paper/rs/gpu_native/sources/cross",
+  "preprocess_summary_sha256": "073bb0c179836e1abba1b2575d70f1a7cce0d5666d6fb59fc0b330ff7e9f3f1a",
+  "evaluator_sha256": "ad1a67b49f6b113df5e9e8f734a2bf2daa4b9c2843b4650fb67d569dc1bb259f",
+  "runner_sha256": "87d62f479d6adaf773a1b02995a826d4201a225b56e3d99c2f7fa6be65afc1b2",
+  "git_head": "620c78a76fd95620dc4ff387abfbfa6242db2e00",
+  "ctx": 8192,
+  "maxout": 256,
+  "batch": 16,
+  "bge_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "cache_kind": "file",
+  "kv_type": "f16",
+  "pilot": false,
+  "models": [
+    "gemma4:26b",
+    "gemma4:31b",
+    "qwen3:30b-a3b-instruct-2507-q4_K_M"
+  ],
+  "ollama_version": "ollama version is 0.40.8",
+  "think": false,
+  "temperature": 0,
+  "seed": 42,
+  "chunk_tokens": 512,
+  "chunk_overlap": 64,
+  "top_k": 5,
+  "context_budget": 4096,
+  "allow_offload": false,
+  "embedding_extension_sha256": "2141e6f31adad964b0fbeda154be098d3222c5d46d9b097925c4b56bf02ba2aa",
+  "embedding_metadata": {
+    "model": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "snapshot": "/home/yuko/.cache/huggingface/hub/models--Qwen--Qwen3-Embedding-0.6B/snapshots/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "dimension": 1024,
+    "query_prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery: ",
+    "document_prefix": "",
+    "dtype": "float32",
+    "max_input_tokens": 8192,
+    "packages": {
+      "torch": "2.15.0",
+      "transformers": "5.24.1",
+      "sentence-transformers": "6.3.0",
+      "huggingface-hub": "2.4.0",
+      "numpy": "2.5.5"
+    },
+    "extension_sha256": "2141e6f31adad964b0fbeda154be098d3222c5d46d9b097925c4b56bf02ba2aa"
+  },
+  "lookup_ids_sha256": "9d70c410f9f44b0bd37e4ea19c2875d0ddcd751cc98ddd502f9c36d71f4823d3",
+  "qa_counts": {
+    "wtq": 830,
+    "hitab": 919,
+    "realhitbench": 34
+  },
+  "scope": "all_datasets_cell_lookup_realhitbench34",
+  "serialization_hashes": {
+    "wtq/proposed_fullpath": {
+      "serializations.jsonl": "c4693d5f36c698b137200d401409398d934b7ed980625ad8dd8bcf13c68c4c81"
+    },
+    "wtq/proposed_compact": {
+      "serializations.jsonl": "e2b51ca887e098b857a9c9b10cb4f7044dfbe2efc1b141e51d292947f5bddc0d"
+    },
+    "wtq/pandas_csv": {
+      "serializations.jsonl": "7bc892f004902ba2e2854d61739df43e7a9c59f3e9a09bd6c81af7a1b7da0d2f"
+    },
+    "wtq/table2rules_official": {
+      "serializations.jsonl": "a5e1410ec9293ee3aa2e7bb797bc369c28b68c226ed352902a3a811309023364"
+    },
+    "wtq/ltem_official": {
+      "serializations.jsonl": "825a195dc8e30857fa91882f4954e6bc8a1d1f995c71dc26898c5b526c3c17ff"
+    },
+    "hitab/proposed_fullpath": {
+      "serializations.jsonl": "53e43d61b8e1ba15c9bcc4dd269ce3115bad5d93c6ac006db0efb8dd981f0343"
+    },
+    "hitab/proposed_compact": {
+      "serializations.jsonl": "c5da33a1154724edb3e8c6733a03114efffc93c5bf44bdb9e63576e4c98be862"
+    },
+    "hitab/pandas_csv": {
+      "serializations.jsonl": "5f8476404d2baf1a8bc901ce52420124df306f72b4247eb211832b9a43a8d29d"
+    },
+    "hitab/table2rules_official": {
+      "serializations.jsonl": "f16823a8605d77476576251be6b7d041ce92e523b3a97ead18a861af8682dd4b"
+    },
+    "hitab/ltem_official": {
+      "serializations.jsonl": "b7ffc7b5ee13ecf8fdb031145841f93ed17cf3dec18451e37eda39d1967333b8"
+    },
+    "realhitbench/proposed_fullpath": {
+      "serializations.jsonl": "78f5a221fdc027b030542f5d0dbbe63a03390fa6914a65a8857d924549cfbc56"
+    },
+    "realhitbench/proposed_compact": {
+      "serializations.jsonl": "934bf593fe41df0017e8801fbb8474045a59ef41284b4f6bf0d357e7e2a7acd7"
+    },
+    "realhitbench/pandas_csv": {
+      "serializations.jsonl": "de3afb9e38df30cf5d116f06a72fd124eb47c6dbe78e5707f0fb03600eecd698"
+    },
+    "realhitbench/table2rules_official": {
+      "serializations.jsonl": "caeac924386fdeff2562f2291f6c4a7218148d67a6a43a4bb4639b9b7ab39192"
+    },
+    "realhitbench/ltem_official": {
+      "serializations.jsonl": "e45ac01d5e07626efc5a7986c3d2bc9b8f7e2fc094ca3f9aba879ca1764631bc"
+    }
+  },
+  "model_digests": {
+    "gemma4:26b": "001e5dafc3c77684c2307ebc6ab8e336e10c9b18eca52acf547d72fc83c3ca8c",
+    "gemma4:31b": "17ba34c06c801ba22f6047bab21ced9429c6d43e0e42ecf339b0f3e5a61e8d97",
+    "qwen3:30b-a3b-instruct-2507-q4_K_M": "19e422b0231392335cfc49cfd172de7034bb1aeabb08aa307cce745c60b272fe"
+  }
+}

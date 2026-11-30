@@ -1,0 +1,61 @@
+question,reference_answer,candidate_answer,judge_id,llm_correct,llm_verdict,reason,response_count,source
+How many receptions did the player have in 2005?,30,"The provided table contains multiple players. Depending on the player:
+- For the player with team ""atlanta falcons"" in 2005: 29
+- For the player with college statistics in 2005: 30
+- For the player with team ""nyg"" in 2005: UNKNOWN (passing/rushing data provided, but receiving is not listed)",v4-9fe3f7640255f46323a8178b9127ad46e5761ce64abffd576667cb265ee4d131,0,incorrect,여러 선수의 후보를 나열하여 정답 30을 단일 답으로 특정하지 않음.,1,new_direct_review
+What was the player's average yards per rushing attempt for his career?,6.9,"The provided text contains multiple players with ""career"" statistics. Without a specific player name, the question cannot be answered definitively. However, if referring to the first ""career total"" listed (college statistics), the average is 4.9. If referring to the second ""career"" listed (passing/rushing), the average is 0.4. If referring to the third ""career"" listed (college statistics), the average is 6.9. If referring to the fourth ""career"" listed (passing/rushing), the average is not provided for rushing.
+
+Since the question does not specify which player, the answer is:
+
+UNKNOWN",v4-d9da83b33e18f25dbcf955cc601c1ff45b18ef4c269339ba43eb0b9638999d4e,0,incorrect,여러 후보를 제시하고 최종 UNKNOWN으로 답함.,1,new_direct_review
+How many rushing touchdowns did the player score in 2007?,21,"The provided tables contain multiple players with a ""2007"" entry. Depending on the player:
+- College statistics (2007): 21
+- Regular season (2007, nyg): 1
+- Career statistics (2007, atlanta falcons): -
+- Statistics (2017, philadelphia - note: question asks for 2007): UNKNOWN
+
+Since the question does not specify which player, and multiple values exist for different players in 2007, the answer cannot be determined.
+
+UNKNOWN",v4-b882ef7ec8788d6977788be266a3bb8303fd96ab87c2d3e3c9b97e283b879c9c,0,incorrect,21을 포함하지만 여러 후보를 제시하고 최종 UNKNOWN으로 답함.,1,new_direct_review
+What was the total rushing yards for the player's career?,"7,962","The provided table contains multiple players with ""career"" statistics. Without a specific player name, the total rushing yards cannot be determined.
+
+UNKNOWN",v4-da7a995c54a7cd1c1f1e547cc1da20785c6b22f2e0addf5ebc5492d1c34e6eca,0,incorrect,요구된 경력 러싱 야드를 제시하지 않고 UNKNOWN으로 답함.,1,new_direct_review
+What was the player's total receiving yards in 2007?,484,"The provided tables contain multiple players. Depending on the player:
+- For the player in ""college statistics"" (2007): 484
+- For the player in ""career statistics"" (2007, Atlanta Falcons): 1,202
+- For the player in ""regular season"" (2007, NYG): UNKNOWN (only passing/rushing provided)",v4-97bbd44ece8890ce7a45004a1325bb9fb5f8c2f71b378d560ac987f7766a36b3,0,incorrect,"484와 다른 선수의 1,202를 함께 제시하여 단일 답을 특정하지 않음.",1,new_direct_review
+What was the total number of fumbles lost by nyg in all recorded seasons?,55,54,v4-e8d7d2b1c1b5cbd011365f83103ed01b66b139cf00638d49505e3a506b1c171f,0,incorrect,54는 기준 값 55와 다름.,3,new_direct_review
+What was the total number of games played by nyg in all recorded seasons?,232,157,v4-7f65cc00615ca118b5f5f9a9d987789067dffae7829a7322f666cf1db9229f1b,0,incorrect,157은 기준 값 232와 다름.,1,new_direct_review
+What was the rushing yards total for the player's career?,902,"The provided tables contain multiple ""career"" entries for different players. Without a specific player name, the rushing yards totals are:
+- 3,433 (college statistics)
+- 23 (Philadelphia/passing statistics)
+- 13,662 (pit/nfl statistics)
+- 31 (colorado/statistics)",v4-f4fe7df1d5115ddeda4c2bf5b32928e36750ba27efc7d16ae84f28b09408bf72,0,incorrect,여러 후보를 제시했으나 기준 값 902를 반환하지 않음.,1,new_direct_review
+What was the total number of passing attempts in the career statistics?,"3,962","The provided tables contain multiple ""career"" entries for different players. Without a specific player name, the total number of passing attempts cannot be determined.
+
+UNKNOWN",v4-4db7e00da84dfb2eff89e08c44d23be566f4c9725462b208905a43b1622f0753,0,incorrect,요구된 경력 패싱 시도 수를 반환하지 않고 UNKNOWN으로 답함.,1,new_direct_review
+What was the player's average rushing yards per game in 1999?,125.7,"The provided context contains multiple entries for the year 1999 across different tables. Without a specific player name, the average rushing yards per game for 1999 cannot be determined.
+
+UNKNOWN",v4-0a410b64cd6fd978bb0222fac294fd6f896f14fec3570e6c3453e96fd7d9e11d,0,incorrect,1999년 평균 러싱 야드 값을 반환하지 않고 최종 UNKNOWN으로 답함.,1,new_direct_review
+How many rushing touchdowns did the player score in his career?,91,"The provided text contains multiple players with ""career"" rushing touchdowns. Without a specific player name, the question cannot be answered definitively. However, if referring to the first player (Philadelphia), the answer is 4; the second (College), 101; the third (Colorado), 3; the fourth (Pit), 91; and the fifth (College), 40.
+
+Since the question does not specify which player, the answer is UNKNOWN.",v4-94a34c9a2a2d6a9dcab53cfd94982e4d4df0d5ca5360d3ef780cc05142e31a81,0,incorrect,91이 포함되지만 여러 후보를 제시하고 최종 UNKNOWN으로 답함.,1,new_direct_review
+What is the total number of wins recorded across all teams and periods?,275,575,v4-1325d1d4b8fa287868613baf5d3c58556cc6e35bcca51a0937fe611c8ede53b7,0,incorrect,275와 575는 서로 다른 값임.,1,new_direct_review
+What was the revised growth percentage for Manitoba in 2017?,3.13,3.13%,v4-6f18487081a930b1f9c5f575c38536bf7c87c0afa1b6b8b02fa7846652398081,1,correct,백분율을 묻는 질문이며 3.13과 3.13%는 동일한 백분율을 표현함.,1,new_direct_review
+What is the total number of receiving touchdowns recorded?,30,144,v4-11e024b41286577c82d7fda33f3780436f8ad076b15c7e556c0457184e754042,0,incorrect,30과 144는 서로 다른 값임.,1,new_direct_review
+What was the distribution percentage of Syrian refugees in the rest of Ontario?,24.6,24.6%,v4-9f9bee45f92768975386d38b0230b339ad355332d5bf45207d4fc44a4a5995e7,1,correct,백분율을 묻는 질문이며 24.6과 24.6%는 동일한 백분율을 표현함.,1,new_direct_review
+How many rushing touchdowns did the player score in 1998?,12,"The provided tables contain multiple players. Depending on the player:
+- For the player with team 'pit' (nfl statistics): 3
+- For the player with team 'den' (regular season): 21",v4-e87189ab2ef96a704b37a59fa2c015f377155d7dc1f5404223f1075010549345,0,incorrect,3과 21을 제시했으나 요구된 12가 없음.,1,new_direct_review
+What was the player's average yards per reception in the 1999 season?,12.9,"The provided tables contain multiple players' statistics for the 1999 season. Depending on the player:
+- College statistics (1999): 12.9
+- Regular season (den, 1999): 8.7
+- NFL statistics (pit, 1999): UNKNOWN",v4-f6452852a175726496f3982cfc2d35e1b6956b8953393ef8bea9ab20a7b0a90f,0,incorrect,12.9를 포함하지만 다른 선수의 8.7과 UNKNOWN을 함께 나열해 답을 특정하지 않음.,1,new_direct_review
+What note is recorded for the 1985 season?,breaks leg and injures medial collateral ligament (11/24). lose to the chicago bears in super bowl xx,breaks leg and injures medial collateral ligament (11/24). lose to,v4-a3d45d2f12c3a31ee9ea356c8eb842f6a6e377b701d9a1385c9034980b3411c5,0,incorrect,부상 기록 일부만 제시하고 슈퍼볼 패배 관련 기록을 누락함.,2,new_direct_review
+What was the St. Louis/Los Angeles teams' total regular season losses?,45,"1,938",v4-dbb6b4cc30e3d091923b41044c209b867d7137321794afed4836e6f4b176e5e0,0,incorrect,"45와 1,938은 서로 다른 값임.",1,new_direct_review
+What is the total number of medals won by China?,18,49,v4-d1a0aa2d4a056916c3befc409be7a7dbb9cd6e2d7e051127d266c77c7d2c530a,0,incorrect,18과 49는 서로 다른 값임.,1,new_direct_review
+How many employees aged 25 to 54 were there in Canada in January 2006?,"9,563","9,563.thousands",v4-608d90c3cd6bfcd504aead92f3faa9174b1e5674be10fc43263f7317499ace32,1,correct,"원본 hitab:2608 표의 단위가 thousands이며 2006년 25~54세 값 9,563과 일치함. 마침표는 표기 차이임.",1,new_direct_review
+What was the number of employees aged 18 to 64 in Canada in January 2011?,"13,555","13,555.thousands",v4-ab373c62298fe3d387ad64d3c8b352e8e0c9f68fd16a1a5d9e3837b73a3b01e3,1,correct,"원본 hitab:2608 표의 단위가 thousands이며 2011년 18~64세 값 13,555와 일치함. 마침표는 표기 차이임.",1,new_direct_review
+How many total guilty cases were there for custody sentences?,"33,648","37,765",v4-ed41c4c3061e885106e4bb0b06d27c4eaab720de91eda45bf9eb52bd053292db,0,incorrect,"33,648과 37,765는 서로 다른 값임.",1,new_direct_review
+What is the reading for Year 1 in the first section?,6:2–5,"42.75\n(1,085.9)",v4-fedcb433e30150c4c56652002a97530d4dde59e915650809ee6cd5e490068700,0,incorrect,"6:2–5라는 기준 읽기와 42.75 (1,085.9)는 의미가 다름.",1,new_direct_review
+What is the reading for Year 1 in the first section?,6:2–5,44.5,v4-78a51105de1a0b3fbbdf2fe62c79a262847660ff3237664fee50bd2ebcaf621a,0,incorrect,6:2–5라는 기준 읽기와 44.5는 의미가 다름.,1,new_direct_review

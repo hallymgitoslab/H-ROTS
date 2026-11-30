@@ -1,0 +1,118 @@
+[
+  {
+    "id": "simple_named_columns",
+    "category": "simple",
+    "html": "<table><thead><tr><th>이름</th><th>나이</th></tr></thead><tbody><tr><td>홍길동</td><td>25</td></tr><tr><td>김철수</td><td>30</td></tr></tbody></table>",
+    "expected_values": [
+      "홍길동",
+      "25",
+      "김철수",
+      "30"
+    ]
+  },
+  {
+    "id": "blank_corner_row_headers",
+    "category": "two_axis_headers",
+    "html": "<table><tr><th></th><th>Q1</th><th>Q2</th></tr><tr><th>매출</th><td>100</td><td>120</td></tr><tr><th>영업이익</th><td>30</td><td>40</td></tr></table>",
+    "expected_values": [
+      "100",
+      "120",
+      "30",
+      "40"
+    ]
+  },
+  {
+    "id": "multi_level_headers",
+    "category": "multi_level",
+    "html": "<table><thead><tr><th rowspan=\"2\"></th><th colspan=\"2\">2026년</th></tr><tr><th>Q1</th><th>Q2</th></tr></thead><tbody><tr><th>매출</th><td>100</td><td>120</td></tr><tr><th>이익</th><td>30</td><td>40</td></tr></tbody></table>",
+    "expected_values": [
+      "100",
+      "120",
+      "30",
+      "40"
+    ]
+  },
+  {
+    "id": "rowspan_department",
+    "category": "spans",
+    "html": "<table><thead><tr><th>부서</th><th>사원</th><th>급여</th></tr></thead><tbody><tr><td rowspan=\"2\">개발</td><td>민수</td><td>500</td></tr><tr><td>지수</td><td>520</td></tr></tbody></table>",
+    "expected_values": [
+      "개발",
+      "민수",
+      "500",
+      "지수",
+      "520"
+    ]
+  },
+  {
+    "id": "all_th_data",
+    "category": "irregular_th",
+    "html": "<table><tr><th>이름</th><th>나이</th></tr><tr><th>홍길동</th><th>25</th></tr><tr><th>김철수</th><th>30</th></tr></table>",
+    "expected_values": [
+      "홍길동",
+      "25",
+      "김철수",
+      "30"
+    ]
+  },
+  {
+    "id": "dynamic_schema_section",
+    "category": "dynamic_schema",
+    "html": "<table><thead><tr><th>항목</th><th>Q1</th><th>Q2</th></tr></thead><tbody><tr><td colspan=\"3\">상반기</td></tr><tr><td>매출</td><td>100</td><td>120</td></tr><tr><th>항목</th><th>Q3</th><th>Q4</th></tr><tr><td>영업이익</td><td>30</td><td>40</td></tr></tbody></table>",
+    "expected_values": [
+      "상반기",
+      "100",
+      "120",
+      "30",
+      "40"
+    ]
+  },
+  {
+    "id": "nested_table",
+    "category": "nested",
+    "html": "<table><tr><th>항목</th><th>내용</th></tr><tr><td>실적</td><td><table><tr><th>분기</th><th>금액</th></tr><tr><td>Q1</td><td>100</td></tr><tr><td>Q2</td><td>120</td></tr></table></td></tr></table>",
+    "expected_values": [
+      "실적",
+      "Q1",
+      "100",
+      "Q2",
+      "120"
+    ]
+  },
+  {
+    "id": "td_only_key_values",
+    "category": "key_value",
+    "html": "<table><tr><td>이름</td><td>홍길동</td><td>학년</td><td>3</td></tr><tr><td>학과</td><td>컴퓨터공학</td><td>상태</td><td>재학</td></tr></table>",
+    "expected_values": [
+      "홍길동",
+      "3",
+      "컴퓨터공학",
+      "재학"
+    ]
+  },
+  {
+    "id": "caption_multiple_tbodies_footnote",
+    "category": "document_structure",
+    "html": "<table><caption>성적표</caption><thead><tr><th>이름</th><th>점수</th></tr></thead><tbody><tr><td>민수</td><td>90</td></tr></tbody><tbody><tr><td>지수</td><td>95</td></tr></tbody><tfoot><tr><td colspan=\"2\">단위: 점</td></tr></tfoot></table>",
+    "expected_values": [
+      "민수",
+      "90",
+      "지수",
+      "95",
+      "단위: 점"
+    ]
+  },
+  {
+    "id": "wide_repetitive_table",
+    "category": "simple_large",
+    "html": "<table><thead><tr><th>매장</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th></tr></thead><tbody><tr><td>매장01</td><td>100</td><td>90</td><td>10</td><td>5</td></tr>\n<tr><td>매장02</td><td>113</td><td>101</td><td>12</td><td>6</td></tr>\n<tr><td>매장03</td><td>126</td><td>112</td><td>14</td><td>7</td></tr>\n<tr><td>매장04</td><td>139</td><td>123</td><td>16</td><td>8</td></tr>\n<tr><td>매장05</td><td>152</td><td>134</td><td>18</td><td>9</td></tr>\n<tr><td>매장06</td><td>165</td><td>145</td><td>20</td><td>10</td></tr>\n<tr><td>매장07</td><td>178</td><td>156</td><td>22</td><td>11</td></tr>\n<tr><td>매장08</td><td>191</td><td>167</td><td>24</td><td>12</td></tr>\n<tr><td>매장09</td><td>204</td><td>178</td><td>26</td><td>13</td></tr>\n<tr><td>매장10</td><td>217</td><td>189</td><td>28</td><td>14</td></tr>\n<tr><td>매장11</td><td>230</td><td>200</td><td>30</td><td>15</td></tr>\n<tr><td>매장12</td><td>243</td><td>211</td><td>32</td><td>16</td></tr></tbody></table>",
+    "expected_values": [
+      "매장01",
+      "매장12",
+      "100",
+      "243",
+      "90",
+      "211"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "cross_model": {
+    "model": "REPLACE_WITH_SERVED_QWEN_MODEL_ID",
+    "contexts": ["bm25=REPLACE_WITH_FROZEN_BM25_CONTEXTS", "bge-m3=REPLACE_WITH_FROZEN_BGE_CONTEXTS"],
+    "workers": 2
+  },
+  "ablation": {
+    "model": "REPLACE_WITH_SERVED_GEMMA_26B_ID",
+    "variants": ["no_schema_refresh", "no_td_inference"],
+    "retrievers": ["bm25", "bge-m3"],
+    "evaluator_args": ["--chunking", "record-aware", "--top-k", "5", "--chunk-tokens", "512", "--chunk-overlap", "64", "--context-budget", "4096", "--encoding", "o200k_base"]
+  }
+}

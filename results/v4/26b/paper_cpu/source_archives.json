@@ -1,0 +1,31 @@
+{
+  "source_archives": [
+    {
+      "name": "paper_cpu_results.tar.gz",
+      "sha256": "e1ebf07031b035b811eb4390a9acb430b3da3a00795a9937e668fb0c2aa12d7c",
+      "committed": false
+    },
+    {
+      "name": "v4_26b_evaluation.zip",
+      "sha256": "97774ec335a6569d66b20da7f9527d83050d281791f31194f565d9ed57ddd670",
+      "committed": false
+    },
+    {
+      "name": "paper_analysis.tar.gz",
+      "sha256": "11d0fd233d2f6f9e50ccbf62a67caae5295b2d7bd705f98b6ad095fa9a12a152",
+      "committed": false
+    },
+    {
+      "name": "HROTS_CPU_final_analysis.zip",
+      "sha256": "badbbae4a5978e0e290552f0d714cc2b4b3f0d4f69f463ec32968ee44f3c6a6d",
+      "committed": false
+    },
+    {
+      "name": "HROTS_26B_bootstrap_results.zip",
+      "sha256": "39613269835ea2f2ab5e6d247b3ea404984522541d7c1111c8cc9728db5fe7b4",
+      "committed": false
+    }
+  ],
+  "blind_answer_key": "withheld until human review",
+  "analysis_scripts": "in full analysis archive; original audit tools in paper/"
+}
