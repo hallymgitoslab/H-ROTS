@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "h-rots"
+version = "0.1.0"
+description = "Deterministic structural inference and semantic serialization of complex HTML tables for RAG"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{name = "H-ROTS contributors"}]
+dependencies = ["beautifulsoup4>=4.12", "lxml>=4.9"]
+keywords = ["rag", "html", "tables", "serialization", "document-processing"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing :: Markup :: HTML",
+]
+
+[project.urls]
+Homepage = "https://github.com/hallymgitoslab/H-ROTS"
+Repository = "https://github.com/hallymgitoslab/H-ROTS"
+Issues = "https://github.com/hallymgitoslab/H-ROTS/issues"
+Research = "https://github.com/hallymgitoslab/H-ROTS/tree/paper"
+
+[project.scripts]
+h-rots = "h_rots.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["h_rots*"]
