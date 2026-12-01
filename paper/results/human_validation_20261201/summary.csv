@@ -1,0 +1,4 @@
+scope,n,both_correct,both_incorrect,human_correct_ai_incorrect,human_incorrect_ai_correct,human_correct,ai_correct,agreement,cohen_kappa
+main_gemma26b_proposed,150,124,23,2,1,126,125,0.98,0.9268292682926829
+external_original,150,85,61,3,1,88,86,0.9733333333333334,0.9453
+nlsep_provisional,150,87,56,1,6,88,93,0.9533333333333334,0.9026154702281581
