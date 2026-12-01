@@ -1,6 +1,6 @@
 # NL-Sep supplementary QA evaluation — 2026-12-01
 
-The TableProvider NL-Sep pandas-adapter baseline was added to the previously restricted generator, retriever and external dataset/chunk-size comparisons. Generation is complete: 69 verified conditions, 24,575 logical QA responses. This is an interim metric release, not a semantic accuracy release.
+The TableProvider NL-Sep pandas-adapter baseline was added to the previously restricted generator, retriever and external dataset/chunk-size comparisons. Generation is complete: 69 verified conditions, 24,575 logical QA responses. The original EM/numeric metric release is preserved below; provisional semantic accuracy is now supplied separately.
 
 ## Results (response-weighted micro aggregation within each scope)
 
@@ -27,4 +27,10 @@ The source archive is `nlsep_addon_final_20261201_075216.tar.gz`, SHA-256 `3597b
 
 ## Outstanding analysis
 
-Semantic evaluation is pending. The 24,575 response occurrences correspond to 5,775 unique six-field judge inputs (dataset, table_id, qid, question, reference_answer, candidate_answer); 18,800 repeated occurrences can reuse the same verdict. Reuse historical labels only under matching judge protocol and exact six-field identity. Do not infer semantic labels from EM/numeric scores. Paired table-cluster comparisons for the new semantic results and human review remain pending. With the previously documented 653 conditions and 304,987 responses, the cumulative experiment count is 722 conditions and 329,562 responses, with unchanged 5 datasets, 506 tables and 2,363 questions. Counts are logical QA responses, not independent questions or actual model calls.
+Provisional semantic evaluation is available; independent validation remains pending. The 24,575 response occurrences correspond to 5,775 unique six-field judge inputs (dataset, table_id, qid, question, reference_answer, candidate_answer); 18,800 repeated occurrences can reuse the same verdict. Reuse historical labels only under matching judge protocol and exact six-field identity. Do not infer semantic labels from EM/numeric scores. Paired table-cluster comparisons for the new semantic results and human review remain pending. With the previously documented 653 conditions and 304,987 responses, the cumulative experiment count is 722 conditions and 329,562 responses, with unchanged 5 datasets, 506 tables and 2,363 questions. Counts are logical QA responses, not independent questions or actual model calls.
+
+## NL-Sep supplementary semantic accuracy (provisional)
+
+TableProvider NL-Sep pandas-adapter only: 69 conditions, 24,575 response occurrences, 5,775 unique judge inputs. 16,196 occurrences judged correct (65.90% response-weighted micro accuracy). Rule/AI labels are provisional; historical judge protocol alignment, independent human review, and paired semantic comparisons are not complete.
+
+`NL-Sep_semantic_conditions.csv` contains the condition-level counts. Full response-level label CSV is not included in this commit. Existing results are unchanged. No manuscript DOCX is included.
