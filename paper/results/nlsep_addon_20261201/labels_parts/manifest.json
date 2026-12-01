@@ -1,0 +1,68 @@
+{
+  "filename": "NL-Sep_semantic_labels.csv",
+  "sha256": "dec56496ed282cd02e601310304d318be6e9d0068867395dec6d901291b34b73",
+  "bytes": 1069271,
+  "rows": 5775,
+  "parts": [
+    {
+      "name": "NL-Sep_semantic_labels.part-001.csv",
+      "bytes": 98089,
+      "sha256": "c682c45317d13d1d0df10f79fa6992e01deb3b9edca80dac523f962b5645ac48"
+    },
+    {
+      "name": "NL-Sep_semantic_labels.part-002.csv",
+      "bytes": 98400,
+      "sha256": "ba7b380ba33244c115f0a4b4ad5f810cac570268f6aa7788bf17d8b2831b4cc1"
+    },
+    {
+      "name": "NL-Sep_semantic_labels.part-003.csv",
+      "bytes": 99710,
+      "sha256": "d49cfc371e7ce279d53706e9711766be46efe7f25d09b2ac612bb5d3b1ddb9a8"
+    },
+    {
+      "name": "NL-Sep_semantic_labels.part-004.csv",
+      "bytes": 96785,
+      "sha256": "114508f764ff983ba05e514acd9384d088caf715ba88e26f3f556d30a8f33948"
+    },
+    {
+      "name": "NL-Sep_semantic_labels.part-005.csv",
+      "bytes": 95851,
+      "sha256": "c7ce47d42f98df4c8e516a7ba71f9c9845622bc46fe0499f13043a9812837e1b"
+    },
+    {
+      "name": "NL-Sep_semantic_labels.part-006.csv",
+      "bytes": 90921,
+      "sha256": "e7499bc6fd15ea7820d680681749b243ea8bcb005d65a34e63f200c27a450f6d"
+    },
+    {
+      "name": "NL-Sep_semantic_labels.part-007.csv",
+      "bytes": 86921,
+      "sha256": "7f455e60617c0fd8fa64834bdc26d467115c857f9354e64f629e192d09d19d9d"
+    },
+    {
+      "name": "NL-Sep_semantic_labels.part-008.csv",
+      "bytes": 89954,
+      "sha256": "1f1d45fac3bd699ed9fa557c74ee62a73cff9ef567172a97150f48dd1e795c13"
+    },
+    {
+      "name": "NL-Sep_semantic_labels.part-009.csv",
+      "bytes": 91006,
+      "sha256": "9a01cd8b85246e4f888416e1db1bb8d667299e70e96d0af69896ce01184fc3b9"
+    },
+    {
+      "name": "NL-Sep_semantic_labels.part-010.csv",
+      "bytes": 84519,
+      "sha256": "5cf2baf3236bbaf017054c9559d04734801b50c7a6ed36d0001edb6f40134ec7"
+    },
+    {
+      "name": "NL-Sep_semantic_labels.part-011.csv",
+      "bytes": 90060,
+      "sha256": "87bb8de77ca7f7759636b3773a468725a7318fd8df0703d9e1df5ba5eac158ad"
+    },
+    {
+      "name": "NL-Sep_semantic_labels.part-012.csv",
+      "bytes": 47055,
+      "sha256": "87720fdb1d8390928862e9ae5fe734a331ad70274d31423562e15bca61be8803"
+    }
+  ]
+}

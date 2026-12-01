@@ -1,0 +1,503 @@
+hitab,hitab:248,ragcell-7d58d31c11a99f1d713572a1,How many Syrian refugees were residing in the Toronto census metropolitan area?,"4,035","4,035",1,equal numerical value / contextual unit,1
+hitab,hitab:248,ragcell-ed1c01b8c820d6557f62fbf8,"What was the number of refugees from other countries living in the Montreal census metropolitan area on May 10, 2016?","1,195","1,195",1,equal numerical value / contextual unit,1
+hitab,hitab:248,ragcell-66b5cb1c9a1a85044d258e23,What was the proportion of Syrian refugees admitted in 2015 in Canada overall?,28.7,28.7,1,equal numerical value / contextual unit,1
+hitab,hitab:248,ragcell-e259b690cd8667f313730d19,What proportion of Syrian refugees in the rest of Quebec were government-assisted refugees?,76.7,76.7%,1,equal numerical value / contextual unit,2
+hitab,hitab:248,ragcell-4d9fee2e400265935e29dda1,"How many refugees from other countries were living in British Columbia as of May 10, 2016?","1,410","1,410",1,equal numerical value / contextual unit,1
+hitab,hitab:248,ragcell-bb4ef850d4be8dca20d66580,What percentage of the total refugee population in Canada were Syrian refugees?,61.6,61.6%,1,equal numerical value / contextual unit,1
+hitab,hitab:248,ragcell-830251d744544830549a66f1,What percentage of Syrian refugees admitted in 2015 lived in the Montreal census metropolitan area?,46.5,46.5,1,equal numerical value / contextual unit,3
+hitab,hitab:248,ragcell-40794382a0ca89d7c09847d1,What was the proportion of Syrian refugees in the total refugee population in the Toronto census metropolitan area?,55.1,55.1%,1,equal numerical value / contextual unit,1
+hitab,hitab:1516,ragcell-7557e2369299cccea8e013a2,What was the average revision for inventories in 2014 in millions of dollars?,760,760.0,1,equal numerical value / contextual unit,3
+hitab,hitab:478_totto54398-1,ragcell-8540bc174f432666a0e1cad8,What is the total area in square miles of Kansas?,"82,278.36","82,278.36",1,equal numerical value / contextual unit,3
+hitab,hitab:478_totto54398-1,ragcell-17a0334923d2214686341783,What is the water area in square kilometers of Wisconsin?,"29,367","29,367",1,equal numerical value / contextual unit,2
+hitab,hitab:478_totto54398-1,ragcell-73de8235839359857fa4fa13,What is the land area in square kilometers of California?,"403,466","403,466",1,equal numerical value / contextual unit,1
+hitab,hitab:478_totto54398-1,ragcell-6b9d27f58948e71107d03c16,What is the water area in square miles of South Dakota?,"1,304.68","1,304.68",1,equal numerical value / contextual unit,1
+hitab,hitab:478_totto54398-1,ragcell-0f35e7d8d7e547137297b61b,What is the total area in square kilometers of Wyoming?,"253,335",253335,1,equal numerical value / contextual unit,3
+hitab,hitab:522_totto59689-0,ragcell-16df3f1a5bdb67bef9c0f8c8,How many overtime losses did the Tampa Bay Lightning have in the 2014-15 regular season?,8,8,1,equal numerical value / contextual unit,1
+hitab,hitab:522_totto59689-0,ragcell-875e5d2359ba464fc9396dd3,How many games did the Tampa Bay Lightning play in the 2010-11 postseason?,18,18,1,equal numerical value / contextual unit,3
+hitab,hitab:364_totto41529-0,ragcell-52ad6bf888174ebc7901fad9,How many total goals were scored in the career total across all competitions?,1,UNKNOWN,0,no answer,1
+hitab,hitab:144_totto17327-0,ragcell-afe7acda46ffbf278df69786,What capacity mechanism payment did the kangal power station receive in 2018?,51,51,1,equal numerical value / contextual unit,4
+hitab,hitab:144_totto17327-0,ragcell-bf834acbc9f722218708a9c5,What was the capacity mechanism payment for the yenikoy power station tr:yenikoy termik santrali in 2018?,47,47,1,equal numerical value / contextual unit,4
+hitab,hitab:1653,ragcell-261243cdfd7343cbc584c1d5,"What percentage of caregivers with a total household income between $40,000 and $59,999 in 2017 received any type of support for caregiving?",72,72.0,1,equal numerical value / contextual unit,4
+hitab,hitab:1653,ragcell-2dcce00bfff867b27c65da3d,What percentage of caregivers who were not employed at all in the past 12 months received any type of support for caregiving?,71,71.0,1,equal numerical value / contextual unit,4
+hitab,hitab:145,ragcell-038bdcddccd14c7307293738,What percentage of Canadian-born owned SMEs in KBIS have some postsecondary education?,23.8,23.8,1,equal numerical value / contextual unit,1
+hitab,hitab:145,ragcell-e12840d19f1b74a692358c0a,What percentage of immigrant-owned SMEs have a high school diploma?,16.8,16.8,1,equal numerical value / contextual unit,3
+hitab,hitab:145,ragcell-11eede91d60c7291b070c05f,What percentage of all SMEs in KBIS have a graduate degree?,30.2,UNKNOWN,0,no answer,2
+hitab,hitab:145,ragcell-ec47991234c238a83b979c08,How many average years of experience owning a firm do Canadian-born owned SMEs in KBIS have?,19.4,19.4,1,equal numerical value / contextual unit,3
+hitab,hitab:145,ragcell-7c2c5c8c2159b4e29345e3d7,What is the average sales outside Canada for all SMEs in the KBIS sample?,10.9,10.9,1,equal numerical value / contextual unit,4
+hitab,hitab:145,ragcell-cbe20cc033add1d7dc0dff18,What percentage of immigrant-owned SMEs have a mother tongue classified as 'other'?,65.9,65.9%,1,equal numerical value / contextual unit,1
+hitab,hitab:1404,ragcell-d4492128b19682aaa0c4fab3,What percentage of male immigrants belong to the family class?,28.9,28.9,1,equal numerical value / contextual unit,4
+hitab,hitab:1404,ragcell-6ebea05e411ce92e29b38368,What percentage of female immigrants belong to the refugee class?,12.7,12.7,1,equal numerical value / contextual unit,4
+hitab,hitab:1404,ragcell-63baff1aaf13d0a8a5d6c98a,What percentage of male immigrants come from East Asia?,20.7,20.7,1,equal numerical value / contextual unit,4
+hitab,hitab:1404,ragcell-f820c290002236cd4c5baac8,What percentage of female immigrants are dependants?,33.7,33.7,1,equal numerical value / contextual unit,4
+hitab,hitab:1404,ragcell-67ea3be6e8a55b3f9236780c,What percentage of male immigrants come from South Asia?,19.3,19.3,1,equal numerical value / contextual unit,4
+hitab,hitab:1404,ragcell-d789b8b1659f29c5d68b0722,What percentage of female immigrants come from South East Asia?,14.1,14.1,1,equal numerical value / contextual unit,4
+hitab,hitab:1404,ragcell-2c5b10159e038e8d5dccc0eb,What percentage of male immigrants are principal applicants?,26.2,26.2,1,equal numerical value / contextual unit,4
+hitab,hitab:1404,ragcell-00ee7755d32faa5fa2b3d32d,"What percentage of female immigrants come from North Africa, Middle East, or West Asia?",7.7,7.7,1,equal numerical value / contextual unit,3
+hitab,hitab:1404,ragcell-fbd46265d6dd359cdd2bf21f,What percentage of male immigrants come from the United States?,2.1,2.1,1,equal numerical value / contextual unit,3
+hitab,hitab:1404,ragcell-d2f76f31b45045851d945d55,What percentage of female immigrants come from Oceania?,0.7,0.7,1,equal numerical value / contextual unit,4
+hitab,hitab:26_totto2898-2,ragcell-5abb795d04244b518edde11b,What was the overall total regular season win percentage for all teams combined?,.512,42.83,0,different numerical value,2
+hitab,hitab:26_totto2898-2,ragcell-0968185d428ce21250faf940,How many postseason games did the Houston/Tennessee teams win in total?,5,5,1,equal numerical value / contextual unit,2
+wtq,csv/204-csv/953.csv,ragcell-b019c84739685bce930ab2a1,What was the grid position of John Surtees?,10,10.0 (in csv/204-csv/953.csv) or 2 (in csv/203-csv/479.csv),0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/204-csv/953.csv,ragcell-ca023ff09f2a5ca964495795,Which driver retired after completing only 1 lap due to an accident?,Graham Hill,UNKNOWN,0,no answer,1
+wtq,csv/204-csv/464.csv,ragcell-2df430bce6b0c7a881f45af6,What is the weight and diameter of the 100 krooni coin from the re-establishment of kroon in 1992?,23 grams (0.81 oz)36 millimetres (1.4 in),"23 grams (0.81 oz), 36 millimetres (1.4 in)",1,same wording after typography normalization,1
+wtq,csv/204-csv/464.csv,ragcell-36f7bc7b38595d4fe780f3fa,What are the dimensions of the 10 krooni coin issued in 2004 called The Flag of Estonia – 2004?,25 grams (0.88 oz)38 millimetres (1.5 in),25 grams (0.88 oz)38 millimetres (1.5 in),1,same wording after typography normalization,1
+wtq,csv/204-csv/82.csv,ragcell-b56660e1004f379426cc3ecf,What special designation does Itsukushima have according to the comments?,also a Special Historic Site ; Itsukushima Jinja is inscribed on the UNESCO World Heritage List [ 4 ],also a Special Historic Site; Itsukushima Jinja is inscribed on the UNESCO World Heritage List[4],1,same wording after typography normalization,1
+wtq,csv/204-csv/82.csv,ragcell-bab9466079293564a858490d,What are the coordinates of Peace Memorial Park?,34°23′34″N 132°27′09″E ﻿ / ﻿ 34.39284707°N 132.45251203°E ﻿ / 34.39284707; 132.45251203 ﻿ ( Peace Memorial Park ),34°23′34″N 132°27′09″E / 34.39284707°N 132.45251203°E,1,AI residual review: contextually equivalent,1
+wtq,csv/202-csv/37.csv,ragcell-10298b54aa29f551c23dc965,What citizenship is listed for Mikhail Gromov in 2009?,Russian/French [ 22 ],Russian/French[22],1,same wording after typography normalization,1
+wtq,csv/200-csv/24.csv,ragcell-63eb74303f8e5be830820a8d,What is the date range for the Kodachrome film in 35 mm and 828 format with Type F (ASA 12) under the K-11 process?,1955–1962,1955–1962,1,same wording after typography normalization,4
+wtq,csv/203-csv/334.csv,ragcell-45b7a3ae6376077b2cbf12e0,"What was the score of the game against the St. Louis Cardinals on October 26, 1986?",W 37–6,W 37–6,1,same wording after typography normalization,1
+wtq,csv/203-csv/334.csv,ragcell-cc5fb572eeb5d4bf11dd35e8,"Where was the game played on November 2, 1986, against the New York Giants?",Giants Stadium,Giants Stadium,1,same wording after typography normalization,4
+wtq,csv/203-csv/477.csv,ragcell-8fef599ebab9a7a6673d96d8,Is Tor-ramdisk available for the mips architecture?,Yes [ 62 ],Yes[62],1,same wording after typography normalization,1
+wtq,csv/204-csv/8.csv,ragcell-71f611011908433a51f4fb30,How many conference losses did The Citadel Bulldogs football team have in 1929?,0,4,0,different numerical value,1
+wtq,csv/203-csv/433.csv,ragcell-73bf35a2c3ca538ad8245332,"What was the automatic time for Livio Berruti's 20.5 run in Rome, Italy on September 3, 1960?",20.65,20.62,0,different numerical value,1
+wtq,csv/203-csv/596.csv,ragcell-fc0697ba23bc3c322197340f,"Which opponents did the doubles team face in the final of the 1987 United Bank Jersey Classic in Mahwah, United States?",Gigi Fernández Lori McNeil,Gigi Fernández Lori McNeil,1,same wording after typography normalization,1
+wtq,csv/202-csv/273.csv,ragcell-57dc256f364b0c2fdd259155,"Who was the New Democratic Party candidate in the Manitoba general election, 2007 for Transcona?",Daryl Reid,Daryl Reid,1,same wording after typography normalization,4
+wtq,csv/202-csv/273.csv,ragcell-0b78f51f1fd35bf708e96a94,"What was the total number of valid votes cast in the Manitoba general election, 2007 for Transcona?","6,634",6634,1,equal numerical value / contextual unit,4
+wtq,csv/202-csv/273.csv,ragcell-abf750c1b28494a832a4130e,"What was the voter turnout number in the Manitoba general election, 2007 for Transcona?","6,668",6668,1,equal numerical value / contextual unit,2
+wtq,csv/204-csv/682.csv,ragcell-45d9aeb28e1004b7e96ecb1a,Which nation ranked fourth in the medal table?,Kazakhstan,"Australia, Netherlands",0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/204-csv/682.csv,ragcell-6947b9de18552f4f58265be3,How many gold medals did China win?,13,13,1,equal numerical value / contextual unit,4
+wtq,csv/204-csv/331.csv,ragcell-12b3925c3e55ffb395cc9a38,"Who were the opponents in the doubles final in Shrewsbury, United Kingdom on 17 September 2012 where Karolína Plíšková was runner-up?",Vesna Dolonc Stefanie Vögele,Vesna Dolonc Stefanie Vögele,1,same wording after typography normalization,1
+wtq,csv/204-csv/224.csv,ragcell-91ea7461daf1ac3bc0c3f419,What was the result of the match between China and Oman on December 17?,Lost,Lost,1,same wording after typography normalization,4
+wtq,csv/203-csv/432.csv,ragcell-3758965d368c3baac40d9020,Who was the Democratic candidate for Colorado's 2nd congressional district in 2008?,Jared Polis,Jared Polis,1,same wording after typography normalization,4
+wtq,csv/204-csv/491.csv,ragcell-d0c9aba333e0f3e917ad9de4,What was the time difference between Graham Rahal and the winner?,+23.949,"Depending on the table:
+csv/204-csv/491.csv: +23.949
+csv/204-csv/578.csv: + 50.4517
+csv/204-csv/366.csv: + 9.4667",0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/203-csv/85.csv,ragcell-7a849cb12ff2111d032e26f0,What is the title of the song performed by Christina Aguilera in Mulan?,""" Reflection ""","""Reflection""",1,same wording after typography normalization,1
+wtq,csv/204-csv/271.csv,ragcell-1697b8a59f4a63e608bb6c99,Which city hosted the première of An allem ist Hütchen Schuld!?,"Stuttgart , Hofopera",Stuttgart,1,AI residual review: contextually equivalent,4
+wtq,csv/202-csv/268.csv,ragcell-8f2fcf5c4b8fb59c11304c68,What is the reading for Year 3 in the third section?,9:1–7,9:1–7,1,same wording after typography normalization,1
+wtq,csv/202-csv/268.csv,ragcell-be310dfa21031d3d0f8369c2,What is the reading for Year 1 in the first section?,6:2–5,6:2–5,1,same wording after typography normalization,1
+wtq,csv/204-csv/714.csv,ragcell-9bd33a2424487097ddabb6b2,Where was the Sydney Telstra 500 event located?,"Sydney , New South Wales","Sydney, New South Wales",1,same wording after typography normalization,4
+wtq,csv/203-csv/870.csv,ragcell-46689c99353556c5ed2e9c8a,"What was the theme of the 11th iteration held in Honiara, Solomon Islands?","""Culture in Harmony with Nature"" [ 23 ]","""Culture in Harmony with Nature""[23]",1,same wording after typography normalization,1
+wtq,csv/204-csv/382.csv,ragcell-235c6af1025ad7862bcc1ede,How many bronze medals did Tunisia win at the 2005 Mediterranean Games?,0,0,1,equal numerical value / contextual unit,2
+wtq,csv/204-csv/382.csv,ragcell-770f23c3db3b7fb44f2eb112,Which nation ranked third in the medal table at the 2005 Mediterranean Games?,Slovenia,Slovenia,1,same wording after typography normalization,2
+wtq,csv/204-csv/382.csv,ragcell-c53574f1e83c5902f67e303f,What is the total medal count for Greece at the 2005 Mediterranean Games?,16,16,1,equal numerical value / contextual unit,1
+wtq,csv/204-csv/382.csv,ragcell-0f5f59c19cffef362d0640f0,How many silver medals did Croatia win at the 2005 Mediterranean Games?,3,3,1,equal numerical value / contextual unit,1
+wtq,csv/204-csv/382.csv,ragcell-cc77cc4935e0d9458f559512,What is the total number of medals Italy won at the 2005 Mediterranean Games?,30,30,1,equal numerical value / contextual unit,1
+wtq,csv/202-csv/81.csv,ragcell-385ef127e18884172f26764b,What spacecraft had a distant flyby of comet 46P/Wirtanen in 2018 (proposed)?,"ICE (distant flyby 2018 – proposed), CHopper (lander 2022—proposed)",ICE,1,AI residual review: contextually equivalent,3
+wtq,csv/202-csv/180.csv,ragcell-84919c92ac70a22fd3f7241b,What notes are provided about the Union Pacific EMD SD60 locomotives?,"Renumbered UP 2155-2239 (except UP 6014, wrecked & scrapped)","Renumbered UP 2155-2239 (except UP 6014, wrecked & scrapped)",1,same wording after typography normalization,1
+wtq,csv/203-csv/722.csv,ragcell-e9960e2ae8c89d714b856589,What was the competition for Marcos Pizzelli's third international goal?,Euro 2012 Q,Euro 2012 Q,1,same wording after typography normalization,2
+wtq,csv/203-csv/722.csv,ragcell-226134f61ab09758810e5607,What was the score when Marcos Pizzelli scored his sixth international goal?,1- 1,1-1,1,same wording after typography normalization,1
+wtq,csv/203-csv/722.csv,ragcell-db2284c2a6fb60ec722e1da5,Where was the match played when Marcos Pizzelli scored his fourth international goal?,"Estadi Comunal d'Aixovall , Andorra la Vella, Andorra",UNKNOWN,0,no answer,3
+wtq,csv/203-csv/722.csv,ragcell-69dd92a041e38a32fd298e3b,On what date did Marcos Pizzelli score his first international goal?,2008-5-28,UNKNOWN,0,no answer,4
+wtq,csv/204-csv/509.csv,ragcell-d5887150b7d37cbeb230a35e,How many total medals did Norway win?,1,1,1,equal numerical value / contextual unit,3
+wtq,csv/204-csv/366.csv,ragcell-6ec364ce4936d4c35a8f693e,What grid position did Graham Rahal start from?,13,"Graham Rahal started from grid positions 4, 6, and 13 across the provided tables.",0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/204-csv/366.csv,ragcell-cb63f7aa26ea4718f9775051,Which team did Oriol Servià race for?,Panther/Dreyer & Reinbold Racing,"Oriol Servià raced for Panther/Dreyer & Reinbold Racing, Forsythe Racing, and Newman/Haas/Lanigan Racing.",0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/202-csv/92.csv,ragcell-4b8eb20f63c763f63ed5fc38,"What percentage of the two-party-preferred vote did the Liberal Party receive in the South Australian state election, 2014 for Hammond?",64.6,64.6%,1,equal numerical value / contextual unit,1
+wtq,csv/202-csv/92.csv,ragcell-c06337882ffe69da54baa936,"What percentage of the vote did the Family First Party receive in the South Australian state election, 2014 for Hammond?",7.9,7.9%,1,equal numerical value / contextual unit,2
+wtq,csv/203-csv/714.csv,ragcell-60a12cd3193d7518da77aba1,"How many episodes were there in season 6 of Little People, Big World?",20,20,1,equal numerical value / contextual unit,2
+wtq,csv/203-csv/714.csv,ragcell-830a088c23a46492c99909c1,"What was the finale date for season 3 of Little People, Big World?","June 2, 2008","June 2, 2008",1,same wording after typography normalization,1
+wtq,csv/203-csv/714.csv,ragcell-d96d35258847379b22f3f816,"How many episodes were in season 4 of Little People, Big World?",48,48,1,equal numerical value / contextual unit,2
+wtq,csv/203-csv/714.csv,ragcell-6504a5f559dfdae4261cec94,"When did season 1 of Little People, Big World end?","May 13, 2006","May 13, 2006",1,same wording after typography normalization,1
+wtq,csv/203-csv/714.csv,ragcell-0d60d9e5e97d5543213ac36f,"What was the finale date for season 5 of Little People, Big World?","June 14, 2010","June 14, 2010",1,same wording after typography normalization,3
+wtq,csv/204-csv/21.csv,ragcell-f349090915268667242f693b,What was the production count for Škoda Citigo in 2013?,"45,200",UNKNOWN,0,no answer,1
+wtq,csv/204-csv/578.csv,ragcell-c5c8bfffcc97c770ed10bf1c,How many points did Ryan Hunter-Reay earn from this race?,32,12,0,different numerical value,2
+realhitbench,economy-table118,2271,What was the “Total DEL” for 2011-12 as listed in the table?,364015,2909210,0,different numerical value,1
+realhitbench,environment-table11,1203,What is the forecasted special levy amount for the City of York Council for the 2022-2023 period?,249154,"£263,429.00",0,different numerical value,1
+realhitbench,labor-table62,2153,What percentage of female workers aged 16 to 19 years earn under $350.00 per week? (Final answer should be a decimal with two decimal places.),34.31,27.54,0,different numerical value,1
+realhitbench,science-table10,1278,What's the Number of M1 per FOV for M0 in ROI 4 when Time = 0 min?,8,10,0,different numerical value,1
+realhitbench,science-table18,1486,What's the Number of Engulfed Cells for LPS in ROI 2 when Time = 15 min?,22,78,0,different numerical value,1
+realhitbench,science-table18,1488,What's the %Phagocytosis for M2 in ROI 4 when Time = 30 min?,55.56,11.11,0,different numerical value,1
+realhitbench,science-table28,1620,What is the error bar for basal cells with an estrous cycle number of 4.8412599520656? (Accurate to two decimal places),0.03,0.10,0,different numerical value,3
+realhitbench,science-table58,2574,What is the CT value for b-actin in the second replication of Experiment 1 for Set5? (Accurate to two decimal places),15.59,15.65,0,different numerical value,1
+hitab,hitab:312_totto35881-3,ragcell-2a579dd7eacc0441a916e09b,How many league appearances did Suwon Samsung make in 2000?,0,1,0,different numerical value,3
+hitab,hitab:312_totto35881-3,ragcell-7b5e8a17cde53175f13c2fd5,How many league cup appearances did Pohang Steelers have in 1993?,1,0,0,different numerical value,3
+hitab,hitab:312_totto35881-3,ragcell-db8518621523e1164857c2c8,How many league cup goals were scored in Korea Republic according to the summary?,5,0,0,different numerical value,1
+hitab,hitab:947,ragcell-5b31ce4158d5e072695d1cce,What percentage of future job-seekers with disabilities are currently attending school?,22.4,22.4,1,equal numerical value / contextual unit,3
+hitab,hitab:947,ragcell-572cceba50c40f423b223288,What percentage of employed persons with disabilities last worked prior to 2007?,..,32.2,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+hitab,hitab:947,ragcell-4168e65bb1b8e53ace567971,"What percentage of unemployed persons with disabilities are single, separated, or widowed?",57.8,38.3,0,different numerical value,3
+hitab,hitab:947,ragcell-9e9371b7053b469782f916ae,What percentage of persons completely prevented from working have a less than high school diploma?,47.7,47.7,1,equal numerical value / contextual unit,1
+hitab,hitab:947,ragcell-7da5c62b7fe986462ada13f9,What percentage of employed persons with disabilities work in sales and service occupations?,25.6,31.6,0,different numerical value,2
+hitab,hitab:947,ragcell-86034088bd32ec5c144edf8f,What percentage of future job-seekers with disabilities are aged 15 to 24?,24.8,24.8,1,equal numerical value / contextual unit,3
+hitab,hitab:947,ragcell-0e8a9c60c9a7fb39731c67ec,What percentage of unemployed persons with disabilities have a severe disability?,32.7,16.9,0,different numerical value,1
+hitab,hitab:947,ragcell-2d98b3abb7df3fb62aa8dfa8,What percentage of unemployed persons with disabilities are men?,46.8,46.8,1,equal numerical value / contextual unit,3
+hitab,hitab:1787,ragcell-3c6db858b7c2e2f4fe6822d9,What percentage of aboriginal people were physically and sexually maltreated by an adult before age 15?,9,9.0,1,equal numerical value / contextual unit,3
+hitab,hitab:342_totto38911-1,ragcell-45addb5ae2ee7cd8a89de29f,How many receptions did the player have in 2005?,30,115,0,different numerical value,1
+hitab,hitab:342_totto38911-1,ragcell-7d1dbab4cc1c71d0ce68b713,What was the total rushing yards for the player's career?,"7,962",13662,0,different numerical value,2
+hitab,hitab:342_totto38911-1,ragcell-fa8510d7a297af87fcf4d6b0,What was the player's average yards per rushing attempt in 2004?,6.5,184.0,0,different numerical value,1
+hitab,hitab:312_totto35908-4,ragcell-eef0259dda2e9e70121afb94,What was the average yards per rush for nyg in the 2012 regular season?,1.5,7.4,0,different numerical value,2
+hitab,hitab:312_totto35908-4,ragcell-f54d9968ec728d758aae03fe,How many rushing attempts did nyg have in the 2011 regular season?,35,99,0,different numerical value,1
+hitab,hitab:312_totto35908-4,ragcell-30689820bc55f8586e02bc6c,How many passing completions did nyg have in the 2018 regular season?,380,4299,0,different numerical value,1
+hitab,hitab:241_totto27420-4,ragcell-f2f41ec934a74dc36dfda7a8,How many passing touchdowns did the player have in 2012 for Florida?,1,2,0,different numerical value,2
+hitab,hitab:241_totto27420-4,ragcell-e872d4e5a6b715e8992441d6,What was the rushing average yards per attempt in 2012 for Florida?,-0.6,0.5,0,different numerical value,2
+hitab,hitab:241_totto27420-4,ragcell-239b82e554b257c0f414fb67,What was the rushing yards total for the player's career?,902,13662,0,different numerical value,2
+hitab,hitab:77_totto8964-3,ragcell-31c292df4ebce02748367c56,What was the population of Bute in 1961?,"9,793",7306,0,different numerical value,1
+hitab,hitab:77_totto8964-3,ragcell-232980c0c7aee463709b5de5,What was the population of Islay in 1841?,"15,772",15772,1,equal numerical value / contextual unit,2
+hitab,hitab:77_totto8964-3,ragcell-93903f4487ecd67adf50ce4f,What was the population of South Uist in 1891?,"3,708",2810,0,different numerical value,3
+hitab,hitab:77_totto8964-3,ragcell-32e6858a8896d09258ee3234,"What was the population of Mainland, Shetland in 2011?","18,765","17,550",0,different numerical value,1
+hitab,hitab:77_totto8964-3,ragcell-06687fdda1929755dc018f6e,"What was the population of Mainland, Orkney in 2001?","15,315",17162,0,different numerical value,3
+hitab,hitab:2589,ragcell-2aed96ad4c522d181a3dc3b6,What is the total number of multiple-charge non-intimate partner violence cases that received custody sentences?,"29,321",UNKNOWN,0,no answer,2
+hitab,hitab:2589,ragcell-2f4cc29832306972add7b117,How many single-charge non-intimate partner violence cases were sentenced to fines?,"1,578",778,0,different numerical value,3
+hitab,hitab:2589,ragcell-c69d1c23143b7bcf85dc70d0,What percentage of multiple-charge intimate partner violence cases received probation as the most serious sentence?,43,43,1,equal numerical value / contextual unit,3
+hitab,hitab:2589,ragcell-8a11ed7556727fb610730059,How many total guilty cases were there for custody sentences?,"33,648",33648,1,equal numerical value / contextual unit,2
+hitab,hitab:2589,ragcell-1ba72f05c6dc84876fa0a497,What percentage of total guilty non-intimate partner violence cases were sentenced to other sentences?,8,12,0,different numerical value,2
+hitab,hitab:2589,ragcell-3ce7b4fa272a06af2c5761f9,How many single-charge non-intimate partner violence cases received probation sentences?,"13,478",13478,1,equal numerical value / contextual unit,3
+hitab,hitab:2589,ragcell-9287d35bf95bb25c1ac5d8f3,What is the total number of multiple-charge intimate partner violence cases?,"77,366","29,528",0,different numerical value,3
+hitab,hitab:2589,ragcell-337c3e8ce04ce211f5b5e871,What is the total number of guilty intimate partner violence cases with a conditional sentence?,"5,137",937,0,different numerical value,3
+hitab,hitab:2589,ragcell-26c8de83f3cb6910ec769057,How many single-charge intimate partner violence cases received other sentences?,"4,354",4354,1,equal numerical value / contextual unit,3
+hitab,hitab:120_totto14023-2,ragcell-03d51972ee3b4f0213e0f8a1,What was the peak chart position in Belgium for the 2016 album 'take all my loves: 9 shakespeare sonnets'?,89,UNKNOWN,0,no answer,2
+hitab,hitab:120_totto14023-2,ragcell-83301c2a47663cd6869e0d21,What was the peak chart position in Canada for the 2007 album 'release the stars'?,7,23,0,different numerical value,2
+hitab,hitab:104_totto12294-0,ragcell-472e1c8b262192abf121b707,What division was Southport playing in during the 1986-87 season?,northern premier league,Northern Premier League,1,same wording after typography normalization,2
+hitab,hitab:104_totto12294-0,ragcell-f3817ab90d456b305e4214ab,How many FA Cup appearances did Southport have in the 1994-95 season?,2,0,0,different numerical value,2
+hitab,hitab:104_totto12294-0,ragcell-7c9440287ec1b9b3bfda4835,What was the total number of appearances for Southport in the 1995-96 season?,47,36,0,different numerical value,3
+hitab,hitab:2207,ragcell-2178de7dd6553a60c094b244,What percentage of females admitted to custody in Northwest Territories was recorded?,8,88,0,different numerical value,3
+hitab,hitab:2207,ragcell-1dcc8874a141f9f93b27fbf1,What percentage of Aboriginal persons admitted to community supervision in Saskatchewan was recorded?,73,24,0,different numerical value,2
+hitab,hitab:2207,ragcell-5af917a6fae33f33f42049d8,What is the percentage of Aboriginal persons admitted to community supervision in Prince Edward Island?,5,25,0,different numerical value,2
+hitab,hitab:2537,ragcell-9731287f771ab49f39c0e33e,What was the total number of cases completed in adult criminal court in Canada during the year 2009/2010?,"410,051",410051,1,equal numerical value / contextual unit,2
+hitab,hitab:501,ragcell-8ef99140942b2b380f74cfff,What was the fertility rate for women aged 25 to 29 years in Prince Edward Island in 2013?,109.0,UNKNOWN,0,no answer,2
+hitab,hitab:501,ragcell-b950db9d7abecca78b068d17,What was the fertility rate for women aged 30 to 34 years in Nova Scotia in 2014?,97.0,UNKNOWN,0,no answer,2
+hitab,hitab:501,ragcell-b38041f5dc40d5021155225e,What was the fertility rate for women aged 40 to 44 years in Quebec in 2016?,11.3,11.5,0,different numerical value,3
+hitab,hitab:1308,ragcell-14f1bc4694062968b441ec2f,What percentage of people with no police contact in the 24 months prior to death received no social assistance in the 5 years prior to death?,45,34,0,different numerical value,3
+hitab,hitab:1308,ragcell-568566c92a8cd1141e781db2,What percentage of people with no police contact in the 24 months prior to death last held a job in retail trade?,10,10,1,equal numerical value / contextual unit,3
+hitab,hitab:2608,ragcell-8427b18e3e419e91bf00ff68,How many employees aged 25 to 54 were there in Canada in January 2006?,"9,563",9563 thousand,1,equal numerical value / contextual unit,3
+hitab,hitab:433_totto49957-4,ragcell-85ff9b50699d19ccbd9601f7,What was the total number of passing attempts in the career statistics?,"3,962",2644,0,different numerical value,1
+hitab,hitab:1277,ragcell-b69cf001775033d2e202980a,"What percentage of the population aged 12 and older in Canada in 2018 had their need for information about problems, treatments or available services partially met?",8.0,8.0,1,equal numerical value / contextual unit,3
+hitab,hitab:1277,ragcell-a9c41318e0f3046164be2d89,What percentage of the population aged 12 and older in Canada in 2018 had their need for medication fully met?,85.4,85.4,1,equal numerical value / contextual unit,3
+hitab,hitab:1048,ragcell-3791696390dd7a381aac73ce,What is the percent distribution of refugees in the food services and drinking places industry in Canada in 2010?,1.1,14.8,0,different numerical value,1
+hitab,hitab:501_totto57234-0,ragcell-f574bc61a222283dc4b9565e,How many league appearances did the player make for Southport in the 2012-13 season?,32,36,0,different numerical value,2
+hitab,hitab:1979,ragcell-f374154914758519fe60bb9a,What was the average foreign-controlled market share for the product-differentiated sector from 1973 to 1975?,56.2,56.2,1,equal numerical value / contextual unit,3
+hitab,hitab:723,ragcell-5df5607be9d595328ed29678,What is the lower limit of the 95% confidence interval for the quantity of dried (flower/leaf) other cannabis used?,26.5,33.7,0,different numerical value,2
+hitab,hitab:723,ragcell-6a2c62710e7c6a52e36cc43c,What is the lower limit of the 95% confidence interval for the quantity of dried cannabis used weekly?,8.9,12.0,0,different numerical value,3
+hitab,hitab:920,ragcell-8a055202f27aedfe5c03d312,What is the upper bound of the 95% confidence interval for men in Saskatchewan who experienced total violent victimization since age 15 in 2018?,40.6,45.6,0,different numerical value,1
+hitab,hitab:920,ragcell-8fc2c3d00f000091144dcfb8,What is the lower bound of the 95% confidence interval for men in Nova Scotia who experienced sexual assault since age 15 in 2018?,7.8,9.6,0,different numerical value,3
+hitab,hitab:1140,ragcell-f02a21714b2b16b2ef3888b2,What percentage of fathers had no record of employment at all but received employment insurance in 2008?,3.0,11.1,0,different numerical value,2
+hitab,hitab:402_totto46543-0,ragcell-91dcbf2310bdda448a9fc5eb,What was the player's longest rushing run in the 1999 season?,38,73,0,different numerical value,1
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-e8c6564049f31e215013267d,What percentage of veteran women civilian college graduates are 45-54 years old?,38.7,20.7,0,different numerical value,3
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-c3409351843b16e7b3c4e607,What percentage of nonveteran men civilian college graduates are 35-44 years old?,21.3,11.8,0,different numerical value,3
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-3c38d5b35ffaf22e65de94ac,What percentage of veteran men civilian college graduates are 55-64 years old?,21.5,21.7,0,different numerical value,3
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-a153ee8299c7e20c7cdb118c,What percentage of veteran women civilian college graduates are 34 or younger?,10.7,5.6,0,different numerical value,3
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-132b39f9b9f127a971e90ad0,"What percentage of nonveteran civilian college graduates are white, non-hispanic?",72.1,70.9,0,different numerical value,3
+hitab,hitab:1820,ragcell-c91606d012963845ae45d92a,"How many hours on average do people with good health spend engaging in civic, religious and organizational activities?",1.9,2.3,0,different numerical value,3
+hitab,hitab:316,ragcell-00952a74ec69d7cd3c906653,What is the hazard ratio for women who do no physical activity per day?,2.04,1.89,0,different numerical value,2
+hitab,hitab:1340,ragcell-506becbef1f64ff07bed8b6b,What was the rate of opioids (not heroin) - possession offences in 2019?,6,2346,0,different numerical value,3
+hitab,hitab:1340,ragcell-1bbefe1b271def289b809505,What was the rate of opioids (not heroin) - trafficking offences in 2018?,3,4,0,different numerical value,3
+hitab,hitab:1340,ragcell-42f9f5c6c46a96f6dd581d7d,What was the rate of other drugs - trafficking offences in 2019?,14,142,0,different numerical value,1
+hitab,hitab:2022,ragcell-b809a5147db944be942948e1,What is the percentage of the population in the 'z - retired postal code' delivery mode type with postal codes linked to 2 dissemination areas?,24.47,0.8,0,different numerical value,1
+hitab,hitab:2022,ragcell-fd09ad2c7d9afbf18ac67b1d,What is the population of the 'core' population centre or rural area type?,"24,401,500","24,401,500",1,equal numerical value / contextual unit,3
+hitab,hitab:2022,ragcell-c1498a904c41603866cced89,What percentage of the population in the 'h - rural route' delivery mode type has postal codes linked to 5 or more dissemination areas?,80.16,80.16,1,equal numerical value / contextual unit,3
+hitab,hitab:475_totto54188-3,ragcell-222fd13ca909a2baa4369be6,How many goals did the player score in continental competitions for Liverpool in the 2012-13 season?,4,8,0,different numerical value,1
+hitab,hitab:475_totto54188-3,ragcell-c3c969760efdab159ce38013,How many national cup appearances did the player make for Barcelona in the 2014-15 season?,6,10,0,different numerical value,1
+hitab,hitab:475_totto54188-3,ragcell-63cd2daef257fbadccc32e5d,What was the total number of appearances the player made in his career?,607,276,0,different numerical value,1
+hitab,hitab:475_totto54188-3,ragcell-bd159cd025495fb95694d049,How many league cup appearances did the player make for Liverpool in the 2011-12 season?,4,0,0,different numerical value,2
+hitab,hitab:475_totto54188-3,ragcell-876b40a188f3982f28a81369,How many national cup goals did the player score for Ajax in the 2009-10 season?,8,0,0,different numerical value,3
+hitab,hitab:284_totto32337-0,ragcell-07d3dcf349b8268bb1b0254c,How many fumbles did the player lose in 2002 with team 'pit'?,1,4,0,different numerical value,3
+hitab,hitab:284_totto32337-0,ragcell-0085175e22d7e7cbe2f7e513,How many rushing touchdowns did the player score in his career?,91,101,0,different numerical value,1
+hitab,hitab:284_totto32337-0,ragcell-e722241a3cba76afd589a781,How many rushing touchdowns did the player score in 2004 with team 'pit'?,13,7,0,different numerical value,1
+hitab,hitab:246,ragcell-611f724c16b4413711afa9bf,"What proportion of persons living outside a census family is reported for refugees from Afghanistan who resettled in Canada between January 1, 2015, and May 10, 2016?",3.5,3.5,1,equal numerical value / contextual unit,3
+hitab,hitab:246,ragcell-e9c2951d0355b25f9343d04b,What proportion of couples with children in the family is recorded for Eritrean refugees in Canada in 2016?,62.0,62.0,1,equal numerical value / contextual unit,3
+hitab,hitab:246,ragcell-da1e5c41653308fa3c2dbfa7,What proportion of households with only one person is reported for the total refugees excluding Syria who resettled in Canada in 2016?,12.0,12.0,1,equal numerical value / contextual unit,2
+hitab,hitab:246,ragcell-f3e9e7e9a81be5871ef93082,What proportion of persons living outside a census family is reported for refugees from the Democratic Republic of the Congo in Canada in 2016?,25.7,25.7,1,equal numerical value / contextual unit,3
+hitab,hitab:449,ragcell-cfa933cc1fdfd7a5dc20f841,What percentage of male victims were senior non-commissioned members in 2018?,0.7,0.9,0,different numerical value,2
+hitab,hitab:449,ragcell-037fdcca0a3278a2d94a695f,What was the percentage of female victims with disabilities in 2018?,f,3.0,0,"AI residual review: incorrect, incomplete, or ambiguous",3
+hitab,hitab:449,ragcell-985d183d6625526e03a174f7,How many total victims were junior non-commissioned members in 2018?,610,610,1,equal numerical value / contextual unit,1
+hitab,hitab:449,ragcell-3df18d8b6c96d7c6bae81a94,How many total victims were non-indigenous persons in 2016?,910,910,1,equal numerical value / contextual unit,3
+hitab,hitab:449,ragcell-cec73112850404f85a284c55,What was the percentage of female victims in the Military Personnel Command in 2016?,4.4,2.4,0,different numerical value,3
+hitab,hitab:449,ragcell-f72ee7a1e7100576179d9fd2,What was the number of total victims in the 'other' environmental command category in 2016?,100,100,1,equal numerical value / contextual unit,3
+hitab,hitab:449,ragcell-1adcdee63b73e491bf2140a9,What was the percentage of female victims who were visible minorities in 2018?,6.8,2.5,0,different numerical value,3
+hitab,hitab:223,ragcell-82c81ae7ca7876b93785e8ce,What is the average HDL cholesterol level for women in the Canadian household population aged 20 to 79?,1.5,1.6,0,different numerical value,3
+hitab,hitab:223,ragcell-bfb4a756950cc018257eaa27,What is the average total cholesterol to HDL ratio for the total Canadian household population aged 20 to 79?,3.9,4.0,0,different numerical value,2
+hitab,hitab:223,ragcell-8095a61b5c129eb10ad6a92e,What percentage of men in the Canadian household population aged 20 to 79 walk less than 1 hour per week for utilitarian purposes?,40.1,34.2,0,different numerical value,3
+hitab,hitab:223,ragcell-fc88bbc20933cdc6dc258386,What percentage of women in the Canadian household population aged 20 to 79 have a university education?,27.7,27.7,1,equal numerical value / contextual unit,3
+hitab,hitab:223,ragcell-ef12f8152f37dd946bfce801,"What percentage of the total Canadian household population aged 20 to 79 has a household income of $80,000 or more?",40.6,40.6,1,equal numerical value / contextual unit,2
+hitab,hitab:223,ragcell-4a9ad5e88ad0be0863aa2f2d,What is the average moderate-to-vigorous physical activity minutes per day for men in the Canadian household population aged 20 to 79?,26.1,20.8,0,different numerical value,3
+hitab,hitab:933,ragcell-7baf3a5f2e94bbb2e9eca84d,How many completed drug-related cases involving methamphetamines resulted in a guilty verdict?,"1,594",1223,0,different numerical value,3
+hitab,hitab:933,ragcell-3a7356d79288fc405838a525,What is the total number of completed drug-related cases involving other CDSA drugs?,"16,075","16,075",1,equal numerical value / contextual unit,2
+hitab,hitab:933,ragcell-39ef0853fb5a90667fb012ef,How many completed drug-related cases involving ecstasy were classified as 'other'?,14,6,0,different numerical value,3
+hitab,hitab:933,ragcell-93efb0d03ea412df2e027154,What percentage of completed cases related to drug possession involving cocaine were stayed or withdrawn?,33,66%,0,different numerical value,2
+hitab,hitab:933,ragcell-dbe4161da999981e310c62d5,How many completed cases related to drug possession involving ecstasy were acquitted?,1,5,0,different numerical value,2
+hitab,hitab:196_92_tab1,ragcell-02e973d30d68d42a1bb68491,What was the amount contributed by state and local government to R&D expenditures in fiscal year 2015?,18427,"18,427",1,equal numerical value / contextual unit,3
+hitab,hitab:196_92_tab1,ragcell-ad9935f89aba3cd9bf01ee23,What was the amount contributed by state and local government to R&D expenditures in fiscal year 2012?,39428,"39,428",1,equal numerical value / contextual unit,3
+hitab,hitab:1337,ragcell-c6ebc4d88b24963da51069e8,What was the percent change in the rate of attempted murder in Ontario from 2018 to 2019?,-10,-25,0,different numerical value,1
+hitab,hitab:1337,ragcell-2997fc5c885be088aa47ee38,How many robberies were reported in British Columbia in 2019?,"2,856",100,0,different numerical value,1
+hitab,hitab:349,ragcell-90ecd64f7bdf2ac5b49c2f62,What percentage of correctional service officers was recorded in 2011?,32.0,25.0,0,different numerical value,3
+hitab,hitab:598_totto69076-1,ragcell-4719af29f720873e10ec02ea,How many fumbles did the Atlanta Falcons player lose in 2013?,1,2,0,different numerical value,1
+hitab,hitab:598_totto69076-1,ragcell-d71948d58063903c56e8d4c8,What was the average rushing yards per attempt for the Atlanta Falcons player in 2010?,3.0,12.1,0,different numerical value,3
+hitab,hitab:598_totto69076-1,ragcell-def30b895e57dbd8b014d1f0,How many rushing attempts did the Atlanta Falcons player have in 2007?,1,88,0,different numerical value,3
+hitab,hitab:240_totto27228-1,ragcell-c3f65b2ce64a22c7ac8b3fee,Which division did Jorge Wilstermann compete in during the 2006 season?,bolivian primera division,Bolivian Primera División,1,same wording after typography normalization,3
+hitab,hitab:240_totto27228-1,ragcell-f579c3641a6d2915131a4136,How many total goals did the player score in their entire career according to the table?,5,21,0,different numerical value,1
+hitab,hitab:2769,ragcell-9d276ad6ffd9e7ebb60c4154,What percentage of all territories did not report victimization incidents because no one was harmed or there was no financial loss?,49,49,1,equal numerical value / contextual unit,3
+hitab,hitab:2769,ragcell-baab4747e92eeda351e8e57d,What percentage of all territories felt that police would not have been effective in handling the victimization incident?,37,37,1,equal numerical value / contextual unit,3
+hitab,hitab:2769,ragcell-94a1e8f1cc1f3e980be8bb37,"In the Northwest Territories, what percentage of people did not report because police wouldn't have found property or offender?",50,46,0,different numerical value,3
+hitab,hitab:350,ragcell-866a9ff2b9414974004d930f,What was the flu vaccination rate for people aged 65 and over in Canada in 2013-2014?,64,64,1,equal numerical value / contextual unit,3
+hitab,hitab:1852,ragcell-ca685ff318690da284570eb8,What was the percentage for women in 2016?,61.3,6.0,0,different numerical value,1
+hitab,hitab:1852,ragcell-41b188b8f3dc217fd9d65ff7,"What was the percentage for men in 2016 with 2007 age, family, education and school attendance structure?",72.3,67.3,0,different numerical value,1
+hitab,hitab:1852,ragcell-1a0be878a555ef06112e9c3e,What was the percentage for women in 2016 with 2007 education and school attendance structure only?,58.3,61.3,0,different numerical value,3
+hitab,hitab:1852,ragcell-c9ef8632a89eb9fa4a6dfbbc,What was the percentage for men in 2016 with 2007 education and school attendance structure only?,68.5,70.3,0,different numerical value,3
+hitab,hitab:156_totto18724-4,ragcell-88c155989d8e419802249a42,What was the population density of Winnipeg in 2016?,"1,518.8/km2","1,518.8/km²",1,same wording after typography normalization,2
+hitab,hitab:156_totto18724-4,ragcell-9694a3c78f823f0c76ddc5e8,What is the land area of the city of Steinbach?,25.59,25.59 km²,1,equal numerical value / contextual unit,3
+hitab,hitab:156_totto18724-4,ragcell-f429873180c061a8742ee6de,What was the population change percentage for the town of Neepawa?,+27.0%,27.0%,1,equal numerical value / contextual unit,3
+hitab,hitab:306_totto35002-0,ragcell-96e2332268d39e5e00aaabfc,How many completions were made in 1985?,85,1311,0,different numerical value,1
+hitab,hitab:306_totto35002-0,ragcell-137c07f5d17dca9befb571dc,How many sacks did the team suffer in 1981?,19,16,0,different numerical value,1
+hitab,hitab:306_totto35002-0,ragcell-ae0adbcbc969340c4595f510,How many rushing attempts were made in 1982?,9,77,0,different numerical value,1
+hitab,hitab:306_totto35002-0,ragcell-deae9635f722ee8f82793b83,How many interceptions were thrown in the 1987 season?,9,10,0,different numerical value,3
+hitab,hitab:306_totto35002-0,ragcell-213972022f3b2dfcaf221687,What was the total number of fumbles in 1980?,4,1980: 1,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+hitab,hitab:151_totto18157-1,ragcell-ad61ce290ac0f3eb97eebf92,What is the total number of receiving touchdowns recorded?,30,30,1,equal numerical value / contextual unit,2
+hitab,hitab:335,ragcell-b3c77197f30a10297887afe7,How many females reported being victims of physical assault in 2014?,636,786,0,different numerical value,1
+hitab,hitab:2441,ragcell-09de826f92ba3a5e3636244b,What was the annual percentage change from 1991 to 2010 for self-inflicted injury among the aboriginal population?,-5.0,-5.4,0,different numerical value,2
+hitab,hitab:2441,ragcell-83d6dd3f12e11f29982184bb,What was the forecast standardized relative risk (srr) for fall injuries among the aboriginal population in 2014?,1.17,5.6,0,different numerical value,1
+hitab,hitab:2421,ragcell-cc0972c707af17ac6409e348,What was the rate of indecent or harassing communications in Saskatchewan in 2017?,142,101.0,0,different numerical value,1
+hitab,hitab:2421,ragcell-0e517d510ca16c528933a677,What was the rate of possession of cannabis in British Columbia in 2017?,316,120.0,0,different numerical value,1
+hitab,hitab:2421,ragcell-4722a050917ac76961e1661e,What was the rate of motor vehicle theft in Alberta in 2017?,747,182.0,0,different numerical value,1
+hitab,hitab:2421,ragcell-c6fdbe97d9728eecadf2131c,What was the rate of sexual assault in Ontario in 2017?,1.9,78.0,0,different numerical value,1
+hitab,hitab:2421,ragcell-7aad76dafe10ee8cd4e7b145,What was the rate of attempted murder in New Brunswick in 2017?,2.2,2.19,0,different numerical value,2
+hitab,hitab:2421,ragcell-9608e162e110e7f43fd81728,What was the rate of criminal harassment in Newfoundland and Labrador in 2017?,28,23.0,0,different numerical value,2
+hitab,hitab:397,ragcell-ece44636cc927338820b37fd,What is the predicted probability of having higher numeracy skills for off-reserve first nations adults whose parents have at least one university degree?,0.270,0.628,0,different numerical value,1
+hitab,hitab:524,ragcell-1d5247b95bfd61789d59f844,"What is the number of tuberculosis-related hospitalizations after landing for immigrants in the economic, spouse/children category?",175,175,1,equal numerical value / contextual unit,1
+hitab,hitab:524,ragcell-2cf21ed64edde9fbe221eb08,What is the lower bound of the 95% confidence interval for the incidence of tuberculosis hospitalization for immigrants who landed between 2009 to 2013?,5.9,6.8,0,different numerical value,3
+hitab,hitab:524,ragcell-820ff9d20f3891bcd98fb2d5,What is the number of tuberculosis-related hospitalizations after landing for immigrants aged 0 to 17 years?,65,65,1,equal numerical value / contextual unit,3
+hitab,hitab:524,ragcell-38ff4edbd584ae2264e5e2b9,How many tuberculosis-related hospitalizations were recorded for immigrants intending to reside in Ontario?,635,635,1,equal numerical value / contextual unit,3
+hitab,hitab:524,ragcell-9bf6cfe918777da818013342,How many males had a first tuberculosis-related hospitalization after landing?,535,535,1,equal numerical value / contextual unit,3
+hitab,hitab:105_54_nsf19316-tab003,ragcell-0680e38d051917e62b93f988,What percentage of total employment was R&D employment for companies with 20-49 employees in 2014?,16.7,17,0,different numerical value,1
+hitab,hitab:105_54_nsf19316-tab003,ragcell-58fecb10a1586c7802f744ec,"What percentage of total employment was R&D employment for companies with 1,000-4,999 employees in 2011?",7.6,8.5,0,different numerical value,1
+hitab,hitab:104,ragcell-c823bb202615033cbde5fcd1,What percentage of other workers in agricultural region 8b Saskatchewan were unpaid family workers in 2011?,7.8,UNKNOWN,0,no answer,3
+hitab,hitab:5_totto638-4,ragcell-06c50663e26c5d9ae62aa80e,How many total appearances did Neustrelitz make in all competitions during the 2013-14 season?,11,9,0,different numerical value,3
+hitab,hitab:5_totto638-4,ragcell-5e326041d3b04432a6637e13,How many total appearances did Jahn Regensburg make in the 2018-19 season?,31,30,0,different numerical value,3
+hitab,hitab:280_totto31969-2,ragcell-4c6b0bca057aace32dc5f38d,What was the total number of league appearances the player made in his career?,159,276,0,different numerical value,1
+hitab,hitab:280_totto31969-2,ragcell-e251e95fb4410a92e9f24722,How many total goals did the player score in his career according to the table?,21,21,1,equal numerical value / contextual unit,1
+hitab,hitab:1626,ragcell-e3aacfcc9ae750c30b5becee,What percentage of women aged 65 to 74 years reported their mental health as positive?,95.1,95.1,1,equal numerical value / contextual unit,3
+hitab,hitab:1626,ragcell-130f8412daf226cea3dffa0e,What percentage of women aged 65 years and over reported their mental health as fair?,4.9,5.0,0,different numerical value,3
+hitab,hitab:1626,ragcell-5ee09fb7aa7a60acd20cd893,What percentage of men aged 65 years and over reported their mental health as poor?,0.7,6.1,0,different numerical value,2
+hitab,hitab:1626,ragcell-d710d20522807545fc20650f,What is the percentage of men aged 85 years and over who reported their mental health as good?,36.3,33.6,0,different numerical value,2
+hitab,hitab:1180,ragcell-de4a2e1026154f3ca31b3f32,How many youth aged 14 years were admitted to total custody in 2017/2018?,723,723,1,equal numerical value / contextual unit,3
+hitab,hitab:1180,ragcell-9f10b05c97739aae26375d91,What percentage of total community supervision admissions were 16-year-olds in 2017/2018?,22,27.0,0,different numerical value,3
+hitab,hitab:1180,ragcell-64aa7cbd4b4f9c7dec2f3dcc,How many Aboriginal youth were admitted to total correctional services in 2017/2018?,"7,194",7194,1,equal numerical value / contextual unit,3
+hitab,hitab:1180,ragcell-0f748028f657fd5e2366d581,How many non-aboriginal youth were admitted to total community supervision in 2017/2018?,"5,009",5009,1,equal numerical value / contextual unit,3
+hitab,hitab:1180,ragcell-524e200a91cacb32912f77b1,What percentage of total correctional services admissions were youth aged 17 years in 2017/2018?,29,29.0,1,equal numerical value / contextual unit,3
+hitab,hitab:1180,ragcell-4ff17ce4542b938d82722e18,How many males were admitted to total custody in 2017/2018?,"5,625",5625,1,equal numerical value / contextual unit,3
+hitab,hitab:1180,ragcell-6265330f1afa3dfa83f3eb85,How many youth with unknown age were admitted to total custody in 2017/2018?,1,1,1,equal numerical value / contextual unit,3
+hitab,hitab:764,ragcell-75b91e0acc2a9f0aca790a9c,What is the unemployment rate percentage for Canadian-born women who are visible minorities aged 25 to 54?,6.7,9.8,0,different numerical value,2
+hitab,hitab:764,ragcell-ae303b7aba53829ee6c34d11,What is the unemployment rate percentage for immigrant women who are not a visible minority aged 55 to 64?,5.3,8.0,0,different numerical value,1
+hitab,hitab:764,ragcell-3997a573d2035ae4f01b175a,What is the unemployment rate percentage for total men who are not a visible minority aged 25 to 54?,6.0,9.3,0,different numerical value,1
+hitab,hitab:764,ragcell-d1b10af8be1d7e424160808b,What is the unemployment rate percentage for immigrant men who are visible minorities aged 15 to 24?,20.5,19.8,0,different numerical value,3
+hitab,hitab:764,ragcell-59c9aff770bd455b37222334,What is the unemployment rate percentage for men who are not a visible minority and Canadian-born aged 15 and over?,7.9,6.7,0,different numerical value,2
+hitab,hitab:2560,ragcell-a41bde001f743b3d44b7d8d0,How many domestic segments of enplaned and deplaned passengers were recorded in 2016?,"83,694,751","83,694,751",1,equal numerical value / contextual unit,2
+hitab,hitab:2560,ragcell-1eb8a375e8c4aefcbccce70f,What was the number of transborder segments of enplaned and deplaned passengers in 2017?,"28,559,297","28,559,297",1,equal numerical value / contextual unit,1
+hitab,hitab:2613,ragcell-4655b79882f854b2fa1195e1,"Among those aged 35-44, what percent view hockey as very important to Canadian identity?",48,66.0,0,different numerical value,2
+hitab,hitab:2613,ragcell-417e6acf24cc3480010a5170,"Among non-aboriginal people, what percentage consider the Canadian flag very important?",69,74.0,0,different numerical value,1
+hitab,hitab:2613,ragcell-2d1dbdec37e0efb10e957b8e,What percentage of people aged 75 and older consider the national anthem very important to Canadian identity?,77,72.0,0,different numerical value,1
+hitab,hitab:2613,ragcell-5e475d9fafb045e3545aad4a,What percent of visible minorities consider hockey very important to Canadian identity?,52,10.5,0,different numerical value,1
+hitab,hitab:1569,ragcell-7941f01dc20e5b123793ff4c,What percentage of aboriginal men aged 25 to 54 had a disability in Canada in 2011?,12.1,21.3,0,different numerical value,3
+hitab,hitab:1569,ragcell-793fa264a0754dc8dbab76c1,What was the percentage of aboriginal men aged 15 or older with a disability in Canada in 2011?,14.6,22.0,0,different numerical value,1
+hitab,hitab:898,ragcell-7520ef61cc651b08ccc2e5d1,"How many born outside Canada, non-immigrants were eligible to vote in 2015?",161.3,161.3 thousand,1,equal numerical value / contextual unit,3
+hitab,hitab:898,ragcell-88d33cdbda491318198ebf29,What was the total number of voters in 2011?,"17,445.1","17,445.1 thousand",1,equal numerical value / contextual unit,3
+hitab,hitab:898,ragcell-8d0b5b69c3e3adb7090475a8,"How many canadian-born, non-aboriginal persons were eligible to vote in 2015?","19,832.1","19,832.1 thousand",1,equal numerical value / contextual unit,3
+hitab,hitab:2205,ragcell-26a0500d258ba6ebae820e76,What was the number of adults under bail supervision in 2016/2017?,"11,513","11,513",1,equal numerical value / contextual unit,3
+hitab,hitab:2205,ragcell-3f61fce382a19726bdbf46c6,What percentage of correctional supervision did conditional sentences account for?,5,5,1,equal numerical value / contextual unit,3
+hitab,hitab:2205,ragcell-d3ef1fbab4473d8b160716ce,How many adults were under probation supervision in 2016/2017?,"26,211","26,211",1,equal numerical value / contextual unit,3
+hitab,hitab:2205,ragcell-0dc4f90dc5d1a4e258c2c477,What percentage of total correctional services did remand supervision represent in 2016/2017?,41,41,1,equal numerical value / contextual unit,3
+hitab,hitab:2205,ragcell-439ebd5af280045c98b0a5c4,What percentage of correctional supervision was classified as other temporary detention?,4,4,1,equal numerical value / contextual unit,3
+hitab,hitab:766,ragcell-050d71a9d1915980022f5535,What percentage of men aged 65 and over who are visible minorities were employed part-time in 2010?,32.5,46.9,0,different numerical value,3
+hitab,hitab:766,ragcell-3d6505dabd57885468fdb00f,What is the percentage of men aged 25 to 54 who are not visible minorities and worked part-time in 2010?,6.2,15.2,0,different numerical value,1
+hitab,hitab:766,ragcell-343113de41a929838d5ef584,What percentage of men aged 15 to 24 who are visible minorities worked part-time in 2010?,57.2,66.2,0,different numerical value,3
+hitab,hitab:766,ragcell-5a78b500a38357f75174b74e,What percentage of women aged 55 to 64 who are visible minorities worked part-time in 2010?,22.7,28.7,0,different numerical value,1
+hitab,hitab:766,ragcell-712b55a7b71ceb84e16ec316,What percentage of women aged 65 and over who are not visible minorities worked part-time in 2010?,56.7,46.9,0,different numerical value,3
+hitab,hitab:248,ragcell-66b5cb1c9a1a85044d258e23,What was the proportion of Syrian refugees admitted in 2015 in Canada overall?,28.7,6.6,0,different numerical value,3
+hitab,hitab:248,ragcell-e259b690cd8667f313730d19,What proportion of Syrian refugees in the rest of Quebec were government-assisted refugees?,76.7,76.7,1,equal numerical value / contextual unit,2
+hitab,hitab:248,ragcell-bb4ef850d4be8dca20d66580,What percentage of the total refugee population in Canada were Syrian refugees?,61.6,77.7,0,different numerical value,3
+hitab,hitab:1516,ragcell-90d2e39f21f2afc443e7ee2f,What was the revised average level of inventories in 2013 in millions of dollars?,"13,705",8566.0,0,different numerical value,1
+hitab,hitab:395_totto45680-4,ragcell-969d2a3248fa417f44edbec1,How many overall seats were won in the house of representatives election in 2017?,0 / 150,0,1,AI residual review: contextually equivalent,3
+hitab,hitab:478_totto54398-1,ragcell-17a0334923d2214686341783,What is the water area in square kilometers of Wisconsin?,"29,367",18930,0,different numerical value,1
+hitab,hitab:522_totto59689-0,ragcell-36239ddbeeeab068d959dda5,What was the Tampa Bay Lightning's division in the 1993-94 NHL season?,atlantic,Atlantic,1,same wording after typography normalization,3
+hitab,hitab:522_totto59689-0,ragcell-6bbebb342235f1efb62b2bc6,How many postseason wins did the Tampa Bay Lightning have in the 2006-07 season?,2,6,0,different numerical value,1
+hitab,hitab:522_totto59689-0,ragcell-875e5d2359ba464fc9396dd3,How many games did the Tampa Bay Lightning play in the 2010-11 postseason?,18,4,0,different numerical value,1
+hitab,hitab:522_totto59689-0,ragcell-5ce1d0bc0c89f63827c4c409,What was the Tampa Bay Lightning's division in the 2016-17 NHL season?,atlantic,Atlantic,1,same wording after typography normalization,3
+hitab,hitab:364_totto41529-0,ragcell-52ad6bf888174ebc7901fad9,How many total goals were scored in the career total across all competitions?,1,607,0,different numerical value,1
+hitab,hitab:364_totto41529-0,ragcell-461963c144b2073aeb7381ec,How many league appearances did Brentford make in the 1933-34 season?,18,19,0,different numerical value,3
+hitab,hitab:127_totto15163-1,ragcell-53088589a68852efed095166,How many rushing attempts did Colorado have in 1995?,14,95,0,different numerical value,1
+hitab,hitab:127_totto15163-1,ragcell-dd66ea96b558a2c6588cde12,What was the total rushing yards for Colorado in 1994?,16,171,0,different numerical value,2
+hitab,hitab:127_totto15163-1,ragcell-4897945cc08b9905d0693a9d,How many passing attempts did Colorado have in their career?,594,350,0,different numerical value,3
+hitab,hitab:444,ragcell-f8313ce9ae05262087147afc,What was the implicit price index for other products in the first quarter of 2018?,108.0,107.7,0,different numerical value,2
+hitab,hitab:145,ragcell-038bdcddccd14c7307293738,What percentage of Canadian-born owned SMEs in KBIS have some postsecondary education?,23.8,32.6,0,different numerical value,2
+hitab,hitab:145,ragcell-e12840d19f1b74a692358c0a,What percentage of immigrant-owned SMEs have a high school diploma?,16.8,23.4,0,different numerical value,1
+hitab,hitab:145,ragcell-11eede91d60c7291b070c05f,What percentage of all SMEs in KBIS have a graduate degree?,30.2,12.2,0,different numerical value,1
+hitab,hitab:145,ragcell-b8770ff93c1fb8df9b1d1177,What percentage of all private-sector SMEs have less than a high school education?,8.1,8.1,1,equal numerical value / contextual unit,3
+hitab,hitab:145,ragcell-ec47991234c238a83b979c08,How many average years of experience owning a firm do Canadian-born owned SMEs in KBIS have?,19.4,18.7,0,different numerical value,1
+hitab,hitab:145,ragcell-cbe20cc033add1d7dc0dff18,What percentage of immigrant-owned SMEs have a mother tongue classified as 'other'?,65.9,18.4,0,different numerical value,1
+hitab,hitab:1553,ragcell-979afe54be2d9720c69597b0,What percentage of people with a high school diploma followed news daily in 2013?,52,61.0,0,different numerical value,3
+hitab,hitab:26_totto2898-2,ragcell-09d72a9d3d3df9f88976690b,What was the Tennessee team's postseason win percentage in 2000?,.000,0.000,1,equal numerical value / contextual unit,3
+hitab,hitab:26_totto2898-2,ragcell-23e67bff424c98692c6fefa0,What was the Tennessee team's regular season finish in 2006?,2nd in afc south,2nd in AFC South,1,same wording after typography normalization,2
+hitab,hitab:26_totto2898-2,ragcell-0968185d428ce21250faf940,How many postseason games did the Houston/Tennessee teams win in total?,5,10,0,different numerical value,1
+wtq,csv/204-csv/904.csv,ragcell-614ccd4ed5e73df43e9b94f8,"Which city hosted the football match against El Salvador on July 15, 2013?","Houston , United States","Harrison, United States",0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/204-csv/953.csv,ragcell-b019c84739685bce930ab2a1,What was the grid position of John Surtees?,10,10,1,equal numerical value / contextual unit,2
+wtq,csv/204-csv/953.csv,ragcell-ca023ff09f2a5ca964495795,Which driver retired after completing only 1 lap due to an accident?,Graham Hill,Peter Gethin,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/204-csv/953.csv,ragcell-5435ce1e626b7ff9819eb05c,How many points did Rolf Stommelen earn in this race?,1,1,1,equal numerical value / contextual unit,1
+wtq,csv/204-csv/953.csv,ragcell-adb93453310bf8f35015af67,What was the constructor team of the driver who finished second?,March - Ford,Team Penske,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/204-csv/953.csv,ragcell-d92a1cca5762cfa02c15c256,How many laps did Jean-Pierre Beltoise complete before retiring?,47,47,1,equal numerical value / contextual unit,3
+wtq,csv/204-csv/464.csv,ragcell-bdf1687da1998381c1d2c3a8,What is the denomination of the coin issued for the 80th anniversary of declaration of Independence in 1998?,100 krooni,100 krooni,1,same wording after typography normalization,3
+wtq,csv/204-csv/464.csv,ragcell-2df430bce6b0c7a881f45af6,What is the weight and diameter of the 100 krooni coin from the re-establishment of kroon in 1992?,23 grams (0.81 oz)36 millimetres (1.4 in),"23 grams (0.81 oz), 36 millimetres (1.4 in)",1,same wording after typography normalization,3
+wtq,csv/204-csv/464.csv,ragcell-36f7bc7b38595d4fe780f3fa,What are the dimensions of the 10 krooni coin issued in 2004 called The Flag of Estonia – 2004?,25 grams (0.88 oz)38 millimetres (1.5 in),25 grams (0.88 oz) 38 millimetres (1.5 in),1,same wording after typography normalization,3
+wtq,csv/204-csv/82.csv,ragcell-57c31bc2d5b205e16334cf74,What is the type classification number for Taishaku-kyō?,"5, 6","3, 5, 6",0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/204-csv/82.csv,ragcell-b56660e1004f379426cc3ecf,What special designation does Itsukushima have according to the comments?,also a Special Historic Site ; Itsukushima Jinja is inscribed on the UNESCO World Heritage List [ 4 ],Itsukushima has the special designation of a Special Historic Site and Itsukushima Jinja is inscribed on the UNESCO World Heritage List.,1,AI residual review: contextually equivalent,1
+wtq,csv/204-csv/82.csv,ragcell-bab9466079293564a858490d,What are the coordinates of Peace Memorial Park?,34°23′34″N 132°27′09″E ﻿ / ﻿ 34.39284707°N 132.45251203°E ﻿ / 34.39284707; 132.45251203 ﻿ ( Peace Memorial Park ),34°23′34″N 132°27′09″E,1,AI residual review: contextually equivalent,3
+wtq,csv/204-csv/82.csv,ragcell-ec8219ed3930ed00b9892dfe,What are the coordinates of Sandan-kyō?,34°36′57″N 132°11′44″E ﻿ / ﻿ 34.61573328°N 132.19561853°E ﻿ / 34.61573328; 132.19561853 ﻿ ( Sandan-kyō ),34°36′57″N 132°11′44″E,1,AI residual review: contextually equivalent,3
+wtq,csv/204-csv/82.csv,ragcell-4dadc5d989f400a7438b395a,What is the comment about Peace Memorial Park?,the Hiroshima Peace Memorial (Genbaku Dome) is inscribed on the UNESCO World Heritage List [ 5 ],The Hiroshima Peace Memorial (Genbaku Dome) is inscribed on the UNESCO World Heritage List.,1,same wording after typography normalization,2
+wtq,csv/202-csv/37.csv,ragcell-85913f14595ca81c8543c30d,What is the nationality of Lennart Carleson as listed in the 2006 award?,Swedish [ 16 ],Swedish,1,same wording after typography normalization,3
+wtq,csv/202-csv/37.csv,ragcell-a12a6963e28a2cc8a6bece02,For what contributions was Peter Lax recognized in 2005?,"""for his groundbreaking contributions to the theory and application of partial differential equations and to the computation of their solutions""",For his groundbreaking contributions to the theory and application of partial differential equations and to the computation of their solutions.,1,same wording after typography normalization,3
+wtq,csv/203-csv/740.csv,ragcell-95afec3c9d0e0d66c7abab7e,"What is the production number of the episode 'Blastaar, The Living Bomb-Burst'?",17,16,0,different numerical value,3
+wtq,csv/203-csv/740.csv,ragcell-948d81bd6e0e98faedd1d0f9,In which episode does Johnny quit the Fantastic Four temporarily due to being flustered with being moved around?,Demon in the Deep,10|8|Demon in the Deep,1,AI residual review: contextually equivalent,1
+wtq,csv/203-csv/740.csv,ragcell-450cee099199d74a70ea604b,Which episode involves Reed competing with Dr. Kragoff in a race to the moon?,The Red Ghost,5b|4|The Red Ghost,1,AI residual review: contextually equivalent,1
+wtq,csv/203-csv/740.csv,ragcell-b5b743f22d7d16f6a275e00d,Which episode features Dr. Doom capturing Susan and the Fantastic Four penetrating his flying fortress?,Three Predictions Of Dr. Doom,"Episode 8, titled ""Three Predictions Of Dr. Doom""",1,AI residual review: contextually equivalent,2
+wtq,csv/203-csv/520.csv,ragcell-072d43f79952e1ed1251f696,How many votes did Nixon receive in Monterey County?,"28,000",UNKNOWN,0,no answer,2
+wtq,csv/203-csv/520.csv,ragcell-df09781a1f4dd581fe78eeb9,How many votes did Wyckoff get in Los Angeles County?,"27,445",UNKNOWN,0,no answer,2
+wtq,csv/203-csv/477.csv,ragcell-1df71ca4db332c654b66484b,Does Chakra support the x86 architecture?,No,Yes,0,"AI residual review: incorrect, incomplete, or ambiguous",3
+wtq,csv/203-csv/477.csv,ragcell-bcf34a00263efbce6bb25409,Is MintPPC available for the ppc64 architecture?,Yes,No,0,"AI residual review: incorrect, incomplete, or ambiguous",3
+wtq,csv/203-csv/477.csv,ragcell-ab0c3ae4e016dba2b280b660,What is the status of the ia64 architecture support in Debian?,Discontinued 3.0-7.0 [ 30 ],Discontinued 3.0-7.0,1,same wording after typography normalization,3
+wtq,csv/203-csv/477.csv,ragcell-a1c01e2fa9e01c6cbf80f1dd,What is the support status of the s390x architecture in Red Hat Enterprise Linux?,Yes 3+,Discontinued,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/203-csv/477.csv,ragcell-8fb09ef117aab6a7278af060,Does Slackware support the sparc32 architecture?,Discontinued ? [ 56 ],Yes,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+wtq,csv/204-csv/8.csv,ragcell-a140ed4a2f9b6edebf0022ff,How many conference wins did The Citadel Bulldogs football team achieve in 1910?,1,3,0,different numerical value,1
+wtq,csv/204-csv/8.csv,ragcell-71f611011908433a51f4fb30,How many conference losses did The Citadel Bulldogs football team have in 1929?,0,1,0,different numerical value,1
+wtq,csv/204-csv/8.csv,ragcell-5aa6c28102bdb0e6fcaf5568,What was the total number of losses for The Citadel Bulldogs football team in 1948?,7,UNKNOWN,0,no answer,3
+wtq,csv/203-csv/596.csv,ragcell-fc0697ba23bc3c322197340f,"Which opponents did the doubles team face in the final of the 1987 United Bank Jersey Classic in Mahwah, United States?",Gigi Fernández Lori McNeil,Gigi Fernández and Lori McNeil,1,AI residual review: contextually equivalent,2
+wtq,csv/203-csv/0.csv,ragcell-8c2281f7391136084dec6159,What happened to Mark Slavin before his scheduled Greco-Roman Middleweight wrestling event at the 1972 Summer Olympics?,(taken hostage before his scheduled event),Mark Slavin was taken hostage before his scheduled event.,1,AI residual review: contextually equivalent,2
+wtq,csv/203-csv/0.csv,ragcell-d8303d882d6c6fec48a36f50,What was Shlomit Nir's placing in the Women's 200 m breaststroke heats at the 1972 Summer Olympics?,Heats (6th),6th,1,AI residual review: contextually equivalent,3
+wtq,csv/204-csv/560.csv,ragcell-2314ed9b87e82b7cb1b3b5d8,What is the location of the Channel Islands National Park?,California 34°01′N 119°25′W ﻿ / ﻿ 34.01°N 119.42°W ﻿ / 34.01; -119.42 ﻿ ( Channel Islands ),34°01′N 119°25′W﻿ / ﻿34.01°N 119.42°W,1,AI residual review: contextually equivalent,2
+wtq,csv/204-csv/560.csv,ragcell-86efa43c698dadd93ca8b80f,What is the location of the Grand Canyon National Park?,Arizona 36°04′N 112°08′W ﻿ / ﻿ 36.06°N 112.14°W ﻿ / 36.06; -112.14 ﻿ ( Grand Canyon ),36°04′N 112°08′W﻿ / ﻿36.06°N 112.14°W,1,AI residual review: contextually equivalent,2
+wtq,csv/203-csv/662.csv,ragcell-91cdc3abca3a715a3d968a34,"Who was the Republican candidate with 40% support in the Survey USA poll from January 4-6, 2008, where Hillary Clinton had 48% support?",Mitt Romney,John McCain,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/203-csv/632.csv,ragcell-4a2380838d84778fcb03d944,What was the team's place in the 2007/08 season?,5th,Quarterfinalist,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/203-csv/632.csv,ragcell-926b45f9c4b1647f9b5bd438,What was the team's place in the 1999/00 season?,11th,8th,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/203-csv/632.csv,ragcell-a6427c7aa70726d05d8c70f5,What division was the team in during the 2004/05 season?,Reg. Pref.,5.0,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+wtq,csv/203-csv/632.csv,ragcell-6c54882945cfa3f318ed4819,What was the division of the team in the 2003/04 season?,Reg. Pref.,6.0,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/203-csv/479.csv,ragcell-fb4ee45b1501879d7593f19c,How many laps did Denny Hulme complete?,46,46,1,equal numerical value / contextual unit,2
+wtq,csv/203-csv/479.csv,ragcell-005920444f29548893d55ca6,What was the grid position of Dan Gurney?,14,5,0,different numerical value,1
+wtq,csv/203-csv/479.csv,ragcell-2cf2a94755e0c56fa2b28e5a,What was the finishing time of the race winner?,1:48:31.3,1:46:05.7985,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+wtq,csv/202-csv/273.csv,ragcell-2d757af570d5625e60afa68a,"What percentage of the vote did the Liberal candidate Gerald Basarab receive in the Manitoba general election, 2007 for Transcona?",9.10,9.1,1,equal numerical value / contextual unit,3
+wtq,csv/202-csv/273.csv,ragcell-b90b68f47b2bfed887c92d3f,"What was the percentage turnout in the Manitoba general election, 2007 for Transcona?",48.75,48.75,1,equal numerical value / contextual unit,2
+wtq,csv/204-csv/682.csv,ragcell-45d9aeb28e1004b7e96ecb1a,Which nation ranked fourth in the medal table?,Kazakhstan,Australia,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/204-csv/682.csv,ragcell-ca528573ffac5b34059620e8,How many bronze medals did North Korea achieve?,1,2,0,different numerical value,2
+wtq,csv/203-csv/389.csv,ragcell-9b7ed8f48c8dbc0d11af74cd,How much did a car have to pay on 1 March 2010?,£5.00,£2.70,0,different numerical value,1
+wtq,csv/204-csv/331.csv,ragcell-fd61770e1cfd14f9c4a642ff,"Which opponents did Karolína Plíšková face in the doubles final in Vancouver, Canada on 7 August 2011?",Jamie Hampton N. Lertcheewakarn,Jamie Hampton and N. Lertcheewakarn,1,AI residual review: contextually equivalent,3
+wtq,csv/204-csv/331.csv,ragcell-a99b0997ec5951790f04f018,Which city hosted the doubles tournament where Karolína Plíšková and Naomi Broady were runners-up on 20 November 2011?,"Bratislava , Slovakia",Bratislava,1,AI residual review: contextually equivalent,3
+wtq,csv/204-csv/331.csv,ragcell-4ef601500bd5c049dc8c9030,"Who was Karolína Plíšková's partner in the doubles tournament in Barnstaple, United Kingdom on 28 October 2013?",Naomi Broady,Kristina Barrois,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+wtq,csv/204-csv/331.csv,ragcell-12b3925c3e55ffb395cc9a38,"Who were the opponents in the doubles final in Shrewsbury, United Kingdom on 17 September 2012 where Karolína Plíšková was runner-up?",Vesna Dolonc Stefanie Vögele,"Vesna Dolonc, Stefanie Vögele",1,same wording after typography normalization,1
+wtq,csv/204-csv/224.csv,ragcell-faac1b10ffb52c6728b981c0,Who scored for China in the match against Syria on January 27?,Qu Bo 64' Zhu Ting 90',"Qu Bo 64', Zhu Ting 90'",1,same wording after typography normalization,2
+wtq,csv/203-csv/725.csv,ragcell-68c6088df6eae438d180c0fa,Which European competition did the team participate in during the 2003–04 season?,3 Played FIBA Europe League,Eurocup Last 32,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/203-csv/725.csv,ragcell-9a27a3cf5035b72e970d0246,What was the league position for the 2001–02 Bundesliga season?,7,1.0,0,different numerical value,1
+wtq,csv/204-csv/80.csv,ragcell-8f3f5c9f5e26738757fa9570,"What was the attendance at the game against the Cincinnati Bengals on December 6, 1987?","46,489",46489,1,equal numerical value / contextual unit,3
+wtq,csv/204-csv/80.csv,ragcell-a6b7ccc3a44e0c2786c63c64,"What was the attendance at the game against the Detroit Lions on November 26, 1987?","43,820",UNKNOWN,0,no answer,2
+wtq,csv/204-csv/80.csv,ragcell-257410070150ec27d757bb25,"What was the attendance at the game against the Los Angeles Raiders on October 4, 1987?","10,708",10708,1,equal numerical value / contextual unit,3
+wtq,csv/204-csv/491.csv,ragcell-6f3b5f359bf38a92ed6b56c1,Who finished 12th in the race?,Katherine Legge,UNKNOWN,0,no answer,2
+wtq,csv/204-csv/491.csv,ragcell-d9dd9018d9ae2f080bdf479b,What was Robert Doornbos's grid position?,9,18,0,different numerical value,3
+wtq,csv/204-csv/491.csv,ragcell-d0c9aba333e0f3e917ad9de4,What was the time difference between Graham Rahal and the winner?,+23.949,2:07:02.8248 - 1:46:05.7985 = 20:57.0263,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/204-csv/491.csv,ragcell-b7fef155b5d0609cbc337468,Which driver finished 5th and raced for PKV Racing?,Neel Jani,Tony Kanaan,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/204-csv/744.csv,ragcell-42aba08173f688d0c87f3d48,How many cup goals did Todor Yanchev score?,1,2,0,different numerical value,3
+wtq,csv/204-csv/86.csv,ragcell-7d4cbc017a3f0b8740af562d,Which secret ingredient was featured in the episode where Cat Cora competed against Alexandra Guarnaschelli?,Farmers' Market [21],Farmers' Market,1,same wording after typography normalization,3
+wtq,csv/204-csv/271.csv,ragcell-ec9c8e50e98cbad9e734aa8b,What is the title of the opera with Opus number 1?,Bärenhäuter Der Bärenhäuter,Bärenhäuter,1,AI residual review: contextually equivalent,2
+wtq,csv/204-csv/271.csv,ragcell-59047ac5bd8223c9a2f2e3bc,What is the subdivision of Das Liebesopfer?,4 acts,12a,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+wtq,csv/202-csv/256.csv,ragcell-576a3c514997ea18cf79189d,What was the round number in the match against Fred Chapman in 1932?,3,1,0,different numerical value,1
+wtq,csv/202-csv/256.csv,ragcell-82b4175bff7cf86811e51f62,What was the result of the match against Eddie Mitchell in 1932?,Exch,Win,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/204-csv/289.csv,ragcell-e8fa121ab4d21566384a7703,When was the Canoga station opened?,"December 27, 2006 [ 5 ]","December 27, 2006",1,same wording after typography normalization,3
+wtq,csv/202-csv/268.csv,ragcell-6abe5129ca0e42c0e063c37f,What is the reading for section 5 in Year 2?,8:1–6,7:26–29,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+wtq,csv/202-csv/268.csv,ragcell-6e1198770bca02bef24ca4f8,What is the reading for section 7 in Year 1?,6:29–7:7,7:5–7,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/202-csv/268.csv,ragcell-f0666b32002abfdf0a2b1536,Which verses correspond to section 6 in Year 3?,9:22–26,9:17–21,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/202-csv/268.csv,ragcell-5d6e5a30ab2b73826fa7c726,Which verses are read in Year 2 for the second section?,7:14–18,7:8–8:15,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+wtq,csv/200-csv/34.csv,ragcell-7d98a7cc69e2172827694468,What was Rosemary Mason's role at the Lyell Centre?,"The main receptionist at the Lyell Centre, before the change in focus from university department to purely commercial pathology.",Receptionist,1,AI residual review: contextually equivalent,1
+wtq,csv/200-csv/34.csv,ragcell-f6c9a3e788655d14dd04b86b,Who is Ricky Ryan in relation to Sam Ryan?,"Wyn's son, and Sam's nephew, who regularly got into trouble and was expelled from school for very poor behaviour.",Ricky Ryan is Sam Ryan's nephew.,1,AI residual review: contextually equivalent,3
+wtq,csv/203-csv/870.csv,ragcell-cb57394878094b630130ca8d,"Which year did the event with the theme ""Seafaring heritage"" take place?",1992 [ 15 ],1992,1,equal numerical value / contextual unit,3
+wtq,csv/203-csv/96.csv,ragcell-fac478aac5433bcc2b5357d1,What is the reverse design on the 2 seniti coin from 1975 to 1979?,"PLANNED FAMILIES FOOD FOR ALL, six people holding hands",Pig,0,"AI residual review: incorrect, incomplete, or ambiguous",3
+wtq,csv/204-csv/382.csv,ragcell-9a76cd6e1a2c7c9a392b0639,What is the rank of Algeria in the 2005 Mediterranean Games medal table?,7,UNKNOWN,0,no answer,2
+wtq,csv/204-csv/382.csv,ragcell-c399b003290ff1017d2236b5,How many gold medals did France win at the 2005 Mediterranean Games?,14,UNKNOWN,0,no answer,3
+wtq,csv/204-csv/528.csv,ragcell-4b7c87f4afd89ed53f09038a,"What was the winning team's name in the game on October 19, 1985?",#10 Air Force,Air Force,1,AI residual review: contextually equivalent,3
+wtq,csv/202-csv/180.csv,ragcell-e77aeeb631b44929320c0055,What are the road numbers for the EMDX demonstrator locomotives?,1-4,"1, 2, 4",0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/202-csv/180.csv,ragcell-d7dcb5978e435d740ccfd732,What is the quantity of EMD SD60I locomotives ordered by Conrail?,80,35,0,different numerical value,1
+wtq,csv/204-csv/417.csv,ragcell-28577bf7f42cff0d8591f17a,How many points did Gaston Rahier accumulate?,1112,810,0,different numerical value,1
+wtq,csv/203-csv/722.csv,ragcell-226134f61ab09758810e5607,What was the score when Marcos Pizzelli scored his sixth international goal?,1- 1,The answer is 4–1.,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/203-csv/140.csv,ragcell-04965c27447f1a2368791987,Where was the Charity Challenge held in Birmingham in January 1997?,International Convention Centre,UNKNOWN,0,no answer,2
+wtq,csv/204-csv/509.csv,ragcell-980fa1e8f6e9835406411025,How many gold medals did Argentina win?,0,2,0,different numerical value,2
+wtq,csv/204-csv/509.csv,ragcell-258fe3e62d9c149de66225df,"Which nation won 1 silver and 1 bronze medal, totaling 2 medals?",Switzerland,Norway,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+wtq,csv/204-csv/509.csv,ragcell-42a98593d45d1546ebb6d00b,How many silver medals did Germany win?,5,6,0,different numerical value,1
+wtq,csv/204-csv/366.csv,ragcell-28e285d1b65a739636f1c330,How many laps did Will Power lead during the race?,57,0,0,different numerical value,1
+wtq,csv/204-csv/366.csv,ragcell-01201afe743f1dd8dea61129,What was the reason for Katherine Legge's retirement from the race?,Mechanical,Katherine Legge did not retire; she finished the race.,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/204-csv/366.csv,ragcell-6ec364ce4936d4c35a8f693e,What grid position did Graham Rahal start from?,13,13,1,equal numerical value / contextual unit,3
+wtq,csv/202-csv/92.csv,ragcell-bbc479f79b9b9dbcfc6241e2,"What percentage of the vote did the Labor party receive in the South Australian state election, 2014 for Hammond?",25.5,25.5,1,equal numerical value / contextual unit,3
+wtq,csv/202-csv/92.csv,ragcell-72a6a06515400a14e33d28af,"What was the swing percentage for the Liberal Party in the South Australian state election, 2014 for Hammond?",−3.1,−3.1,1,equal numerical value / contextual unit,3
+wtq,csv/204-csv/150.csv,ragcell-dbf2a5eb18e8098350e783a4,What lane was assigned to the team from Great Britain?,6,4.0,0,different numerical value,2
+wtq,csv/203-csv/427.csv,ragcell-c7e7ac72fdce1358edd805fa,Who was the midfielder for Kaizer Chiefs in the 2003-04 season?,Tinashe Nengomasha,Jabu Pule,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/203-csv/714.csv,ragcell-c8b0030c80486e6cced2b007,"When did season 5 of Little People, Big World premiere?","October 12, 2009",UNKNOWN,0,no answer,2
+wtq,csv/203-csv/714.csv,ragcell-77558bda204ae8be812c6db0,"How many episodes were in season 7 of Little People, Big World?",8,UNKNOWN,0,no answer,2
+wtq,csv/203-csv/714.csv,ragcell-a565f0f98433a3c23d0b7181,"When did season 2 of Little People, Big World premiere?","October 7, 2006",UNKNOWN,0,no answer,2
+wtq,csv/203-csv/714.csv,ragcell-953026d17b35a37d085047da,"How many episodes were there in season 2 of Little People, Big World?",52,UNKNOWN,0,no answer,2
+wtq,csv/203-csv/714.csv,ragcell-ba44e65d06297a473b0072a9,"How many episodes were there in season 1 of Little People, Big World?",20,UNKNOWN,0,no answer,2
+wtq,csv/203-csv/514.csv,ragcell-74e9f28c4926c253083986ea,Which club won the second race at Nürburgring?,PSV Eindhoven,Azerti Motorsport,0,"AI residual review: incorrect, incomplete, or ambiguous",3
+wtq,csv/203-csv/514.csv,ragcell-eff8aa98119b6dfd35921be1,Which team won the first race at Nürburgring on September 21?,Scuderia Playteam,A.C. Milan,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+wtq,csv/203-csv/514.csv,ragcell-40a7cccaf42618f082e70cc1,Which club secured the pole position in the first race at Zolder?,Borussia Dortmund,Liverpool F.C.,0,"AI residual review: incorrect, incomplete, or ambiguous",3
+wtq,csv/203-csv/514.csv,ragcell-e3149670e5c11d48f0066c67,Which team won the second race at Zolder on October 5?,Zakspeed,Beijing Guoan,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+wtq,csv/203-csv/514.csv,ragcell-018966224e26ca586adea1fb,Which team won the first race at Jerez on November 23?,Scuderia Playteam,Zakspeed,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+wtq,csv/203-csv/556.csv,ragcell-fb828d0c501c5f3ae82e7ea7,"What was the position at the 2009 World Championships in Berlin, Germany?",22nd (q),25th (q),0,"AI residual review: incorrect, incomplete, or ambiguous",2
+wtq,csv/203-csv/181.csv,ragcell-bf7cf5b3e7918fc49b43c934,Which team won the Valvoline Grand Prix of Detroit on June 17?,Newman/Haas Racing,Galles-Kraco Racing,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+wtq,csv/203-csv/181.csv,ragcell-8d47e0810db3a5e330bae085,Who was the winning driver at the Molson Indy Vancouver race?,"Al Unser, Jr.","Al Unser, Jr.",1,same wording after typography normalization,2
+wtq,csv/204-csv/588.csv,ragcell-2376b92bee187aa62868a294,"What was the athlete's position in the 200 m event at the 2009 World Championships in Berlin, Germany?",25th (qf),25th (q),1,AI residual review: contextually equivalent,3
+wtq,csv/203-csv/463.csv,ragcell-86fc0a54184f943d108661df,Which award did the actress receive for her role in Krishnan Love Story?,Filmfare Award for Best Actress - Kannada Udaya Award for Best Actress,"Filmfare Award for Best Actress - Kannada, Udaya Award for Best Actress",1,same wording after typography normalization,2
+wtq,csv/203-csv/128.csv,ragcell-693ea75b2293be7bf35b18b9,What is the glyph for the character named 'left-parenthesis'?,(,(|U+0028|LEFT PARENTHESIS,1,AI residual review: contextually equivalent,1
+wtq,csv/204-csv/21.csv,ragcell-f349090915268667242f693b,What was the production count for Škoda Citigo in 2013?,"45,200",103800,0,different numerical value,3
+wtq,csv/203-csv/87.csv,ragcell-0f14101dc992ce7bdefb5f94,Who is the person associated with the invention of scuba gear in 1946?,Jacques Cousteau,Flip the High-Diving Robot,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+wtq,csv/203-csv/124.csv,ragcell-85482f1d308be54c60bd58e8,"What was the Billboard Hot 100 chart position for the song ""Endlessly"" in 1993?",--,27,0,"AI residual review: incorrect, incomplete, or ambiguous",3
+wtq,csv/204-csv/578.csv,ragcell-6ea67b88fcb01dcd0b0d2199,What was the finishing time gap between Tony Kanaan and the winner?,+ 52.0810,52.0810,1,AI residual review: contextually equivalent,1
+hctqa,hctqa:arxiv--21--9629,hctqa:arxiv--21--9629--M1,"What is the median under ""Control Group"" for the Variable of ""Age [years]""",59.0,59.0,1,equal numerical value / contextual unit,20
+hctqa,hctqa:arxiv--13--1926,hctqa:arxiv--13--1926--M0,What is the avg dist (m) for the conservative method?,6.291,6.291,1,equal numerical value / contextual unit,22
+hctqa,hctqa:census--2--2431,hctqa:census--2--2431--M1,"For year (Item) 1995, what is the ""Partnerships"" value under ""Net income""",107,UNKNOWN,0,no answer,11
+hctqa,hctqa:psa--8--640,hctqa:psa--8--640--M0,What was the gross tonnage of passenger vessels in the month of February?,788148,UNKNOWN,0,no answer,4
+hctqa,hctqa:psa--8--640,hctqa:psa--8--640--M1,What was the net tonnage of vehicle vessels in December?,0,UNKNOWN,0,no answer,15
+hctqa,hctqa:psa--10--663,hctqa:psa--10--663--M0,What is the Gross Domestic Product value of 2019 Quarter 4?,-7.1,UNKNOWN,0,no answer,12
+hctqa,hctqa:psa--4--397,hctqa:psa--4--397--M0,What is the number of non qatari males where the multiple disability?,11,11,1,equal numerical value / contextual unit,10
+hctqa,hctqa:arxiv--26--10111,hctqa:arxiv--26--10111--M0,Report CPU compression time with rANS and two frequency for Fiber 32,3.744,1.913,0,different numerical value,3
+hctqa,hctqa:arxiv--14--2260,hctqa:arxiv--14--2260--M1,"For task type RAA, what was the P@1 value for the DistilBioBERT?",0.753,0.879,0,different numerical value,25
+hctqa,hctqa:arxiv--13--9140,hctqa:arxiv--13--9140--M0,What is the IKO Orin 15 W value for the box+panda FP16?,6.48%,6.48%,1,equal numerical value / contextual unit,23
+hctqa,hctqa:arxiv--23--9828,hctqa:arxiv--23--9828--M0,What is the CEAL accuracy result for Occupation in Common Domains?,89.99,89.99,1,equal numerical value / contextual unit,18
+hctqa,hctqa:psa--3--592,hctqa:psa--3--592--M0,When educational status is primary what is average work hours for females?,55,55,1,equal numerical value / contextual unit,27
+hctqa,hctqa:psa--2--107,hctqa:psa--2--107--M0,"Which Occupation has the Total number of Males equals 288,586",Elementary Occupations,UNKNOWN,0,no answer,6
+hctqa,hctqa:psa--2--601,hctqa:psa--2--601--M1,What is the number of Gross Tonnage of Vessel Type Oil Tankers for CHINA,161488,UNKNOWN,0,no answer,19
+hctqa,hctqa:psa--8--910,hctqa:psa--8--910--M0,How many tennis courts are there in schools?,0,UNKNOWN,0,no answer,2
+hctqa,hctqa:arxiv--26--10132,hctqa:arxiv--26--10132--M0,Report in value after unlearning for Letter dataset,41.67%,41.67%,1,equal numerical value / contextual unit,24
+hctqa,hctqa:pak--1--2369,hctqa:pak--1--2369--M0,What percentage of the total population was male in Rural areas in 2012-2013?,50.56,UNKNOWN,0,no answer,25
+hctqa,hctqa:psa--12--1243,hctqa:psa--12--1243--M0,Report the number of female Qatari in Primary,14,14,1,equal numerical value / contextual unit,24
+hctqa,hctqa:census--3--4254,hctqa:census--3--4254--M1,"What is the ""Dem"" value for Year 1994 under ""Upper House"" for the State of IL",26,UNKNOWN,0,no answer,21
+hctqa,hctqa:psa--7--855,hctqa:psa--7--855--M1,What is the number of Non Qatari employees who work in the courier activities sector?,13,UNKNOWN,0,no answer,18
+hctqa,hctqa:census--2--4695,hctqa:census--2--4695--M0,"For the ""Travel Time to work"" with range of ""10 to 14 minutes"", what is the value under ""Drove alone"" ""Percent"" column",83.5,83.5,1,equal numerical value / contextual unit,20
+hctqa,hctqa:arxiv--26--10163,hctqa:arxiv--26--10163--M0,Report MAE result of METR-LA with 60 min for TransGTR-NoWP,3.382,3.382,1,equal numerical value / contextual unit,23
+hctqa,hctqa:census--8--2229,hctqa:census--8--2229--M1,What was the female participation rate for married women in 1983?,51.8,UNKNOWN,0,no answer,12
+hctqa,hctqa:census--2--663,hctqa:census--2--663--M0,"Report the Geographic area where the ""Current dollars"" for year 2000 equals 25,106",North Dakota,UNKNOWN,0,no answer,27
+hctqa,hctqa:arxiv--25--10046,hctqa:arxiv--25--10046--M0,Report r value in Perimenopausal group from Complex memory,-0.135,-0.135,1,equal numerical value / contextual unit,27
+hctqa,hctqa:arxiv--26--10152,hctqa:arxiv--26--10152--M0,Report KMeans accuracy of T2F0 for AF dataset,0.007,0.007,1,equal numerical value / contextual unit,20
+hctqa,hctqa:psa--2--913,hctqa:psa--2--913--M0,Report the number of Private Gym Males whose Occupation is Physical Therapists and Assistants,12,12,1,equal numerical value / contextual unit,19
+hctqa,hctqa:psa--12--1293,hctqa:psa--12--1293--M0,Report the number of female non-qatari in 2012,56.4,UNKNOWN,0,no answer,11
+hctqa,hctqa:psa--5--627,hctqa:psa--5--627--M1,What is the number of loose material vessels where the number & tonnage is of gross tonnage?,2362065,UNKNOWN,0,no answer,14
+hctqa,hctqa:psa--8--252,hctqa:psa--8--252--M0,How many male passengers who were between the ages of 30 and 39 sustained a slight injury?,442,UNKNOWN,0,no answer,15
+hctqa,hctqa:psa--12--1089,hctqa:psa--12--1089--M0,Report the Quantity index number of Cereals in 2014,18,18,1,equal numerical value / contextual unit,24
+hctqa,hctqa:arxiv--21--9674,hctqa:arxiv--21--9674--M1,"For the ""Students"" dataset and Metric ""Sparsity"", what is the value for ProtoCF method",7.896,UNKNOWN,0,no answer,6
+hctqa,hctqa:psa--5--638,hctqa:psa--5--638--M0,What is the value of vehicle vessels where the country of registration is Norway and the number & tonnage is net tonnage?,289623,289623,1,equal numerical value / contextual unit,8
+hctqa,hctqa:psa--2--840,hctqa:psa--2--840--M1,"For the Age Group 25 - 39, Report the number of Qatari Males in Higher Studies",31,UNKNOWN,0,no answer,13
+hctqa,hctqa:arxiv--25--10038,hctqa:arxiv--25--10038--M0,Report HDI in Primary Triplet for TransEA attribute,0.049,0.049,1,equal numerical value / contextual unit,27
+hctqa,hctqa:psa--11--1023,hctqa:psa--11--1023--M0,How much mass of HCFC-141b was consumed in 2017?,59.45,59.45,1,equal numerical value / contextual unit,17
+hctqa,hctqa:psa--2--865,hctqa:psa--2--865--M2,Report the number of Male Employees whose Occupation is Managers,2454,2454,1,equal numerical value / contextual unit,18
+hctqa,hctqa:arxiv--26--10183,hctqa:arxiv--26--10183--M0,Report F1-score of Random method with 0.10 ratio,0.67,UNKNOWN,0,no answer,14
+hctqa,hctqa:arxiv--17--689,hctqa:arxiv--17--689--M0,Report the Rec value of Covid-19 for VGG-19,0.93,0.93,1,equal numerical value / contextual unit,24
+hctqa,hctqa:psa--12--1374,hctqa:psa--12--1374--M0,Report the value of females with Qatari nationality in the fourth quarter.,6,UNKNOWN,0,no answer,7
+hctqa,hctqa:psa--13--1304,hctqa:psa--13--1304--M0,Report the number of Qatari females in 2012,93.6,UNKNOWN,0,no answer,10
+hctqa,hctqa:psa--12--1353,hctqa:psa--12--1353--M0,"Report the number of Qataris in Doha in the third Quarter, of 2022",334,334,1,equal numerical value / contextual unit,18
+hctqa,hctqa:psa--8--903,hctqa:psa--8--903--M0,How many full time service workers who are non qataris and males were there in 2018?,30,UNKNOWN,0,no answer,22
+hctqa,hctqa:arxiv--17--5091,hctqa:arxiv--17--5091--M0,Report the F1 result in Token overlap for GPT-3.5,23.71,UNKNOWN,0,no answer,8
+hctqa,hctqa:psa--11--1014,hctqa:psa--11--1014--M0,how many lecturers are qataris in 2016/2017?,48,23,0,different numerical value,7
+hctqa,hctqa:psa--11--995,hctqa:psa--11--995--M0,How many Qatari females graduated from North Atlantic College?,58,58,1,equal numerical value / contextual unit,16
+hctqa,hctqa:arxiv--4--4956,hctqa:arxiv--4--4956--M0,What is the OLID dev value for GPT-Neo?,71,71.0,1,equal numerical value / contextual unit,21
+hctqa,hctqa:arxiv--25--10094,hctqa:arxiv--25--10094--M1,Report Test accuracy of LCC nodes On dataset PubMed,67.54,67.54,1,equal numerical value / contextual unit,27
+hctqa,hctqa:psa--11--1013,hctqa:psa--11--1013--M0,How many males studied Computer science in 2017/2018,29,29,1,equal numerical value / contextual unit,15
+hctqa,hctqa:arxiv--10--569,hctqa:arxiv--10--569--M0,When the system is BRIO what is the CNN/Daily mail rogue-2 value?,23.8,23.8,1,equal numerical value / contextual unit,21
+hctqa,hctqa:psa--3--644,hctqa:psa--3--644--M1,In the month of July what is the no vessels that type oil tankers?,0,UNKNOWN,0,no answer,20
+hctqa,hctqa:arxiv--21--9643,hctqa:arxiv--21--9643--M0,"For the TTT technique, what is the score for SF=10 under ""Single-Node (Python)""",97.62,97.62,1,equal numerical value / contextual unit,24
+hctqa,hctqa:arxiv--26--10178,hctqa:arxiv--26--10178--M0,Report p1 of Test for ICM1 dataset,13.2,13.2,1,equal numerical value / contextual unit,27
+hctqa,hctqa:psa--2--287,hctqa:psa--2--287--M2,Report the number of Nights for 2015 for Foreign Nationality guests,"2,997,837",2997837,1,equal numerical value / contextual unit,27
+hctqa,hctqa:census--1--284,hctqa:census--1--284--M0,"For ""Manufacturing"" under ""Great Falls, MT MSA"", what is the value of column ""A"" under All Firms",37,37,1,equal numerical value / contextual unit,18
+hctqa,hctqa:arxiv--26--10179,hctqa:arxiv--26--10179--M0,Report n value of men group in Jan 15th - july 15th 2020,1885,1885,1,equal numerical value / contextual unit,27
+hctqa,hctqa:arxiv--25--10027,hctqa:arxiv--25--10027--M0,Report ACC in Location for A2R methods,87.5,87.5,1,equal numerical value / contextual unit,15
+hctqa,hctqa:psa--4--604,hctqa:psa--4--604--M0,What is the value of container type vessels where the country is Liberia and the number of tonnage is no of vessels?,258,UNKNOWN,0,no answer,12
+hctqa,hctqa:census--2--1234,hctqa:census--2--1234--M0,"For the Spartanburg city, what is the Violent value for 1999 under ""Serious crimes known to police""",623,623,1,equal numerical value / contextual unit,26
+hctqa,hctqa:psa--4--1,hctqa:psa--4--1--M0,What is the value of 2014 Received for particulars of type parcels?,220742,220742,1,equal numerical value / contextual unit,17
+hctqa,hctqa:psa--13--1110,hctqa:psa--13--1110--M0,report the value of mass for CFC-12 in 2012,0.00,3.27,0,different numerical value,12
+hctqa,hctqa:arxiv--13--1778,hctqa:arxiv--13--1778--M0,What is the number of training examples for the Land dataset?,1632,1632,1,equal numerical value / contextual unit,27
+hctqa,hctqa:psa--2--322,hctqa:psa--2--322--M2,What is the number of Non-Qataris Females for the year of 2019,29,29,1,equal numerical value / contextual unit,13
+hctqa,hctqa:pak--1--765,hctqa:pak--1--765--M0,How many people reside in Rural areas who are between the ages of 35 and 39?,95,95,1,equal numerical value / contextual unit,19
+hctqa,hctqa:psa--7--973,hctqa:psa--7--973--M1,How many Qatari women got divorced in April?,52,52,1,equal numerical value / contextual unit,13
+hctqa,hctqa:psa--8--946,hctqa:psa--8--946--M0,How many divorces occurred where the wife was a non qatari living in Al Khor and the husband was a non qatari living in Doha?,1,UNKNOWN,0,no answer,19
+hctqa,hctqa:pak--1--1854,hctqa:pak--1--1854--M1,How many total students were there in secondary school in 2001-02?,1657,1657,1,equal numerical value / contextual unit,11
+hctqa,hctqa:pak--3--1381,hctqa:pak--3--1381--M0,What was the GDP during the years 1970-71,1.23,1.23,1,equal numerical value / contextual unit,21
+hctqa,hctqa:arxiv--23--9836,hctqa:arxiv--23--9836--M1,What is TimescaleDB 3-node result at the host scale of 100000?,4296,4296,1,equal numerical value / contextual unit,27

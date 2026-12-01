@@ -1,0 +1,505 @@
+﻿dataset,table_id,question_id,question,reference,prediction,semantic_label,decision_basis,response_count
+realhitbench,agriculture-table01,251,"Based on the provided data, what is the recorded agricultural export value for October-August 2022?",182526.64,182527,0,different numerical value,3
+realhitbench,business-table10,2297,What is the Saithe of the Scotland in 2022?,752,UNKNOWN,0,no answer,5
+realhitbench,economy-table108,2042,How many urban assistance groups correspond to a group size of 3?,6766,6766,1,equal numerical value / contextual unit,5
+realhitbench,economy-table118,2271,What was the “Total DEL” for 2011-12 as listed in the table?,364015,UNKNOWN,0,no answer,2
+realhitbench,economy-table132,133,What is the relative importance of the “Food and beverages” category in 2022?,14.166,14.166,1,equal numerical value / contextual unit,5
+realhitbench,economy-table86,1163,What is the predicted mid-value for the 2024 Prediction Interval of the 'All food' Consumer Price Index?,2.30,2.6,0,different numerical value,1
+realhitbench,environment-table11,1203,What is the forecasted special levy amount for the City of York Council for the 2022-2023 period?,249154,"£ 139,952.00",0,different numerical value,1
+realhitbench,environment-table32,1816,"Based on the table, which pathogen has a uniform distribution with a range from -0.5 to 4.38?",Cryptosporidium,Cryptosporidium,1,same wording after typography normalization,4
+realhitbench,labor-table62,2153,What percentage of female workers aged 16 to 19 years earn under $350.00 per week? (Final answer should be a decimal with two decimal places.),34.31,74.11,0,different numerical value,1
+realhitbench,religion-table06,2166,What was the percentage of Christians in England and Wales in 2018? (Final answer should be a decimal with one decimal place.),46.7,47.1,0,different numerical value,2
+realhitbench,science-table10,1278,What's the Number of M1 per FOV for M0 in ROI 4 when Time = 0 min?,8,UNKNOWN,0,no answer,2
+realhitbench,science-table10,1279,What's the Number of Engulfed Cells for LPS in ROI 2 when Time = 75 min?,0,0,1,equal numerical value / contextual unit,3
+realhitbench,science-table10,1280,What's the Number of M1 phagocytosising for IFN-y in ROI 2 when Time = 0 min?,20,0,0,different numerical value,2
+realhitbench,science-table10,1281,What's the %Phagocytosis for M2 in ROI 6 when Time = 30 min?,11.11,25.00,0,different numerical value,5
+realhitbench,science-table18,1485,What's the Number of M1 per FOV for M0 in ROI 4 when Time = 75 min?,12,1,0,different numerical value,1
+realhitbench,science-table18,1486,What's the Number of Engulfed Cells for LPS in ROI 2 when Time = 15 min?,22,4,0,different numerical value,1
+realhitbench,science-table18,1487,What's the Number of M1 phagocytosising for IFN-y in ROI 2 when Time = 90 min?,0,0,1,equal numerical value / contextual unit,5
+realhitbench,science-table18,1488,What's the %Phagocytosis for M2 in ROI 4 when Time = 30 min?,55.56,44.44,0,different numerical value,2
+realhitbench,science-table21,1571,How many transformed cells were there for Mouse 2 Basal at 64 days?,0,0,1,equal numerical value / contextual unit,5
+realhitbench,science-table22,1589,What is the value of item2 for Neutral luminal at Day 64? (Accurate to two decimal places),0.16,0.16,1,equal numerical value / contextual unit,5
+realhitbench,science-table28,1620,What is the error bar for basal cells with an estrous cycle number of 4.8412599520656? (Accurate to two decimal places),0.03,0.03,1,equal numerical value / contextual unit,2
+realhitbench,science-table56,2548,Which chromosome does TMB0119a belong to?,Chr.1,UNKNOWN,0,no answer,5
+realhitbench,science-table56,2550,What is the position of NAU3402 on its chromosome?,205.1179154,205.1179154,1,equal numerical value / contextual unit,3
+realhitbench,science-table58,2574,What is the CT value for b-actin in the second replication of Experiment 1 for Set5? (Accurate to two decimal places),15.59,16.63,0,different numerical value,1
+realhitbench,society-table17,1315,"For the intervention of FP - Injectables, how many health workers are involved in each visit?",1,1,1,equal numerical value / contextual unit,5
+realhitbench,society-table17,1317,"For the intervention of Early Initiation of Breastfeeding, what is the number of health workers involved in each visit?",1,1,1,equal numerical value / contextual unit,5
+realhitbench,society-table29,1385,What is the ID number for FP - Implants in 'Int# in LiST'?,4,5,0,different numerical value,5
+realhitbench,society-table29,1388,Which intervention has the ID number 34 in 'Int# in LiST'?,Antibiotics for preterm or prolonged PROM,Safe abortion services,0,"AI residual review: incorrect, incomplete, or ambiguous",4
+realhitbench,society-table41,1445,What is the percentage of women using pills among married women of reproductive age?,50.30%,50.3%,1,equal numerical value / contextual unit,5
+realhitbench,society-table41,1446,How many women of reproductive age were married in 2021?,"5,053,303",5053303,1,equal numerical value / contextual unit,5
+realhitbench,society-table41,1447,What is the percentage of children under 1 year old who received the BCG vaccine?,100.00%,100.0%,1,equal numerical value / contextual unit,5
+realhitbench,society-table41,1448,How many women of reproductive age received folic acid supplementation in 2021?,"9,662,148",UNKNOWN,0,no answer,1
+realhitbench,society-table53,1577,What is the lower bound of the women to men rate ratio for Japan?,1.57,1.57,1,equal numerical value / contextual unit,5
+realhitbench,society-table73,2333,How many adverse decisions were made in March 2009?,491,491,1,equal numerical value / contextual unit,5
+hitab,hitab:312_totto35881-3,ragcell-8e658bc58a96cd268658286d,In which division did Bayer Leverkusen II play during the 1991-92 season?,oberliga nordrhein,oberliga nordrhein,1,same wording after typography normalization,4
+hitab,hitab:312_totto35881-3,ragcell-753b05c37c4161b062ee0a94,How many league goals did Wuppertaler SV score in the 1992-93 season?,3,3,1,equal numerical value / contextual unit,5
+hitab,hitab:312_totto35881-3,ragcell-2a579dd7eacc0441a916e09b,How many league appearances did Suwon Samsung make in 2000?,0,0,1,equal numerical value / contextual unit,2
+hitab,hitab:312_totto35881-3,ragcell-5259c6c366cc86e8d755c059,How many total goals were scored in Japan according to the summary?,45,45,1,equal numerical value / contextual unit,5
+hitab,hitab:312_totto35881-3,ragcell-7b5e8a17cde53175f13c2fd5,How many league cup appearances did Pohang Steelers have in 1993?,1,1,1,equal numerical value / contextual unit,2
+hitab,hitab:312_totto35881-3,ragcell-db8518621523e1164857c2c8,How many league cup goals were scored in Korea Republic according to the summary?,5,5,1,equal numerical value / contextual unit,3
+hitab,hitab:312_totto35881-3,ragcell-b0962cb444df13260c3d3c14,How many total appearances did Kashiwa Reysol have in 2000?,7,7,1,equal numerical value / contextual unit,5
+hitab,hitab:312_totto35881-3,ragcell-fad801d86d5ef6316753558b,How many league goals did Pohang Steelers score in the 1996 season?,10,10,1,equal numerical value / contextual unit,5
+hitab,hitab:312_totto35881-3,ragcell-65e2472ecec60597dea6a985,How many league appearances did Pohang Steelers make in the 1995 season?,24,24,1,equal numerical value / contextual unit,5
+hitab,hitab:312_totto35881-3,ragcell-cacdef9832039d5fb7368dd4,How many league cup goals did Cerezo Osaka score in 1999?,3,3,1,equal numerical value / contextual unit,5
+hitab,hitab:947,ragcell-5b31ce4158d5e072695d1cce,What percentage of future job-seekers with disabilities are currently attending school?,22.4,22.4%,1,equal numerical value / contextual unit,2
+hitab,hitab:947,ragcell-572cceba50c40f423b223288,What percentage of employed persons with disabilities last worked prior to 2007?,..,5.4,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+hitab,hitab:947,ragcell-4168e65bb1b8e53ace567971,"What percentage of unemployed persons with disabilities are single, separated, or widowed?",57.8,57.8%,1,equal numerical value / contextual unit,2
+hitab,hitab:947,ragcell-9e9371b7053b469782f916ae,What percentage of persons completely prevented from working have a less than high school diploma?,47.7,47.7%,1,equal numerical value / contextual unit,2
+hitab,hitab:947,ragcell-7da5c62b7fe986462ada13f9,What percentage of employed persons with disabilities work in sales and service occupations?,25.6,25.6,1,equal numerical value / contextual unit,1
+hitab,hitab:947,ragcell-86034088bd32ec5c144edf8f,What percentage of future job-seekers with disabilities are aged 15 to 24?,24.8,24.8%,1,equal numerical value / contextual unit,2
+hitab,hitab:947,ragcell-0e8a9c60c9a7fb39731c67ec,What percentage of unemployed persons with disabilities have a severe disability?,32.7,32.7%,1,equal numerical value / contextual unit,1
+hitab,hitab:947,ragcell-38538c473200079940b0aa71,What percentage of persons completely prevented from working with disabilities receive social assistance?,31.7,31.7%,1,equal numerical value / contextual unit,1
+hitab,hitab:947,ragcell-76ba0b2134fa8c75eafaf08c,What percentage of employed persons with disabilities have a mild severity of disability?,45.9,45.9%,1,equal numerical value / contextual unit,1
+hitab,hitab:947,ragcell-2d98b3abb7df3fb62aa8dfa8,What percentage of unemployed persons with disabilities are men?,46.8,48.9%,0,different numerical value,1
+hitab,hitab:1787,ragcell-087999ab7441aa427b639d2b,What percentage of aboriginal people are married or common-law?,52,52.0,1,equal numerical value / contextual unit,5
+hitab,hitab:1787,ragcell-b6948bc1e07c16dc574c0c45,What percentage of non-aboriginal people were sexually maltreated only by an adult before age 15?,3,3.0,1,equal numerical value / contextual unit,4
+hitab,hitab:1787,ragcell-4bd46a0e4a1f5a6957915c80,What percentage of aboriginal people reported binge drinking at least once in the month preceding the survey?,30,30.0,1,equal numerical value / contextual unit,4
+hitab,hitab:1787,ragcell-20a4a0e860a2a1da53bc4fff,What percentage of non-aboriginal people think it is very likely or somewhat likely that neighbours call the police if they witness what seems like criminal behaviour?,91,91.0,1,equal numerical value / contextual unit,4
+hitab,hitab:1787,ragcell-1176d0657d94e16b4d8cd05c,What percentage of non-aboriginal people participated in 1 to 10 evening activities during the month preceding the survey?,39,39.0,1,equal numerical value / contextual unit,5
+hitab,hitab:1787,ragcell-3c6db858b7c2e2f4fe6822d9,What percentage of aboriginal people were physically and sexually maltreated by an adult before age 15?,9,UNKNOWN,0,no answer,1
+hitab,hitab:1787,ragcell-b3152aabd893f373f7a5d6da,What percentage of aboriginal people had no evening activities during the month preceding the survey?,7,7.0,1,equal numerical value / contextual unit,3
+hitab,hitab:1787,ragcell-fd6fd5652cc7ab46b709c9ba,What percentage of non-aboriginal people are aged 45 years and older?,52,52.0,1,equal numerical value / contextual unit,2
+hitab,hitab:1787,ragcell-29defc8fe39fc2db48482ef8,"What percentage of aboriginal people are single, never-married?",37,37.0,1,equal numerical value / contextual unit,5
+hitab,hitab:1787,ragcell-743d50d14f9ee1b8fa0c471a,"What percentage of non-aboriginal people are divorced, separated, or widowed?",11,11.0,1,equal numerical value / contextual unit,5
+hitab,hitab:342_totto38911-1,ragcell-1632d4238614e16f12038c6a,How many rushing attempts did the player have in 2006?,344,344,1,equal numerical value / contextual unit,4
+hitab,hitab:342_totto38911-1,ragcell-f688503a15502946389b899f,How many receiving yards did the player have in 2004?,163,163,1,equal numerical value / contextual unit,5
+hitab,hitab:342_totto38911-1,ragcell-44d4250f36668f4f978b7f4a,What was the player's average yards per reception in 2005?,12.2,12.2,1,equal numerical value / contextual unit,4
+hitab,hitab:342_totto38911-1,ragcell-45addb5ae2ee7cd8a89de29f,How many receptions did the player have in 2005?,30,29,0,different numerical value,2
+hitab,hitab:342_totto38911-1,ragcell-7133373b463aa00973825184,What was the player's average yards per rushing attempt for his career?,6.9,6.9,1,equal numerical value / contextual unit,2
+hitab,hitab:342_totto38911-1,ragcell-1aa8f81359097cae3426098f,How many rushing touchdowns did the player score in 2007?,21,21,1,equal numerical value / contextual unit,3
+hitab,hitab:342_totto38911-1,ragcell-fafacd101228a1b874e2a105,How many receiving touchdowns did the player score in 2006?,4,0,0,different numerical value,3
+hitab,hitab:342_totto38911-1,ragcell-7d1dbab4cc1c71d0ce68b713,What was the total rushing yards for the player's career?,"7,962",UNKNOWN,0,no answer,2
+hitab,hitab:342_totto38911-1,ragcell-fa8510d7a297af87fcf4d6b0,What was the player's average yards per rushing attempt in 2004?,6.5,6.5,1,equal numerical value / contextual unit,3
+hitab,hitab:342_totto38911-1,ragcell-80ce69fa9d6905b5805ddd0a,What was the player's total receiving yards in 2007?,484,484,1,equal numerical value / contextual unit,4
+hitab,hitab:729,ragcell-c961b6b6ceaf205806f6cc5f,What was the percentage growth in the total population with a university degree from 2001 to 2016?,66.1,66.1,1,equal numerical value / contextual unit,5
+hitab,hitab:729,ragcell-70ff1dfdd16b0f17ed8852c2,How many Canadian-born individuals aged 25 to 34 had a university degree in 2016?,"1,015,800",UNKNOWN,0,no answer,1
+hitab,hitab:729,ragcell-0fbfd94e379f0145e58b5e3c,What percentage of Canadian-born individuals aged 35 to 64 had a university degree in 2016?,22.1,22.1%,1,equal numerical value / contextual unit,1
+hitab,hitab:729,ragcell-4b61c082af1ea9f04c4ace18,What was the number of long-term immigrants aged 25 to 64 with a university degree in 2011?,"907,300",907300,1,equal numerical value / contextual unit,5
+hitab,hitab:729,ragcell-2421ce2b0976faa26c6db3e8,What percentage of recent immigrants aged 25 to 64 had a university degree in 2001?,33.8,33.8%,1,equal numerical value / contextual unit,1
+hitab,hitab:729,ragcell-a43e15893ed7a05adbbddc27,What percentage of Canadian-born individuals aged 25 to 34 had a university degree in 2011?,28.3,28.3%,1,equal numerical value / contextual unit,1
+hitab,hitab:729,ragcell-92626635a635d91141b52acb,What percentage of long-term immigrants aged 25 to 64 had a university degree in 2006?,24.5,24.5%,1,equal numerical value / contextual unit,1
+hitab,hitab:729,ragcell-b8e20b6c58be5ea3958f3f23,What was the total number of people aged 25 to 64 with a university degree in 2001?,"3,131,700",3131700,1,equal numerical value / contextual unit,5
+hitab,hitab:729,ragcell-dbec0697e0ce298f072f5b44,What was the percentage growth in the number of recent immigrants with a university degree from 2001 to 2016?,92.0,92.0,1,equal numerical value / contextual unit,5
+hitab,hitab:729,ragcell-6d9b3d30b4f96ca7bfa5bad6,What percentage of Canadian-born individuals aged 35 to 64 had a university degree in 2001?,15.9,15.9,1,equal numerical value / contextual unit,5
+hitab,hitab:312_totto35908-4,ragcell-161094f9bedb19158fa055d6,What was the total number of fumbles lost by nyg in all recorded seasons?,55,55,1,equal numerical value / contextual unit,4
+hitab,hitab:312_totto35908-4,ragcell-5a7cc016ff14e6459b54e1d9,How many interceptions did nyg throw in the 2009 regular season?,14,14,1,equal numerical value / contextual unit,5
+hitab,hitab:312_totto35908-4,ragcell-386f08fa3baeb24954f34aae,How many passing touchdowns did nyg have in the 2007 regular season?,23,20,0,different numerical value,1
+hitab,hitab:312_totto35908-4,ragcell-eef0259dda2e9e70121afb94,What was the average yards per rush for nyg in the 2012 regular season?,1.5,1.5,1,equal numerical value / contextual unit,3
+hitab,hitab:312_totto35908-4,ragcell-e3bd64d4a0faf4cc162793f5,How many games did the team nyg play in the 2005 regular season?,16,16,1,equal numerical value / contextual unit,5
+hitab,hitab:312_totto35908-4,ragcell-da74aa96980deff63dca2de0,What was the total passing yards for nyg in the 2015 regular season?,"4,432",4432,1,equal numerical value / contextual unit,5
+hitab,hitab:312_totto35908-4,ragcell-d6317b3bffd507e9737f683a,What was the completion percentage for nyg in the 2006 regular season?,57.7,57.7,1,equal numerical value / contextual unit,5
+hitab,hitab:312_totto35908-4,ragcell-f54d9968ec728d758aae03fe,How many rushing attempts did nyg have in the 2011 regular season?,35,29,0,different numerical value,1
+hitab,hitab:312_totto35908-4,ragcell-30689820bc55f8586e02bc6c,How many passing completions did nyg have in the 2018 regular season?,380,380,1,equal numerical value / contextual unit,4
+hitab,hitab:312_totto35908-4,ragcell-da4fc8a3d98731a827f4faa5,What was the total number of games played by nyg in all recorded seasons?,232,232,1,equal numerical value / contextual unit,4
+hitab,hitab:241_totto27420-4,ragcell-f2f41ec934a74dc36dfda7a8,How many passing touchdowns did the player have in 2012 for Florida?,1,1,1,equal numerical value / contextual unit,3
+hitab,hitab:241_totto27420-4,ragcell-3ba631f5057fe01be43cb916,What was the yards per attempt for passing in 2015 for NC State?,6.7,6.7,1,equal numerical value / contextual unit,5
+hitab,hitab:241_totto27420-4,ragcell-5bcc7d0cca7c3d1556520b46,How many rushing touchdowns did the player score in 2014 for NC State?,3,3,1,equal numerical value / contextual unit,5
+hitab,hitab:241_totto27420-4,ragcell-f62274b71d3c25622b3e98b8,What was the total number of passing completions in the player's career?,499,2644,0,different numerical value,3
+hitab,hitab:241_totto27420-4,ragcell-e872d4e5a6b715e8992441d6,What was the rushing average yards per attempt in 2012 for Florida?,-0.6,-0.6,1,equal numerical value / contextual unit,2
+hitab,hitab:241_totto27420-4,ragcell-0dc127783e5d580f43a906b5,How many passing touchdowns did the player have in 2015 for NC State?,20,20,1,equal numerical value / contextual unit,5
+hitab,hitab:241_totto27420-4,ragcell-239b82e554b257c0f414fb67,What was the rushing yards total for the player's career?,902,"Since there are multiple tables provided, the question cannot be answered definitively without specifying which player's career is being referred to. However, if the question refers to the first table (college statistics), the answer is 7962. If it refers to the second table (college statistics), it is 3433. If it refers to the third table (nfl statistics), it is 13662. If it refers to the fourth table (regular season), it is 7607. If it refers to the fifth table (statistics), it is 31.
+
+Because the specific player is not identified, the answer is UNKNOWN.",0,"AI residual review: incorrect, incomplete, or ambiguous",1
+hitab,hitab:241_totto27420-4,ragcell-5f2352b0755ec335670c8100,How many passing touchdowns did the player have for NC State in 2014?,23,23,1,equal numerical value / contextual unit,5
+hitab,hitab:241_totto27420-4,ragcell-baf357b9aa5b86181ddcdfec,How many rushing attempts did the player have in 2015 for NC State?,139,139,1,equal numerical value / contextual unit,5
+hitab,hitab:241_totto27420-4,ragcell-639a5614eea8da547ffa2687,What was the completion percentage for Florida in 2012?,65.7,65.7,1,equal numerical value / contextual unit,4
+hitab,hitab:77_totto8964-3,ragcell-ccfa4c9929d584535dbd5bc6,What was the population of Arran in 2001?,"5,045",5045,1,equal numerical value / contextual unit,3
+hitab,hitab:77_totto8964-3,ragcell-31c292df4ebce02748367c56,What was the population of Bute in 1961?,"9,793",9793,1,equal numerical value / contextual unit,1
+hitab,hitab:77_totto8964-3,ragcell-f7a29d48d94e332b3ed09316,What was the population change percentage between 1891 and 1931?,7.8%,UNKNOWN,0,no answer,3
+hitab,hitab:77_totto8964-3,ragcell-232980c0c7aee463709b5de5,What was the population of Islay in 1841?,"15,772","15,772",1,equal numerical value / contextual unit,3
+hitab,hitab:77_totto8964-3,ragcell-93903f4487ecd67adf50ce4f,What was the population of South Uist in 1891?,"3,708","2,810",0,different numerical value,1
+hitab,hitab:77_totto8964-3,ragcell-2f5728e25d1913384bc2ee18,What was the population of Great Cumbrae in 1801?,509,509,1,equal numerical value / contextual unit,1
+hitab,hitab:77_totto8964-3,ragcell-32e6858a8896d09258ee3234,"What was the population of Mainland, Shetland in 2011?","18,765",18765,1,equal numerical value / contextual unit,2
+hitab,hitab:77_totto8964-3,ragcell-5f8dd28995bf75ff73860898,What was the population of Mull in 1931?,"2,903",UNKNOWN,0,no answer,3
+hitab,hitab:77_totto8964-3,ragcell-6de0e0f0365825b9efed7bc3,What was the total population of the largest Scottish islands in 1841?,"123,704",116693,0,different numerical value,1
+hitab,hitab:77_totto8964-3,ragcell-06687fdda1929755dc018f6e,"What was the population of Mainland, Orkney in 2001?","15,315",15315,1,equal numerical value / contextual unit,1
+hitab,hitab:1937,ragcell-62ecbc41b969d8a43d7fccf5,What was the median wage and salary income for women with less than secondary school education among employed Metis aged 25 to 54 in Canada in 2017?,"25,393",25393,1,equal numerical value / contextual unit,5
+hitab,hitab:1937,ragcell-05dc77d9247bd9cf67622caf,"What was the median wage and salary income for men with a university certificate, diploma or degree among employed Metis aged 25 to 54 in Canada in 2017?","71,104",71104,1,equal numerical value / contextual unit,5
+hitab,hitab:1937,ragcell-ba2e1d2c755c78782a84d414,What was the median wage and salary income for women with some postsecondary education among employed Metis aged 25 to 54 in Canada in 2017?,"27,178",27178,1,equal numerical value / contextual unit,5
+hitab,hitab:1937,ragcell-43b566518ce82a32b1b0534b,What was the median wage and salary income for men with a postsecondary certificate or diploma below bachelor's level among employed Metis aged 25 to 54 in Canada in 2017?,"63,687",63687,1,equal numerical value / contextual unit,5
+hitab,hitab:1937,ragcell-15a071746967a9dd767d0fc9,What was the total median wage and salary income for women among employed Metis aged 25 to 54 in Canada in 2017?,"37,117",37117,1,equal numerical value / contextual unit,5
+hitab,hitab:1937,ragcell-1d41464c614acf1a4c90f3d8,What was the median wage and salary income for men with a secondary school diploma or equivalent among employed Metis aged 25 to 54 in Canada in 2017?,"52,516",52516,1,equal numerical value / contextual unit,5
+hitab,hitab:1937,ragcell-2e9ed424a4e9dffa691de980,"What was the median wage and salary income for women with a university certificate, diploma or degree among employed Metis aged 25 to 54 in Canada in 2017?","57,842",57842,1,equal numerical value / contextual unit,4
+hitab,hitab:1937,ragcell-c108c879d5ce8e7af290718c,What was the median wage and salary income for men with some postsecondary education among employed Metis aged 25 to 54 in Canada in 2017?,"51,427",51427,1,equal numerical value / contextual unit,5
+hitab,hitab:1937,ragcell-6f6cc9803a9501e536759f80,What was the median wage and salary income for women with a postsecondary certificate or diploma below bachelor's level among employed Metis aged 25 to 54 in Canada in 2017?,"36,563",36563,1,equal numerical value / contextual unit,5
+hitab,hitab:1937,ragcell-015a764c01972fbbe97c6259,What was the median wage and salary income for men with less than secondary school education among employed Metis aged 25 to 54 in Canada in 2017?,"39,727",39727,1,equal numerical value / contextual unit,5
+hitab,hitab:2589,ragcell-2aed96ad4c522d181a3dc3b6,What is the total number of multiple-charge non-intimate partner violence cases that received custody sentences?,"29,321",29321.0,1,equal numerical value / contextual unit,2
+hitab,hitab:2589,ragcell-2f4cc29832306972add7b117,How many single-charge non-intimate partner violence cases were sentenced to fines?,"1,578",4452.0,0,different numerical value,1
+hitab,hitab:2589,ragcell-c69d1c23143b7bcf85dc70d0,What percentage of multiple-charge intimate partner violence cases received probation as the most serious sentence?,43,43%,1,equal numerical value / contextual unit,2
+hitab,hitab:2589,ragcell-8a11ed7556727fb610730059,How many total guilty cases were there for custody sentences?,"33,648",33648.0,1,equal numerical value / contextual unit,1
+hitab,hitab:2589,ragcell-1ba72f05c6dc84876fa0a497,What percentage of total guilty non-intimate partner violence cases were sentenced to other sentences?,8,8,1,equal numerical value / contextual unit,1
+hitab,hitab:2589,ragcell-eebe4c9d8ef0225684a55ce4,What percentage of single-charge intimate partner violence cases received a fine as the most serious sentence?,3,3%,1,equal numerical value / contextual unit,4
+hitab,hitab:2589,ragcell-3ce7b4fa272a06af2c5761f9,How many single-charge non-intimate partner violence cases received probation sentences?,"13,478",21715.0,0,different numerical value,1
+hitab,hitab:2589,ragcell-9287d35bf95bb25c1ac5d8f3,What is the total number of multiple-charge intimate partner violence cases?,"77,366",77366.0,1,equal numerical value / contextual unit,2
+hitab,hitab:2589,ragcell-337c3e8ce04ce211f5b5e871,What is the total number of guilty intimate partner violence cases with a conditional sentence?,"5,137",5137.0,1,equal numerical value / contextual unit,2
+hitab,hitab:2589,ragcell-26c8de83f3cb6910ec769057,How many single-charge intimate partner violence cases received other sentences?,"4,354",4354.0,1,equal numerical value / contextual unit,2
+hitab,hitab:120_totto14023-2,ragcell-8f4eebd754cfba00d97dedd9,What was the peak US 200 chart position for the album 'poses' released in 2001?,117,117,1,equal numerical value / contextual unit,5
+hitab,hitab:120_totto14023-2,ragcell-1a90b1b372f2fb3fe9326fb8,What certification did the 2004 album 'want two' receive from the BPI?,bpi: silver,silver,1,AI residual review: contextually equivalent,5
+hitab,hitab:120_totto14023-2,ragcell-03d51972ee3b4f0213e0f8a1,What was the peak chart position in Belgium for the 2016 album 'take all my loves: 9 shakespeare sonnets'?,89,-,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+hitab,hitab:120_totto14023-2,ragcell-6e8f8148c1ebd39fffa15626,What certification did the 2003 album 'want one' receive from the BPI?,bpi: gold,bpi: gold,1,same wording after typography normalization,1
+hitab,hitab:120_totto14023-2,ragcell-83301c2a47663cd6869e0d21,What was the peak chart position in Canada for the 2007 album 'release the stars'?,7,7,1,equal numerical value / contextual unit,2
+hitab,hitab:120_totto14023-2,ragcell-086c1d7430b7a3e2cc6ef3a3,What certification did the 2010 album 'all days are nights: songs for lulu' receive?,none,none,1,matching reference missing value,5
+hitab,hitab:120_totto14023-2,ragcell-c8cb1ed655e53a8f584d87fc,What was the peak chart position in Denmark for the 2012 album 'out of the game'?,5,22,0,different numerical value,3
+hitab,hitab:120_totto14023-2,ragcell-886492bd957a38e5c5cffb50,What certification did the 2015 album 'prima donna' receive?,none,none,1,matching reference missing value,5
+hitab,hitab:120_totto14023-2,ragcell-9cee1bf5ca2621463d03cc3c,What was the peak chart position in Belgium for the 2004 album 'want two'?,69,69,1,equal numerical value / contextual unit,5
+hitab,hitab:120_totto14023-2,ragcell-1f6d9ed55ef4aabef944f620,What certification did the 2001 album 'poses' receive from the BPI and MC?,bpi: silver mc: gold,bpi: silver mc: gold,1,same wording after typography normalization,5
+hitab,hitab:104_totto12294-0,ragcell-0f7bdd9d11cedc69de066059,How many league goals did Stockport County score in the 1984-85 season?,2,2,1,equal numerical value / contextual unit,5
+hitab,hitab:104_totto12294-0,ragcell-472e1c8b262192abf121b707,What division was Southport playing in during the 1986-87 season?,northern premier league,northern premier league,1,same wording after typography normalization,3
+hitab,hitab:104_totto12294-0,ragcell-4d86282d2e5084b00819a89d,How many FA Cup appearances did Preston North End have in the 1983-84 season?,1,0,0,different numerical value,3
+hitab,hitab:104_totto12294-0,ragcell-006d07a8fd9fcc768c7637bd,What division was Rotherham United playing in during the 1982-83 season?,second division,second division,1,same wording after typography normalization,5
+hitab,hitab:104_totto12294-0,ragcell-7048b88ff60cda292d048f80,What was the total number of appearances for Port Vale in the 1984-85 season?,3,3,1,equal numerical value / contextual unit,5
+hitab,hitab:104_totto12294-0,ragcell-08caf912964589504dec8d64,How many total goals did Everton score in the 1981-82 season?,0,1,0,different numerical value,1
+hitab,hitab:104_totto12294-0,ragcell-c35e3803f1fad62e9a54134d,How many other competition goals did Macclesfield Town score in the 1987-88 season?,1,0,0,different numerical value,2
+hitab,hitab:104_totto12294-0,ragcell-547e2bba8d4724bd364833ce,How many league appearances did Southport make in the 1993-94 season?,26,26,1,equal numerical value / contextual unit,5
+hitab,hitab:104_totto12294-0,ragcell-f3817ab90d456b305e4214ab,How many FA Cup appearances did Southport have in the 1994-95 season?,2,1,0,different numerical value,1
+hitab,hitab:104_totto12294-0,ragcell-7c9440287ec1b9b3bfda4835,What was the total number of appearances for Southport in the 1995-96 season?,47,47,1,equal numerical value / contextual unit,2
+hitab,hitab:2207,ragcell-599055415b52b369f424c773,What percentage of Aboriginal persons admitted to custody in Nunavut was recorded?,100,100,1,equal numerical value / contextual unit,5
+hitab,hitab:2207,ragcell-2178de7dd6553a60c094b244,What percentage of females admitted to custody in Northwest Territories was recorded?,8,8,1,equal numerical value / contextual unit,1
+hitab,hitab:2207,ragcell-1dcc8874a141f9f93b27fbf1,What percentage of Aboriginal persons admitted to community supervision in Saskatchewan was recorded?,73,73,1,equal numerical value / contextual unit,2
+hitab,hitab:2207,ragcell-9282ce539ebc6052788ef216,What percentage of Aboriginal persons admitted to total correctional supervision in the federal jurisdiction was recorded?,27,27,1,equal numerical value / contextual unit,5
+hitab,hitab:2207,ragcell-7aa08293be111b24be441893,What percentage of females admitted to total correctional supervision in total provinces and territories was recorded?,17,17,1,equal numerical value / contextual unit,5
+hitab,hitab:2207,ragcell-2ab779a5ea2e606a15810d2e,What percentage of females admitted to community supervision in Alberta was recorded?,26,26,1,equal numerical value / contextual unit,5
+hitab,hitab:2207,ragcell-33111d03fbd0621d5cdf776e,What percentage of Aboriginal persons admitted to custody in Ontario was recorded?,12,12,1,equal numerical value / contextual unit,4
+hitab,hitab:2207,ragcell-8da30300f06982a6208b578b,What percentage of females admitted to custody in Quebec was recorded?,11,11,1,equal numerical value / contextual unit,4
+hitab,hitab:2207,ragcell-5af917a6fae33f33f42049d8,What is the percentage of Aboriginal persons admitted to community supervision in Prince Edward Island?,5,5,1,equal numerical value / contextual unit,1
+hitab,hitab:2207,ragcell-ba9845f341ec981833f19f13,"In Nova Scotia, what percentage of females were admitted to community supervision?",23,23,1,equal numerical value / contextual unit,5
+hitab,hitab:2537,ragcell-3cd52e6686ed92da20beae34,What was the total number of charges completed in adult criminal court in Canada during the year 2007/2008?,"1,151,509","1,151,509",1,equal numerical value / contextual unit,5
+hitab,hitab:2537,ragcell-c2290fb8daa0922602e6cf62,What was the percent change from the previous year in total charges completed in adult criminal court in Canada for 2013/2014?,-4.0,-4.0,1,equal numerical value / contextual unit,5
+hitab,hitab:2537,ragcell-56ca5b34aaf6fa4859a670d8,How many total cases were completed in adult criminal court in Canada in the year 2010/2011?,"409,957",409957,1,equal numerical value / contextual unit,1
+hitab,hitab:2537,ragcell-52b48838ec9fe4c98076e73d,What was the percent change from the previous year in total cases completed in adult criminal court in Canada for 2014/2015?,-13.5,-13.5,1,equal numerical value / contextual unit,5
+hitab,hitab:2537,ragcell-9731287f771ab49f39c0e33e,What was the total number of cases completed in adult criminal court in Canada during the year 2009/2010?,"410,051","410,051",1,equal numerical value / contextual unit,3
+hitab,hitab:2537,ragcell-2f1e83464d82350fad8208af,What was the percent change from the previous year in total cases completed in adult criminal court in Canada for 2006/2007?,-0.5,-0.5,1,equal numerical value / contextual unit,5
+hitab,hitab:2537,ragcell-069b198325681549c632ea08,What was the total number of charges completed in adult criminal court in Canada during the year 2008/2009?,"1,187,324","1,187,324",1,equal numerical value / contextual unit,5
+hitab,hitab:2537,ragcell-902919102c6565c4b07c8c7c,What was the percent change from the previous year in total charges completed in adult criminal court in Canada for 2011/2012?,-2.3,-2.3,1,equal numerical value / contextual unit,5
+hitab,hitab:2537,ragcell-845ffa127159b000eeebcdd1,What was the total number of charges completed in adult criminal court in Canada during the year 2014/2015?,"992,635","992,635",1,equal numerical value / contextual unit,5
+hitab,hitab:501,ragcell-8ef99140942b2b380f74cfff,What was the fertility rate for women aged 25 to 29 years in Prince Edward Island in 2013?,109.0,106.1,0,different numerical value,1
+hitab,hitab:501,ragcell-1edfd756ceb4b97b9f836ab1,What was the fertility rate for women aged 15 to 19 years in Newfoundland and Labrador in 2012?,14.6,14.6,1,equal numerical value / contextual unit,5
+hitab,hitab:501,ragcell-b950db9d7abecca78b068d17,What was the fertility rate for women aged 30 to 34 years in Nova Scotia in 2014?,97.0,107.1,0,different numerical value,1
+hitab,hitab:501,ragcell-1700b2c7483738a54a2e2638,What was the fertility rate for women aged 35 to 39 years in New Brunswick in 2015?,34.5,57.6,0,different numerical value,1
+hitab,hitab:501,ragcell-b38041f5dc40d5021155225e,What was the fertility rate for women aged 40 to 44 years in Quebec in 2016?,11.3,12.7,0,different numerical value,1
+hitab,hitab:1308,ragcell-9d1eb0fb85bc5c53c311cd9c,What percentage of people with no police contact in the 24 months prior to death were employed all five years in the 5 years prior to death?,29,29,1,equal numerical value / contextual unit,5
+hitab,hitab:1308,ragcell-29010c526bb90c51c6ba03e3,What percentage of people with at least one police contact in the 24 months prior to death were employed one to four years in the 5 years prior to death?,47,47%,1,equal numerical value / contextual unit,2
+hitab,hitab:1308,ragcell-382950efc63372003663f8b2,What percentage of people with no police contact in the 24 months prior to death last held a job in construction?,20,20,1,equal numerical value / contextual unit,4
+hitab,hitab:1308,ragcell-419e785772678e95b24bfd7d,What percentage of people with at least one police contact in the 24 months prior to death last held a job in transportation and warehousing?,5,5,1,equal numerical value / contextual unit,4
+hitab,hitab:1308,ragcell-14f1bc4694062968b441ec2f,What percentage of people with no police contact in the 24 months prior to death received no social assistance in the 5 years prior to death?,45,45%,1,equal numerical value / contextual unit,2
+hitab,hitab:1308,ragcell-d7e4811dce06c4172009eb3c,"What percentage of people with at least one police contact in the 24 months prior to death last held a job in administrative and support, waste management and remediation services?",15,15%,1,equal numerical value / contextual unit,2
+hitab,hitab:1308,ragcell-568566c92a8cd1141e781db2,What percentage of people with no police contact in the 24 months prior to death last held a job in retail trade?,10,10%,1,equal numerical value / contextual unit,2
+hitab,hitab:1308,ragcell-2b70cea70c243b9f22ebd369,What percentage of people with at least one police contact in the 24 months prior to death received social assistance for one to four years in the 5 years prior to death?,34,34,1,equal numerical value / contextual unit,5
+hitab,hitab:1308,ragcell-8a650bfa2c4131063858f5c2,What percentage of people with no police contact in the 24 months prior to death received social assistance for all five years in the 5 years prior to death?,30,30,1,equal numerical value / contextual unit,4
+hitab,hitab:1308,ragcell-4b42c7c8f56f345f0a8cc7dd,What was the mean amount of social assistance most recently received by people with at least one police contact in the 24 months prior to death?,"7,173",7173,1,equal numerical value / contextual unit,5
+hitab,hitab:2608,ragcell-045af5ba8a819124a3ecab89,What was the number of layoffs for employees aged 18 to 64 in Canada in 2004?,755,755,1,equal numerical value / contextual unit,4
+hitab,hitab:2608,ragcell-8427b18e3e419e91bf00ff68,How many employees aged 25 to 54 were there in Canada in January 2006?,"9,563",9563,1,equal numerical value / contextual unit,1
+hitab,hitab:2608,ragcell-8efb868694266bd35cd93db5,What was the number of employees aged 18 to 64 in Canada in January 2011?,"13,555",13555,1,equal numerical value / contextual unit,4
+hitab,hitab:2608,ragcell-cbd89ff728ce406bfb37c7e3,What was the number of hires for employees aged 18 to 64 in Canada in 2010?,"2,604",2604,1,equal numerical value / contextual unit,4
+hitab,hitab:2608,ragcell-6f0d4fc047016bf404d38b3a,How many layoffs were recorded for employees aged 25 to 54 in Canada in 2008?,529,529,1,equal numerical value / contextual unit,4
+hitab,hitab:2608,ragcell-95a3b623858e59e313c1fb93,How many hires were there for employees aged 25 to 54 in Canada in 2007?,"1,732",1732,1,equal numerical value / contextual unit,4
+hitab,hitab:2608,ragcell-12c1b420f151bdc19559f716,What was the number of layoffs for employees aged 18 to 64 in Canada in 2009?,902,902,1,equal numerical value / contextual unit,4
+hitab,hitab:2608,ragcell-787578a7677648fffcb52079,What was the number of employees aged 18 to 64 in Canada in January 2005?,"12,770",12770,1,equal numerical value / contextual unit,4
+hitab,hitab:2608,ragcell-144ef0e5680f63df19cc2af0,How many hires were there for employees aged 25 to 54 in Canada in 2012?,"1,629",1629,1,equal numerical value / contextual unit,4
+hitab,hitab:2608,ragcell-aaaa6c0be8778eb62d7f48fd,How many employees aged 25 to 54 were there in Canada in January 2013?,"10,010",10010,1,equal numerical value / contextual unit,4
+hitab,hitab:433_totto49957-4,ragcell-dd76dc2e194d17089bd910e4,How many rushing touchdowns were recorded in the career statistics?,4,UNKNOWN,0,no answer,1
+hitab,hitab:433_totto49957-4,ragcell-f2e73c6edabe851fe8358863,How many rushing attempts did Philadelphia have in 2014?,5,5,1,equal numerical value / contextual unit,5
+hitab,hitab:433_totto49957-4,ragcell-14c57c5f9217ceb72e85b0d5,What was the rushing yards total for Philadelphia in 2017?,12,3,0,different numerical value,1
+hitab,hitab:433_totto49957-4,ragcell-bf23f6f26ef2492801723dc4,How many interceptions did Dallas throw in 2011?,17,17,1,equal numerical value / contextual unit,5
+hitab,hitab:433_totto49957-4,ragcell-f3cd24098a01b053bae77a4d,What was the total passing yards for Philadelphia in 2015?,"4,995",4995,1,equal numerical value / contextual unit,5
+hitab,hitab:433_totto49957-4,ragcell-37cf0bff7c38b969c0c5cebd,How many rushing attempts did Philadelphia have in 2012?,13,13,1,equal numerical value / contextual unit,5
+hitab,hitab:433_totto49957-4,ragcell-52bf6bcd249edf5cce8b510d,How many passing touchdowns did Philadelphia have in 2018?,36,6,0,different numerical value,1
+hitab,hitab:433_totto49957-4,ragcell-4251e69ea1764abb33827ba5,What was the quarterback rating for Philadelphia in 2013?,122.37,122.37,1,equal numerical value / contextual unit,5
+hitab,hitab:433_totto49957-4,ragcell-8261edc095b10bbb44b06521,What was the passing completion percentage for Philadelphia in 2016?,69.2,69.2,1,equal numerical value / contextual unit,5
+hitab,hitab:433_totto49957-4,ragcell-85ff9b50699d19ccbd9601f7,What was the total number of passing attempts in the career statistics?,"3,962",UNKNOWN,0,no answer,3
+hitab,hitab:1277,ragcell-58eb86fb9a9838f512204672,What percentage of the population aged 12 and older in Canada in 2018 had any type of need fully met?,56.2,56.2%,1,equal numerical value / contextual unit,1
+hitab,hitab:1277,ragcell-b8abf56a392a8f9c576e3fda,"What percentage of people had their need for counselling, therapy or help for problems with personal relationships unmet in Canada in 2018?",34.1,34.1%,1,equal numerical value / contextual unit,1
+hitab,hitab:1277,ragcell-b69cf001775033d2e202980a,"What percentage of the population aged 12 and older in Canada in 2018 had their need for information about problems, treatments or available services partially met?",8.0,8.0%,1,equal numerical value / contextual unit,2
+hitab,hitab:1277,ragcell-a9c41318e0f3046164be2d89,What percentage of the population aged 12 and older in Canada in 2018 had their need for medication fully met?,85.4,85.4%,1,equal numerical value / contextual unit,2
+hitab,hitab:1277,ragcell-00a0653ff572b39610fa0856,What percentage of the population aged 12 and older in Canada in 2018 had their need for other types of care partially met?,15.0,15.0%,1,equal numerical value / contextual unit,1
+hitab,hitab:601,ragcell-44680d7208d823686bf7e653,What percentage of online shoppers fall into the 35 to 44 age group?,92.5,92.5%,1,equal numerical value / contextual unit,1
+hitab,hitab:601,ragcell-2a4df590af3340a51e6e01ac,What percentage of online shoppers belong to the lowest household income quartile?,70.2,70.2%,1,equal numerical value / contextual unit,1
+hitab,hitab:601,ragcell-953ee69ef5d11bbbdfab9bd9,What is the percentage of online shoppers aged 25 to 34?,95.2,95.2,1,equal numerical value / contextual unit,5
+hitab,hitab:601,ragcell-c5826eac126677acb5a2a8a9,What percentage of online shoppers are in the 55 to 64 age group?,78.9,78.9%,1,equal numerical value / contextual unit,1
+hitab,hitab:601,ragcell-7a9580d7d9be85507f00f7a2,What percentage of online shoppers are in the second household income quartile?,81.8,81.8%,1,equal numerical value / contextual unit,1
+hitab,hitab:601,ragcell-278016ff2849a7f127873050,What percentage of online shoppers are aged 45 to 54?,87.3,87.3%,1,equal numerical value / contextual unit,1
+hitab,hitab:601,ragcell-879f35eee329d0d1ec7e89f2,What percentage of online shoppers are in the highest household income quartile?,93.5,93.5%,1,equal numerical value / contextual unit,1
+hitab,hitab:601,ragcell-515538f15da6f54260d54e05,What percentage of online shoppers are aged 65 and over?,63.5,63.5%,1,equal numerical value / contextual unit,1
+hitab,hitab:601,ragcell-7ebb6a9c10446a38abe6193f,What percentage of online shoppers belong to the third household income quartile?,88.8,88.8%,1,equal numerical value / contextual unit,1
+hitab,hitab:1048,ragcell-01af48a8979c57b02bbdc6b1,What percentage of refugees were employed in the manufacturing industry in Canada in 2010?,1.8,1.8,1,equal numerical value / contextual unit,4
+hitab,hitab:1048,ragcell-22a04c63a5ff5cf3c5a412ed,What percentage of dependants immigrants were employed in the offices of physicians industry in Canada in 2010?,1.8,1.8%,1,equal numerical value / contextual unit,1
+hitab,hitab:1048,ragcell-a270ac512503f398157202f5,What percentage of economic immigrants were employed in the computer systems design and related services industry in Canada in 2010?,2.5,2.5%,1,equal numerical value / contextual unit,1
+hitab,hitab:1048,ragcell-15e489fd94133fe363b68046,What is the percent distribution of family immigrants working in the construction of buildings industry in Canada in 2010?,3.5,3.5,1,equal numerical value / contextual unit,5
+hitab,hitab:1048,ragcell-dc25526e153e0581f60a5156,"What is the percent distribution of business immigrants in the accounting, tax preparation, bookkeeping and payroll services industry in Canada in 2010?",1.2,1.2,1,equal numerical value / contextual unit,5
+hitab,hitab:1048,ragcell-156d9504f3db92d5eb501ea5,What is the percent distribution of economic immigrants in knowledge-based industries in Canada in 2010?,13.8,13.8,1,equal numerical value / contextual unit,4
+hitab,hitab:1048,ragcell-3791696390dd7a381aac73ce,What is the percent distribution of refugees in the food services and drinking places industry in Canada in 2010?,1.1,1.1,1,equal numerical value / contextual unit,3
+hitab,hitab:1048,ragcell-abe6c84a71f39614bd42e6de,What percentage of dependants immigrants worked in the services to buildings and dwellings industry in Canada in 2010?,11.9,11.9%,1,equal numerical value / contextual unit,1
+hitab,hitab:1048,ragcell-98c025f58af5aedd78f011b5,What is the percent distribution of business immigrants in the lessors of real estate industry in Canada in 2010?,37.9,37.9,1,equal numerical value / contextual unit,5
+hitab,hitab:1048,ragcell-1501477620d78013b748b59e,What is the percent distribution of family immigrants in the truck transportation industry in Canada in 2010?,5.4,5.4,1,equal numerical value / contextual unit,5
+hitab,hitab:501_totto57234-0,ragcell-652d089b4c7e2daa15691274,How many FA Cup goals did the player score for AFC Telford Utd in the 2014-15 season?,0,0,1,equal numerical value / contextual unit,5
+hitab,hitab:501_totto57234-0,ragcell-675be0b87a1ab132a6d31c92,What division did the player compete in while at Mansfield Town in the 2013-14 season?,league two,league two,1,same wording after typography normalization,5
+hitab,hitab:501_totto57234-0,ragcell-f574bc61a222283dc4b9565e,How many league appearances did the player make for Southport in the 2012-13 season?,32,32,1,equal numerical value / contextual unit,3
+hitab,hitab:501_totto57234-0,ragcell-974087c88c5915fe076a5628,How many total goals did the player score for Oxford City across all seasons?,6,6,1,equal numerical value / contextual unit,5
+hitab,hitab:501_totto57234-0,ragcell-bf8c21d157ff03dd71a6e87c,How many total appearances did the player make for Luton Town across all seasons?,29,29,1,equal numerical value / contextual unit,5
+hitab,hitab:501_totto57234-0,ragcell-ce316eae345dfdf84b1aadb1,How many goals did the player score in the league for Oxford City in the 2017-18 season?,4,4,1,equal numerical value / contextual unit,5
+hitab,hitab:501_totto57234-0,ragcell-1c13d3b21feb78ca72886924,How many FA Cup appearances did the player make for Southport in the 2011-12 season?,1,0,0,different numerical value,3
+hitab,hitab:501_totto57234-0,ragcell-a518f432350ce21a21907e6e,How many league appearances did the player make for Alfreton Town in the 2013-14 season?,2,2,1,equal numerical value / contextual unit,5
+hitab,hitab:501_totto57234-0,ragcell-0120e919895e06c000ffcfea,What was the total number of appearances the player made for Woking in the 2015-16 season?,20,18,0,different numerical value,5
+hitab,hitab:501_totto57234-0,ragcell-ca82568791a27aa542f4e20c,How many league goals did the player score for Havant & Waterlooville in the 2015-16 season?,4,4,1,equal numerical value / contextual unit,5
+hitab,hitab:2633,ragcell-875abdb73cc7847434ac14ef,What was the self-employment rate in New Brunswick in 2018?,11.2,11.2,1,equal numerical value / contextual unit,5
+hitab,hitab:2633,ragcell-ea63f33322c111536a1e101d,What was the self-employment rate in Nova Scotia in 1976?,10.6,10.6,1,equal numerical value / contextual unit,5
+hitab,hitab:2633,ragcell-172037de72338a590b947d2f,What was the self-employment rate in Manitoba in 2018?,14.2,14.2,1,equal numerical value / contextual unit,5
+hitab,hitab:2633,ragcell-c78afa1ee9531e49bf6440f8,What was the self-employment rate in Canada overall in 1976?,12.2,12.2,1,equal numerical value / contextual unit,5
+hitab,hitab:2633,ragcell-178f8460408db3412d5f1c11,What was the self-employment rate in British Columbia in 2018?,17.9,17.9,1,equal numerical value / contextual unit,5
+hitab,hitab:2633,ragcell-5dbbbff78d7a674bd636d533,What was the self-employment rate in Saskatchewan in 1976?,29.2,29.2,1,equal numerical value / contextual unit,5
+hitab,hitab:2633,ragcell-e3737d8b7377cea53f9092f8,What was the self-employment rate in Ontario in 2018?,15.5,15.5,1,equal numerical value / contextual unit,5
+hitab,hitab:2633,ragcell-01651d5d6730562d88d41108,What was the self-employment rate in Prince Edward Island in 1976?,20.0,20.0,1,equal numerical value / contextual unit,5
+hitab,hitab:2633,ragcell-bf43570e04ec68aa312c4d14,What was the self-employment rate in Quebec in 2018?,13.3,13.3,1,equal numerical value / contextual unit,5
+hitab,hitab:2633,ragcell-1f2332410391b293a9da88a8,What was the self-employment rate in Alberta in 2018?,17.2,17.2,1,equal numerical value / contextual unit,5
+hitab,hitab:1979,ragcell-46cbceaa7c8e2898d1f51f09,What was the percentage change in foreign control for the manufacturing sector between the 1997-to-1999 and 2009-to-2011 periods?,-12.1,-12.1,1,equal numerical value / contextual unit,5
+hitab,hitab:1979,ragcell-d09aa372b9877848c2c5623f,What was the average sector output share for the science-based sector from 1997 to 1999?,10.0,10.0,1,equal numerical value / contextual unit,4
+hitab,hitab:1979,ragcell-b26a8bb626738c93d7b4da60,"What was the average sector output share for the food, beverage and tobacco sector from 1973 to 1975?",19.6,19.6,1,equal numerical value / contextual unit,5
+hitab,hitab:1979,ragcell-4588922b7dd463f49b104d6b,What was the average sector output share for the labour-intensive sector from 2009 to 2011?,8.8,8.8,1,equal numerical value / contextual unit,4
+hitab,hitab:1979,ragcell-0e02a32d8e2e782bfaab5cf3,What was the average foreign-controlled market share for the natural-resources-based sector from 2009 to 2011?,48.4,48.4,1,equal numerical value / contextual unit,4
+hitab,hitab:1979,ragcell-f374154914758519fe60bb9a,What was the average foreign-controlled market share for the product-differentiated sector from 1973 to 1975?,56.2,56.2%,1,equal numerical value / contextual unit,2
+hitab,hitab:1979,ragcell-cf08ae9e493206d140a05128,What was the average sector output share for the scale-based sector from 1997 to 1999?,41.8,41.8,1,equal numerical value / contextual unit,5
+hitab,hitab:1979,ragcell-9acce04a635567db062a997c,"What was the average foreign-controlled market share for the food, beverage and tobacco sector from 1997 to 1999?",46.7,46.7,1,equal numerical value / contextual unit,4
+hitab,hitab:1979,ragcell-85892d473973831eb33c44ef,What was the percentage change in foreign control for the science-based sector between the 1973-to-1975 and 1997-to-1999 periods?,-30.0,-30.0,1,equal numerical value / contextual unit,5
+hitab,hitab:1979,ragcell-2d1bd779abe8be27308af22b,What was the percentage change in foreign control for the product-differentiated sector between the 1973-to-1975 and 2009-to-2011 periods?,-39.5,-39.5,1,equal numerical value / contextual unit,5
+hitab,hitab:723,ragcell-f4624dc33b77d7bd4ecc7c1a,What is the mean quantity of dried cannabis used in the past three months by people aged 15 to 24?,18.9,18.9,1,equal numerical value / contextual unit,5
+hitab,hitab:723,ragcell-5df5607be9d595328ed29678,What is the lower limit of the 95% confidence interval for the quantity of dried (flower/leaf) other cannabis used?,26.5,26.5,1,equal numerical value / contextual unit,3
+hitab,hitab:723,ragcell-78bd9fee628a11badf634179,What is the upper limit of the 95% confidence interval for the quantity of dried cannabis used by people aged 25 or older?,35.6,35.6,1,equal numerical value / contextual unit,5
+hitab,hitab:723,ragcell-54e0f803ebc4d06a08ddfbf4,What is the average mean quantity of dried cannabis used in the past three months for the total population aged 15 or older in Canada excluding territories in 2019 quarter 1?,27.5,27.5,1,equal numerical value / contextual unit,5
+hitab,hitab:723,ragcell-4564ac6f66f866e207d1cfef,What is the upper limit of the 95% confidence interval for the average quantity of dried cannabis used in the past three months for females?,34.6,34.6,1,equal numerical value / contextual unit,5
+hitab,hitab:723,ragcell-6a2c62710e7c6a52e36cc43c,What is the lower limit of the 95% confidence interval for the quantity of dried cannabis used weekly?,8.9,8.9,1,equal numerical value / contextual unit,2
+hitab,hitab:723,ragcell-3be218e65f7e193fa81c0eb5,What is the mean quantity of dried cannabis used daily or almost daily in the past three months?,62.6,62.6,1,equal numerical value / contextual unit,5
+hitab,hitab:723,ragcell-250ec1b70c05a550bed91ed5,What is the upper limit of the 95% confidence interval for the quantity of dried cannabis used once or twice?,3.7,3.7,1,equal numerical value / contextual unit,5
+hitab,hitab:723,ragcell-a2ddf858e526e7099f16e78f,What is the lower limit of the 95% confidence interval for the average quantity of dried cannabis used in the past three months for males?,21.3,21.3,1,equal numerical value / contextual unit,5
+hitab,hitab:723,ragcell-33f1fa5cd70e9e726ba10654,What is the mean quantity of dried (flower/leaf) only cannabis used in the past three months?,22.1,22.1,1,equal numerical value / contextual unit,5
+hitab,hitab:920,ragcell-ca1100caaaa23cbf99b23130,What is the percentage of women in Newfoundland and Labrador who experienced total violent victimization since age 15 in 2018?,32.3,32.3,1,equal numerical value / contextual unit,4
+hitab,hitab:920,ragcell-0623358fbbd44b66993a8c98,What is the percentage of men in Newfoundland and Labrador who experienced physical assault since age 15 in 2018?,26.3,26.3,1,equal numerical value / contextual unit,5
+hitab,hitab:920,ragcell-cd86c94c780441fccfc37c21,What is the upper bound of the 95% confidence interval for women in Prince Edward Island who experienced physical assault since age 15 in 2018?,35.0,35.0,1,equal numerical value / contextual unit,5
+hitab,hitab:920,ragcell-8a055202f27aedfe5c03d312,What is the upper bound of the 95% confidence interval for men in Saskatchewan who experienced total violent victimization since age 15 in 2018?,40.6,39.6,0,different numerical value,1
+hitab,hitab:920,ragcell-490a733fcf1f084fb16277c1,What is the lower bound of the 95% confidence interval for women in Manitoba who experienced sexual assault since age 15 in 2018?,29.2,29.2,1,equal numerical value / contextual unit,4
+hitab,hitab:920,ragcell-8fc2c3d00f000091144dcfb8,What is the lower bound of the 95% confidence interval for men in Nova Scotia who experienced sexual assault since age 15 in 2018?,7.8,7.8,1,equal numerical value / contextual unit,2
+hitab,hitab:920,ragcell-b27a3a65c1a54f6563c28ab7,What is the percentage of women in Ontario who experienced total violent victimization since age 15 in 2018?,38.9,38.9,1,equal numerical value / contextual unit,3
+hitab,hitab:920,ragcell-61e70b0faff443b2baaa9c93,What percentage of men in Quebec experienced total violent victimization since age 15 in 2018?,28.2,26.3,0,different numerical value,1
+hitab,hitab:920,ragcell-f965acfd7f248e9ad3b9787f,What is the upper bound of the 95% confidence interval for women in Saskatchewan who experienced physical assault since age 15 in 2018?,27.7,27.7,1,equal numerical value / contextual unit,4
+hitab,hitab:920,ragcell-479e7f81c45273ce59e0d032,What is the percentage of women in British Columbia who experienced sexual assault since age 15 in 2018?,36.5,36.5,1,equal numerical value / contextual unit,4
+hitab,hitab:128_totto15628-4,ragcell-b5ca4e6e02cc4d44595daa79,What is the sales figure recorded for the album 'shadow works'?,none,none,1,matching reference missing value,5
+hitab,hitab:1140,ragcell-d0ebc64537335cb7b4ef5b2e,"What percentage of mothers with pre-birth-year, birth-year, or post-birth-year record of employment received employment insurance in the birth year in 2006?",40.4,40.4,1,equal numerical value / contextual unit,5
+hitab,hitab:1140,ragcell-d3c38d54ae89459ab1291d8a,"In 2002, what percentage of mothers had no record of employment at all but received employment insurance?",10.1,10.1,1,equal numerical value / contextual unit,5
+hitab,hitab:1140,ragcell-9aedc410e572f09ed011dce1,"In 2010, what percentage of mothers with no record of employment for parental leave received employment insurance and took temporary leave?",6.4,6.4%,1,equal numerical value / contextual unit,1
+hitab,hitab:1140,ragcell-32e2a245d8b275dc6ca37a10,What was the percentage of mothers who took other permanent leave without a record of employment for parental leave and received employment insurance in 2008?,2.5,2.5,1,equal numerical value / contextual unit,5
+hitab,hitab:1140,ragcell-62d4025bd44a0e06fb0b6dd5,What percentage of fathers took temporary leave without a record of employment for parental leave and received employment insurance in 2012?,18.4,18.4%,1,equal numerical value / contextual unit,1
+hitab,hitab:1140,ragcell-41dc6bc6fdc154965d02b161,What was the total percentage of mothers who received employment insurance in 1998?,52.1,52.1,1,equal numerical value / contextual unit,5
+hitab,hitab:1140,ragcell-90e5cf85ad56d1f77b23b10e,What was the percentage of mothers who received employment insurance after the child's birth year with a record of employment in 2004?,2.8,2.8,1,equal numerical value / contextual unit,5
+hitab,hitab:1140,ragcell-a83e06c64aaa0155ddbbadd3,What percentage of mothers permanently quit after receiving employment insurance without a record of employment for parental leave in 2000?,1.3,1.3%,1,equal numerical value / contextual unit,2
+hitab,hitab:1140,ragcell-7b9375e71eaf65846718a70c,"In 2006, what percentage of fathers with a record of employment received employment insurance after the child's birth year?",2.0,2.0,1,equal numerical value / contextual unit,3
+hitab,hitab:1140,ragcell-f02a21714b2b16b2ef3888b2,What percentage of fathers had no record of employment at all but received employment insurance in 2008?,3.0,3.0%,1,equal numerical value / contextual unit,1
+hitab,hitab:402_totto46543-0,ragcell-01c0d340ca63f1b7246f6df0,How many rushing touchdowns did the player score in 1998?,12,12,1,equal numerical value / contextual unit,4
+hitab,hitab:402_totto46543-0,ragcell-3f8118f17959593340bff22d,What was the player's average yards per rushing attempt in the 1997 season?,4.6,4.6,1,equal numerical value / contextual unit,3
+hitab,hitab:402_totto46543-0,ragcell-b8c4af49ec71259e72e35301,How many receiving touchdowns did the player score in their career?,8,UNKNOWN,0,no answer,1
+hitab,hitab:402_totto46543-0,ragcell-d54613593cc29b50737bbd0f,What was the player's average yards per reception in the 1999 season?,12.9,8.7,0,different numerical value,3
+hitab,hitab:402_totto46543-0,ragcell-91dcbf2310bdda448a9fc5eb,What was the player's longest rushing run in the 1999 season?,38,UNKNOWN,0,no answer,1
+hitab,hitab:402_totto46543-0,ragcell-63baa2e7a7a0bea22a152340,What was the player's average receiving yards per reception in the 1998 season?,15.2,15.2,1,equal numerical value / contextual unit,5
+hitab,hitab:402_totto46543-0,ragcell-3055f9629a7ae2b38511fd60,How many receiving yards did the player accumulate in the 1997 season?,37,37,1,equal numerical value / contextual unit,3
+hitab,hitab:402_totto46543-0,ragcell-9d7b655db1e9e1dba60f1436,What was the player's average rushing yards per attempt over their career?,4.9,4.9,1,equal numerical value / contextual unit,2
+hitab,hitab:402_totto46543-0,ragcell-0b426eb7386e3ee231c289e2,What was the player's average rushing yards per game in 1999?,125.7,125.7,1,equal numerical value / contextual unit,4
+hitab,hitab:402_totto46543-0,ragcell-f14bcffcf43f85a819b9461b,How many receptions did the player have in the 1998 season?,25,25,1,equal numerical value / contextual unit,5
+hitab,hitab:1469,ragcell-1758523267133391ec969ccc,How many people spoke non-indigenous languages at home as a single language in Canada in 2016?,"2,136,290","2,136,290",1,equal numerical value / contextual unit,5
+hitab,hitab:1469,ragcell-d5d88ceab39e24f4c5d97ca3,What percentage of people who spoke French at home in Canada in 2016 reported it as a single language?,74.6,74.6,1,equal numerical value / contextual unit,5
+hitab,hitab:1469,ragcell-837ce51473b3850ff3204fed,What percentage of people who spoke indigenous languages at home in Canada in 2016 reported speaking multiple languages?,75.9,75.9,1,equal numerical value / contextual unit,5
+hitab,hitab:1469,ragcell-38091384b72cf3cd9f146237,How many people spoke non-official languages at home as multiple languages in Canada in 2016?,"5,399,860","5,399,860",1,equal numerical value / contextual unit,5
+hitab,hitab:1469,ragcell-f896e067748519b42db8fc10,What is the total number of people who spoke any language at home in Canada in 2016?,"34,767,250","32,471,695",0,different numerical value,4
+hitab,hitab:1469,ragcell-a47fe36bc7c63080851eeac2,How many people spoke English at home as multiple languages in Canada in 2016?,"6,141,290","6,141,290",1,equal numerical value / contextual unit,5
+hitab,hitab:1469,ragcell-17dd01fa07d802547cfda996,How many people spoke indigenous languages at home as a single language in Canada in 2016?,"55,175","55,175",1,equal numerical value / contextual unit,5
+hitab,hitab:1469,ragcell-3c354ef3d1c9beae67c59c14,What is the total number of people who spoke French at home in Canada in 2016?,"8,152,115",8152115,1,equal numerical value / contextual unit,1
+hitab,hitab:1469,ragcell-de2a196e09114dac9195664b,What percentage of people who spoke English at home in Canada in 2016 reported speaking it as a single language?,76.3,76.3,1,equal numerical value / contextual unit,5
+hitab,hitab:1469,ragcell-bf0c7424230c186afc47ec1e,What percentage of people who spoke non-official languages at home in Canada in 2016 reported speaking multiple languages?,71.1,71.1,1,equal numerical value / contextual unit,5
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-3f3f70c74f951a5fd5a0776c,"What percentage of nonveteran civilian college graduates are Asian, non-hispanic?",9.8,2.0,0,different numerical value,4
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-e8c6564049f31e215013267d,What percentage of veteran women civilian college graduates are 45-54 years old?,38.7,38.7,1,equal numerical value / contextual unit,2
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-ceaa65e7c589ff6fbe7cfeba,What percentage of veteran men civilian college graduates have one or more disabilities?,26.9,13.4,0,different numerical value,1
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-c3409351843b16e7b3c4e607,What percentage of nonveteran men civilian college graduates are 35-44 years old?,21.3,21.3,1,equal numerical value / contextual unit,2
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-6d1ca3db5806c4d5df4e334e,What percentage of veteran civilian college graduates are Hispanic?,6.8,8.5%,0,different numerical value,1
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-6ebc3ca65c91bee85ddcdb19,What percentage of nonveteran women civilian college graduates have no disability?,87,87.0,1,equal numerical value / contextual unit,4
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-3c38d5b35ffaf22e65de94ac,What percentage of veteran men civilian college graduates are 55-64 years old?,21.5,18.9%,0,different numerical value,1
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-a153ee8299c7e20c7cdb118c,What percentage of veteran women civilian college graduates are 34 or younger?,10.7,25.0,0,different numerical value,1
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-3a1ab9fe8497a8d74699f466,"What percentage of nonveteran men civilian college graduates are black, non-hispanic?",5.7,5.7,1,equal numerical value / contextual unit,5
+hitab,hitab:144_69_nscg17-ib19300-tab002,ragcell-132b39f9b9f127a971e90ad0,"What percentage of nonveteran civilian college graduates are white, non-hispanic?",72.1,77.8,0,different numerical value,2
+hitab,hitab:1820,ragcell-c91606d012963845ae45d92a,"How many hours on average do people with good health spend engaging in civic, religious and organizational activities?",1.9,1.9,1,equal numerical value / contextual unit,2
+hitab,hitab:1820,ragcell-90ef296d9f44fbdcd0f0bd79,What is the participation rate percentage for people with excellent or very good health engaging in leisure and physical activities?,45,45,1,equal numerical value / contextual unit,5
+hitab,hitab:1820,ragcell-4d26ffdcae7c897da367c64b,How many hours on average do people with fair or poor health spend using technology?,2.3,2.3,1,equal numerical value / contextual unit,5
+hitab,hitab:1820,ragcell-d0d57a7beb93ea93b4ef0dfe,What is the participation rate percentage for people with fair or poor health reading?,32,32,1,equal numerical value / contextual unit,5
+hitab,hitab:1820,ragcell-ea62a2c6192ef10108744d99,How many hours on average do people with excellent or very good health spend socializing and communicating?,2.3,2.3,1,equal numerical value / contextual unit,5
+hitab,hitab:1820,ragcell-1983a452e4a7afbdc8ae6e51,How many hours on average do people with good health spend watching television and videos?,4.2,4.2,1,equal numerical value / contextual unit,5
+hitab,hitab:1820,ragcell-c510d81a6dfa12b942fe9693,How many hours on average do people with fair or poor health spend sleeping?,9.5,9.5,1,equal numerical value / contextual unit,5
+hitab,hitab:1820,ragcell-e11776f13144800fe28c10b0,What is the participation rate percentage for people with good health socializing and communicating?,41,41,1,equal numerical value / contextual unit,5
+hitab,hitab:1820,ragcell-43f8fcaaa6b7579ff4bbc7e8,What is the participation rate percentage for people with excellent or very good health using technology?,32,32,1,equal numerical value / contextual unit,5
+hitab,hitab:1820,ragcell-97fc4a4442716a18b127d323,"What is the participation rate percentage for people with fair or poor health engaging in civic, religious and organizational activities?",5,5,1,equal numerical value / contextual unit,5
+hitab,hitab:316,ragcell-5fab3aafd7c493f0e45da7f6,What is the hazard ratio for women who are underweight according to BMI with correction?,1.50,1.5,1,equal numerical value / contextual unit,5
+hitab,hitab:316,ragcell-f8f4403645f96bcf36c5c411,What is the hazard ratio for men who are light smokers?,1.92,1.92,1,equal numerical value / contextual unit,5
+hitab,hitab:316,ragcell-7d489b500b5fa44963daf918,What is the hazard ratio for women who are heavy smokers?,2.91,2.91,1,equal numerical value / contextual unit,5
+hitab,hitab:316,ragcell-7d90fed758712cfe7f55112a,What is the hazard ratio for men who eat more than 5 fruit and vegetable servings per day?,1.00,1.0,1,equal numerical value / contextual unit,5
+hitab,hitab:316,ragcell-f6883d5d8f0532ca25c5fd4a,What is the hazard ratio for women who are classified as obese i by BMI with correction?,0.91,0.91,1,equal numerical value / contextual unit,5
+hitab,hitab:316,ragcell-3db866a4fabbfe2a91a329e1,What is the hazard ratio for men who do more than 60 minutes of physical activity per day?,1.00,1.0,1,equal numerical value / contextual unit,5
+hitab,hitab:316,ragcell-00952a74ec69d7cd3c906653,What is the hazard ratio for women who do no physical activity per day?,2.04,2.04,1,equal numerical value / contextual unit,3
+hitab,hitab:316,ragcell-33b143cb56f8257cbc66424b,What is the hazard ratio for men who are former smokers?,1.23,1.23,1,equal numerical value / contextual unit,5
+hitab,hitab:316,ragcell-5beb4ef514dd5b04a0c96055,What is the hazard ratio for men who are overweight according to BMI with correction?,0.87,0.87,1,equal numerical value / contextual unit,5
+hitab,hitab:316,ragcell-0f2446ae221399be1b80ade1,What is the hazard ratio for women who eat no fruit and vegetable servings per day?,1.71,1.71,1,equal numerical value / contextual unit,5
+hitab,hitab:1340,ragcell-20c7b6c3da5c50344d3ccc90,What was the percent change in rate for ecstasy - possession offences from 2018 to 2019?,-20,-20,1,equal numerical value / contextual unit,5
+hitab,hitab:1340,ragcell-506becbef1f64ff07bed8b6b,What was the rate of opioids (not heroin) - possession offences in 2019?,6,6,1,equal numerical value / contextual unit,2
+hitab,hitab:1340,ragcell-09b3b2ae084221e316f2919f,What was the number of other drugs - possession offences in 2019?,"7,964",7964,1,equal numerical value / contextual unit,4
+hitab,hitab:1340,ragcell-1dbcc1a38457ee7afa8e4cec,What was the number of cannabis - trafficking offences in 2018?,"3,387",3387,1,equal numerical value / contextual unit,5
+hitab,hitab:1340,ragcell-1bbefe1b271def289b809505,What was the rate of opioids (not heroin) - trafficking offences in 2018?,3,3,1,equal numerical value / contextual unit,2
+hitab,hitab:1340,ragcell-42f9f5c6c46a96f6dd581d7d,What was the rate of other drugs - trafficking offences in 2019?,14,14,1,equal numerical value / contextual unit,4
+hitab,hitab:1340,ragcell-98358dd067044b4e506e95ae,What was the number of heroin - production or importation/exportation offences in 2019?,140,140,1,equal numerical value / contextual unit,5
+hitab,hitab:1340,ragcell-2c0ac5f57baf91f55a7c2cb4,What was the percent change in rate for total other drug offences from 2018 to 2019?,9,47,0,different numerical value,1
+hitab,hitab:1340,ragcell-95043539b063b3526c958d87,What was the number of ecstasy - production or importation/exportation offences in 2018?,805,805,1,equal numerical value / contextual unit,5
+hitab,hitab:1340,ragcell-12cde40af020568377cd9aa8,What was the rate of cannabis - possession offences in 2018?,71,71,1,equal numerical value / contextual unit,5
+hitab,hitab:2022,ragcell-b809a5147db944be942948e1,What is the percentage of the population in the 'z - retired postal code' delivery mode type with postal codes linked to 2 dissemination areas?,24.47,24.47,1,equal numerical value / contextual unit,2
+hitab,hitab:2022,ragcell-0ed7feea62afc1f5414c3ba1,What is the percentage of the population in British Columbia with postal codes linked to 5 or more dissemination areas?,5.99,5.99,1,equal numerical value / contextual unit,3
+hitab,hitab:2022,ragcell-fd09ad2c7d9afbf18ac67b1d,What is the population of the 'core' population centre or rural area type?,"24,401,500",24401500.0,1,equal numerical value / contextual unit,2
+hitab,hitab:2022,ragcell-fe769389974633cc4d95ad06,What percentage of the population in the 'fringe' population centre or rural area type has postal codes linked to 1 dissemination area?,52.31,52.31%,1,equal numerical value / contextual unit,1
+hitab,hitab:2022,ragcell-605d8569d3ee6dd6029378a6,What is the percentage of the population in Nunavut with postal codes linked to 3 dissemination areas?,40.55,40.55,1,equal numerical value / contextual unit,5
+hitab,hitab:2022,ragcell-74cfebd45798882de28e7e77,What is the percentage of the population in Saskatchewan with postal codes linked to 4 dissemination areas?,4.61,5.53,0,different numerical value,1
+hitab,hitab:2022,ragcell-2d9cce91889c2a09313734b1,What percentage of the population in Manitoba has postal codes linked to 2 dissemination areas?,9.89,9.89,1,equal numerical value / contextual unit,5
+hitab,hitab:2022,ragcell-160f02dd6746abe0eb85643a,What is the population of the 'a - urban street address' delivery mode type?,"24,812,400",24812400.0,1,equal numerical value / contextual unit,5
+hitab,hitab:2022,ragcell-c1498a904c41603866cced89,What percentage of the population in the 'h - rural route' delivery mode type has postal codes linked to 5 or more dissemination areas?,80.16,80.16%,1,equal numerical value / contextual unit,2
+hitab,hitab:2022,ragcell-7d7478ebcd0787082c08c4a8,What is the percentage of the population in Alberta with postal codes linked to 1 dissemination area?,72.35,72.35,1,equal numerical value / contextual unit,5
+hitab,hitab:475_totto54188-3,ragcell-bd817bd66fac6989d696f0ec,How many total appearances did the player make for Ajax in the 2009-10 season?,47,33,0,different numerical value,4
+hitab,hitab:475_totto54188-3,ragcell-009ec75825a97b8b2fd4d88e,How many goals did the player score in the league for Liverpool in the 2013-14 season?,31,31,1,equal numerical value / contextual unit,5
+hitab,hitab:475_totto54188-3,ragcell-431951d8ff3bc4373e7bd893,How many league appearances did the player make for Ajax in the 2007-08 season?,33,33,1,equal numerical value / contextual unit,5
+hitab,hitab:475_totto54188-3,ragcell-951d61cf0b2ec2ba6077f22f,What was the total number of goals scored by the player for Barcelona in the 2015-16 season?,59,40,0,different numerical value,2
+hitab,hitab:475_totto54188-3,ragcell-222fd13ca909a2baa4369be6,How many goals did the player score in continental competitions for Liverpool in the 2012-13 season?,4,4,1,equal numerical value / contextual unit,4
+hitab,hitab:475_totto54188-3,ragcell-c3c969760efdab159ce38013,How many national cup appearances did the player make for Barcelona in the 2014-15 season?,6,6,1,equal numerical value / contextual unit,2
+hitab,hitab:475_totto54188-3,ragcell-ffb5238412195c4cf5caf20a,How many goals did the player score in other competitions for Barcelona in the 2016-17 season?,1,3,0,different numerical value,1
+hitab,hitab:475_totto54188-3,ragcell-63cd2daef257fbadccc32e5d,What was the total number of appearances the player made in his career?,607,171,0,different numerical value,1
+hitab,hitab:475_totto54188-3,ragcell-bd159cd025495fb95694d049,How many league cup appearances did the player make for Liverpool in the 2011-12 season?,4,4,1,equal numerical value / contextual unit,3
+hitab,hitab:475_totto54188-3,ragcell-876b40a188f3982f28a81369,How many national cup goals did the player score for Ajax in the 2009-10 season?,8,UNKNOWN,0,no answer,1
+hitab,hitab:2656,ragcell-d544f6d96bba41542c923153,How many fathers are in the sample size for the Black second generation group?,"7,416",7416,1,equal numerical value / contextual unit,5
+hitab,hitab:2656,ragcell-3530ec223df3fa0c64f5856c,What percentage of fathers in the Japanese second generation group have a university degree?,38.1,38.1%,1,equal numerical value / contextual unit,1
+hitab,hitab:2656,ragcell-2f7e7f9d22c18fd29777f973,How many mothers are in the sample size for the Korean second generation group?,935,935,1,equal numerical value / contextual unit,5
+hitab,hitab:2656,ragcell-1ecf115e2a729583d0d84c90,What is the percentage of mothers with a university degree in the Filipino second generation group?,35.9,35.9,1,equal numerical value / contextual unit,5
+hitab,hitab:2656,ragcell-cfc7525ec1ee7b1971085a90,What percentage of fathers in the West Asian/Arab second generation group have a university degree?,33.7,33.7%,1,equal numerical value / contextual unit,1
+hitab,hitab:2656,ragcell-341d69eb946c93d949813490,How many fathers are in the sample size for the White second generation group?,"74,368",74368,1,equal numerical value / contextual unit,5
+hitab,hitab:2656,ragcell-5b4aac9ab719875867b7f8a7,How many mothers are in the sample size for the Latin American second generation group?,"2,644",2644,1,equal numerical value / contextual unit,3
+hitab,hitab:2656,ragcell-8d71beefc568857cd17e8869,What is the percentage of mothers with a university degree among third-plus generation whites?,10.6,10.6,1,equal numerical value / contextual unit,5
+hitab,hitab:2656,ragcell-1ad46ea4eb10d461213b3a9f,How many fathers are in the sample size for all second generation groups?,"117,167",117167,1,equal numerical value / contextual unit,5
+hitab,hitab:2656,ragcell-caf5b007d065a7796ca21eb2,What percentage of fathers in the Southeast Asian second generation group have a university degree?,18.5,18.5%,1,equal numerical value / contextual unit,1
+hitab,hitab:284_totto32337-0,ragcell-8eb7b127391a4f25187d0026,How many games did the player play in 2001 for team 'pit'?,11,11,1,equal numerical value / contextual unit,4
+hitab,hitab:284_totto32337-0,ragcell-07d3dcf349b8268bb1b0254c,How many fumbles did the player lose in 2002 with team 'pit'?,1,1,1,equal numerical value / contextual unit,2
+hitab,hitab:284_totto32337-0,ragcell-0085175e22d7e7cbe2f7e513,How many rushing touchdowns did the player score in his career?,91,"Since the question does not specify which player to look at, and multiple tables are provided for different players, the answer cannot be determined.
+
+UNKNOWN",0,"AI residual review: incorrect, incomplete, or ambiguous",1
+hitab,hitab:284_totto32337-0,ragcell-c54f5ef5f10c61455dacf88a,How many games did the player start for the team 'lar' in 1994?,16,16,1,equal numerical value / contextual unit,5
+hitab,hitab:284_totto32337-0,ragcell-f9124147d12df5bea048d4d6,What was the average yards per rush for the player in 1998 with team 'pit'?,3.8,3.8,1,equal numerical value / contextual unit,5
+hitab,hitab:284_totto32337-0,ragcell-ccc6b5031bbfed29c3bb0b91,How many rushing attempts did the player have in 1999 for team 'pit'?,299,299,1,equal numerical value / contextual unit,4
+hitab,hitab:284_totto32337-0,ragcell-ff596eb19dcdf50f17c27237,What was the longest rushing yard gained by the player in 1996 with team 'pit'?,50,50,1,equal numerical value / contextual unit,5
+hitab,hitab:284_totto32337-0,ragcell-2b23bf89bc09e8b75d9377fc,What was the total rushing yards for the player in 2000 with team 'pit'?,"1,341",1341,1,equal numerical value / contextual unit,4
+hitab,hitab:284_totto32337-0,ragcell-9f1f87732f5028320fffc263,How many games did the player play in 2005 for team 'pit'?,12,12,1,equal numerical value / contextual unit,4
+hitab,hitab:284_totto32337-0,ragcell-e722241a3cba76afd589a781,How many rushing touchdowns did the player score in 2004 with team 'pit'?,13,29,0,different numerical value,1
+hitab,hitab:246,ragcell-8cde3b3abdb6838169d3e139,"What is the average number of children aged 0 to 14 among couples with children for the total refugee population who resettled in Canada between January 1, 2015, and May 10, 2016?",2.6,2.6,1,equal numerical value / contextual unit,5
+hitab,hitab:246,ragcell-611f724c16b4413711afa9bf,"What proportion of persons living outside a census family is reported for refugees from Afghanistan who resettled in Canada between January 1, 2015, and May 10, 2016?",3.5,3.5%,1,equal numerical value / contextual unit,2
+hitab,hitab:246,ragcell-f4f13669902487f3ecdcf169,"What is the average number of people per household for refugees from other countries who resettled in Canada between January 1, 2015, and May 10, 2016?",3.7,3.7,1,equal numerical value / contextual unit,5
+hitab,hitab:246,ragcell-e9c2951d0355b25f9343d04b,What proportion of couples with children in the family is recorded for Eritrean refugees in Canada in 2016?,62.0,62.0%,1,equal numerical value / contextual unit,2
+hitab,hitab:246,ragcell-4d57b223b7c7115c154470c4,What proportion of households with only one person is reported for refugees from Iraq in Canada during the 2015-2016 period?,13.4,13.4,1,equal numerical value / contextual unit,4
+hitab,hitab:246,ragcell-da1e5c41653308fa3c2dbfa7,What proportion of households with only one person is reported for the total refugees excluding Syria who resettled in Canada in 2016?,12.0,UNKNOWN,0,no answer,1
+hitab,hitab:246,ragcell-f3e9e7e9a81be5871ef93082,What proportion of persons living outside a census family is reported for refugees from the Democratic Republic of the Congo in Canada in 2016?,25.7,25.7%,1,equal numerical value / contextual unit,2
+hitab,hitab:246,ragcell-8f94fb1f78df212bb5831cbe,What is the average number of children aged 0 to 14 among couples with children from Afghanistan who resettled in Canada in 2016?,2.4,2.4,1,equal numerical value / contextual unit,5
+hitab,hitab:449,ragcell-cfa933cc1fdfd7a5dc20f841,What percentage of male victims were senior non-commissioned members in 2018?,0.7,0.7%,1,equal numerical value / contextual unit,1
+hitab,hitab:449,ragcell-037fdcca0a3278a2d94a695f,What was the percentage of female victims with disabilities in 2018?,f,UNKNOWN,0,no answer,1
+hitab,hitab:449,ragcell-985d183d6625526e03a174f7,How many total victims were junior non-commissioned members in 2018?,610,610.0,1,equal numerical value / contextual unit,2
+hitab,hitab:449,ragcell-3df18d8b6c96d7c6bae81a94,How many total victims were non-indigenous persons in 2016?,910,910.0,1,equal numerical value / contextual unit,2
+hitab,hitab:449,ragcell-cec73112850404f85a284c55,What was the percentage of female victims in the Military Personnel Command in 2016?,4.4,4.4,1,equal numerical value / contextual unit,2
+hitab,hitab:449,ragcell-83a1770a395cd8039231e747,What percentage of male victims were in the Royal Canadian Navy in 2016?,1.7,1.7%,1,equal numerical value / contextual unit,1
+hitab,hitab:449,ragcell-bc016a7d13d34cd439c90370,How many total victims were persons without disabilities in 2018?,830,UNKNOWN,0,no answer,3
+hitab,hitab:449,ragcell-3a9a30aad78e796fc59d7ad8,What was the percentage of male victims aged 50 years and older in 2018?,0.4,UNKNOWN,0,no answer,3
+hitab,hitab:449,ragcell-f72ee7a1e7100576179d9fd2,What was the number of total victims in the 'other' environmental command category in 2016?,100,100.0,1,equal numerical value / contextual unit,2
+hitab,hitab:449,ragcell-1adcdee63b73e491bf2140a9,What was the percentage of female victims who were visible minorities in 2018?,6.8,UNKNOWN,0,no answer,1
+hitab,hitab:223,ragcell-aa2fb7197e0a8076fc8bc6eb,What is the average diastolic blood pressure for women in the Canadian household population aged 20 to 79?,69.5,70.3,0,different numerical value,4
+hitab,hitab:223,ragcell-8ca1f32c4dfaeebec99dda92,What is the average total cholesterol level for men in the Canadian household population aged 20 to 79?,5.0,UNKNOWN,0,no answer,1
+hitab,hitab:223,ragcell-34ea1f3e9f1a5ed103dcd22c,What is the average systolic blood pressure for the total Canadian household population aged 20 to 79?,112.6,112.6,1,equal numerical value / contextual unit,5
+hitab,hitab:223,ragcell-82c81ae7ca7876b93785e8ce,What is the average HDL cholesterol level for women in the Canadian household population aged 20 to 79?,1.5,UNKNOWN,0,no answer,1
+hitab,hitab:223,ragcell-bfb4a756950cc018257eaa27,What is the average total cholesterol to HDL ratio for the total Canadian household population aged 20 to 79?,3.9,4.2,0,different numerical value,1
+hitab,hitab:223,ragcell-8095a61b5c129eb10ad6a92e,What percentage of men in the Canadian household population aged 20 to 79 walk less than 1 hour per week for utilitarian purposes?,40.1,34.2%,0,different numerical value,2
+hitab,hitab:223,ragcell-fc88bbc20933cdc6dc258386,What percentage of women in the Canadian household population aged 20 to 79 have a university education?,27.7,27.7%,1,equal numerical value / contextual unit,2
+hitab,hitab:223,ragcell-ef12f8152f37dd946bfce801,"What percentage of the total Canadian household population aged 20 to 79 has a household income of $80,000 or more?",40.6,40.6%,1,equal numerical value / contextual unit,2
+hitab,hitab:223,ragcell-4a9ad5e88ad0be0863aa2f2d,What is the average moderate-to-vigorous physical activity minutes per day for men in the Canadian household population aged 20 to 79?,26.1,22.7,0,different numerical value,1
+hitab,hitab:223,ragcell-ca286ef3a5abdb811c20d21e,What is the average sedentary physical activity minutes per day for women in the Canadian household population aged 20 to 79?,590.3,584.6,0,different numerical value,1
+hitab,hitab:933,ragcell-7baf3a5f2e94bbb2e9eca84d,How many completed drug-related cases involving methamphetamines resulted in a guilty verdict?,"1,594",1594,1,equal numerical value / contextual unit,2
+hitab,hitab:933,ragcell-cef6fdff387f570d1c0615b5,How many completed cases related to drug supply involving heroin were acquitted?,22,3,0,different numerical value,1
+hitab,hitab:933,ragcell-3a7356d79288fc405838a525,What is the total number of completed drug-related cases involving other CDSA drugs?,"16,075",137182,0,different numerical value,1
+hitab,hitab:933,ragcell-817b1d9dc16eb967bb56b07d,How many completed cases related to drug possession involving heroin were stayed or withdrawn?,355,355,1,equal numerical value / contextual unit,4
+hitab,hitab:933,ragcell-813f2be717b6f315d6b69500,What percentage of completed cases related to drug supply involving cocaine were acquitted?,1,1,1,equal numerical value / contextual unit,1
+hitab,hitab:933,ragcell-4e5b9023cb34ba55fe1b91cb,What percentage of total completed cases related to drug possession were found guilty?,51,51,1,equal numerical value / contextual unit,4
+hitab,hitab:933,ragcell-39ef0853fb5a90667fb012ef,How many completed drug-related cases involving ecstasy were classified as 'other'?,14,14,1,equal numerical value / contextual unit,2
+hitab,hitab:933,ragcell-93efb0d03ea412df2e027154,What percentage of completed cases related to drug possession involving cocaine were stayed or withdrawn?,33,33%,1,equal numerical value / contextual unit,2
+hitab,hitab:933,ragcell-c897829485b95aa2a42b0fc5,What is the total number of completed drug-related cases?,"137,182",137182,1,equal numerical value / contextual unit,5
+hitab,hitab:933,ragcell-dbe4161da999981e310c62d5,How many completed cases related to drug possession involving ecstasy were acquitted?,1,1,1,equal numerical value / contextual unit,3
+hitab,hitab:196_92_tab1,ragcell-51b406deadb3ef82109e8be0,What was the amount of funding from nonprofit organizations for R&D expenditures in fiscal year 2013?,39390,39390,1,equal numerical value / contextual unit,4
+hitab,hitab:196_92_tab1,ragcell-3473e784d8e3bb1c8a7de312,What was the total R&D expenditure amount in fiscal year 2012?,18280943,18280943,1,equal numerical value / contextual unit,4
+hitab,hitab:196_92_tab1,ragcell-3a44a58c9c031d27b3269d7e,How much did all other sources contribute to R&D expenditures in fiscal year 2011?,139424,139424,1,equal numerical value / contextual unit,5
+hitab,hitab:196_92_tab1,ragcell-02e973d30d68d42a1bb68491,What was the amount contributed by state and local government to R&D expenditures in fiscal year 2015?,18427,18427,1,equal numerical value / contextual unit,2
+hitab,hitab:196_92_tab1,ragcell-7b63f51790b1e3546f405269,What was the funding amount from nonprofit organizations for R&D expenditures in fiscal year 2014?,37182,37182,1,equal numerical value / contextual unit,5
+hitab,hitab:196_92_tab1,ragcell-e509ee8e29048ab9d971adcb,How much did businesses contribute to R&D expenditures in fiscal year 2013?,186911,186911,1,equal numerical value / contextual unit,3
+hitab,hitab:196_92_tab1,ragcell-ec4f7e9751e27bff620f9ebb,How much funding did the federal government provide for R&D expenditures in fiscal year 2011?,18276088,18276088,1,equal numerical value / contextual unit,5
+hitab,hitab:196_92_tab1,ragcell-ad9935f89aba3cd9bf01ee23,What was the amount contributed by state and local government to R&D expenditures in fiscal year 2012?,39428,39428,1,equal numerical value / contextual unit,2
+hitab,hitab:196_92_tab1,ragcell-739d2af5cf6c083c222605bc,How much did all other sources contribute to R&D expenditures in fiscal year 2015?,105877,105877,1,equal numerical value / contextual unit,5
+hitab,hitab:196_92_tab1,ragcell-a9c08f4c216bfc24af623669,How much did businesses contribute to R&D expenditures in fiscal year 2011?,190111,190111,1,equal numerical value / contextual unit,5
+hitab,hitab:1337,ragcell-6fb1ae68c36c25aed447b6fa,What was the attempted murder number in Yukon in 2019?,1,1,1,equal numerical value / contextual unit,4
+hitab,hitab:1337,ragcell-c6ebc4d88b24963da51069e8,What was the percent change in the rate of attempted murder in Ontario from 2018 to 2019?,-10,-10,1,equal numerical value / contextual unit,3
+hitab,hitab:1337,ragcell-8236715b06bc33d4eb3efd14,What was the homicide rate in Manitoba in 2019?,5.26,5.26,1,equal numerical value / contextual unit,4
+hitab,hitab:1337,ragcell-967cef83e4fcd64eff621eca,What was the percent change in the rate of homicide in New Brunswick from 2018 to 2019?,15,15,1,equal numerical value / contextual unit,5
+hitab,hitab:1337,ragcell-224fb58c241078d334357842,What was the number of major assaults reported in Nova Scotia in 2019?,"1,254",1254,1,equal numerical value / contextual unit,5
+hitab,hitab:1337,ragcell-2997fc5c885be088aa47ee38,How many robberies were reported in British Columbia in 2019?,"2,856",2856,1,equal numerical value / contextual unit,2
+hitab,hitab:1337,ragcell-b689cd15f68a348171f1f326,What was the homicide number reported in Prince Edward Island in 2019?,2,2,1,equal numerical value / contextual unit,5
+hitab,hitab:1337,ragcell-eb9f8c299742ba300117c5c9,What was the attempted murder rate in Quebec in 2019?,2.36,2.36,1,equal numerical value / contextual unit,5
+hitab,hitab:1337,ragcell-f11c3a820942d48f930e4692,What was the major assault rate in Northwest Territories in 2019?,"1,214",34,0,different numerical value,1
+hitab,hitab:1337,ragcell-8f878942f148c1e97fb68a40,What was the number of attempted murder cases in Canada in 2019?,865,865,1,equal numerical value / contextual unit,4
+hitab,hitab:349,ragcell-4a215c06d9a58e190c433e30,What was the percentage total for lawyers and notaries in 1996?,31.0,21.0,0,different numerical value,1
+hitab,hitab:349,ragcell-66fb0c596a5e9295985dc7dd,What was the percentage total for probation and parole officers in 2006?,59.0,59.0,1,equal numerical value / contextual unit,5
+hitab,hitab:349,ragcell-90ecd64f7bdf2ac5b49c2f62,What percentage of correctional service officers was recorded in 2011?,32.0,32.0,1,equal numerical value / contextual unit,2
+hitab,hitab:349,ragcell-b4c5609335543ba3ee351942,How many paralegal and related occupations were there in 1996?,"15,875",15875,1,equal numerical value / contextual unit,5
+hitab,hitab:349,ragcell-e0f92934e030b4c0b5638736,How many sworn officers were there in 2006?,"11,210",11210,1,equal numerical value / contextual unit,3
+hitab,hitab:349,ragcell-4fca512f32baac8e6c9a90a8,How many probation and parole officers were there in 2011?,"4,200",4200,1,equal numerical value / contextual unit,4
+hitab,hitab:349,ragcell-2bb74ced395b260c5565f237,What percentage of sworn officers was recorded in 2001?,14.0,14.0,1,equal numerical value / contextual unit,5
+hitab,hitab:349,ragcell-d4b95483e91a164456c484e1,What was the percentage total for paralegal and related occupations in 1991?,76.0,76.0,1,equal numerical value / contextual unit,5
+hitab,hitab:349,ragcell-2d02f503f61bf4271e350854,How many correctional service officers were recorded in 1991?,"3,960",3960,1,equal numerical value / contextual unit,4
+hitab,hitab:349,ragcell-0fc26eb1e378a572a906ecc5,What percentage of the total did lawyers and notaries represent in 2011?,42.0,42.0,1,equal numerical value / contextual unit,5
+hitab,hitab:249_totto28140-0,ragcell-7e8c6489dbc5c9a0b35e352c,How many receiving touchdowns did the Denver team have in 1998?,2,2,1,equal numerical value / contextual unit,5
+hitab,hitab:249_totto28140-0,ragcell-2d9cdd89a948938a60d68f6a,How many total career games did the Denver team play?,78,78,1,equal numerical value / contextual unit,5
+hitab,hitab:249_totto28140-0,ragcell-cdc4f8ac33f3a163b33e5d84,What was the total rushing yards for the Denver team in 1996?,"1,538",1538,1,equal numerical value / contextual unit,5
+hitab,hitab:249_totto28140-0,ragcell-aa9e629fbcd3d1000f28e134,How many games did the Denver team start in 1999?,4,4,1,equal numerical value / contextual unit,5
+hitab,hitab:249_totto28140-0,ragcell-8436b6ff32ea1b280a4906be,How many receptions did the Denver team have in 2001?,12,12,1,equal numerical value / contextual unit,5
+hitab,hitab:249_totto28140-0,ragcell-fa3c086078d884a9cfe9edf1,What was the average rushing yards per attempt for the Denver team in 1997?,4.7,4.7,1,equal numerical value / contextual unit,5
+hitab,hitab:249_totto28140-0,ragcell-82551c00d4057beff13bfa36,What was the rushing average for the Denver team in 2000?,3.6,3.6,1,equal numerical value / contextual unit,5
+hitab,hitab:249_totto28140-0,ragcell-06534b32b2592794da9051d1,What was the total career rushing attempts for the Denver team?,"1,655",1655,1,equal numerical value / contextual unit,5
+hitab,hitab:249_totto28140-0,ragcell-923199f7b53293b6ee31fe98,How many rushing touchdowns did the Denver team score in 1998?,21,21,1,equal numerical value / contextual unit,5
+hitab,hitab:249_totto28140-0,ragcell-7ad2f71243349f95ae87f2b5,What was the average receiving yards per catch for the Denver team in 1996?,8.6,8.6,1,equal numerical value / contextual unit,5
+hitab,hitab:598_totto69076-1,ragcell-fe5ffea5f1908b33eb0bfcb1,How many receiving touchdowns did the Atlanta Falcons player have in 2008?,7,7,1,equal numerical value / contextual unit,5
+hitab,hitab:598_totto69076-1,ragcell-4719af29f720873e10ec02ea,How many fumbles did the Atlanta Falcons player lose in 2013?,1,1,1,equal numerical value / contextual unit,4
+hitab,hitab:598_totto69076-1,ragcell-d71948d58063903c56e8d4c8,What was the average rushing yards per attempt for the Atlanta Falcons player in 2010?,3.0,3.0,1,equal numerical value / contextual unit,2
+hitab,hitab:598_totto69076-1,ragcell-5d151ac92fde0291d304e85e,How many fumbles did the Atlanta Falcons player have in 2006?,1,1,1,equal numerical value / contextual unit,5
+hitab,hitab:598_totto69076-1,ragcell-9ee718c70e22051e17abd550,What was the longest receiving yardage in the 2009 season for the Atlanta Falcons player?,90,90,1,equal numerical value / contextual unit,5
+hitab,hitab:598_totto69076-1,ragcell-5291c00b37d9066f6976904c,What was the total number of games played by the Atlanta Falcons player in his career?,171,171,1,equal numerical value / contextual unit,4
+hitab,hitab:598_totto69076-1,ragcell-ef80e01731fa4689278c241b,What was the total receiving yards for the Atlanta Falcons player in 2014?,921,921,1,equal numerical value / contextual unit,5
+hitab,hitab:598_totto69076-1,ragcell-18675c0faaf1f3e26bb4ba83,How many games did the Atlanta Falcons player play in the 2013 season?,13,13,1,equal numerical value / contextual unit,5
+hitab,hitab:598_totto69076-1,ragcell-def30b895e57dbd8b014d1f0,How many rushing attempts did the Atlanta Falcons player have in 2007?,1,1,1,equal numerical value / contextual unit,2
+hitab,hitab:598_totto69076-1,ragcell-c499c748cb8e41cb0e07441d,What was the average yards per reception for the Atlanta Falcons player in 2012?,14.7,14.7,1,equal numerical value / contextual unit,5
+hitab,hitab:240_totto27228-1,ragcell-56237c421070cb5021c8eb88,How many league appearances did Toros Neza make in the 2000-01 season?,15,15,1,equal numerical value / contextual unit,5
+hitab,hitab:240_totto27228-1,ragcell-c3f65b2ce64a22c7ac8b3fee,Which division did Jorge Wilstermann compete in during the 2006 season?,bolivian primera division,bolivian primera division,1,same wording after typography normalization,2
+hitab,hitab:240_totto27228-1,ragcell-494aa5d3b74b17576dcd45fa,What was the total number of league goals scored by Argentinos Juniors in the 2001-02 season?,1,1,1,equal numerical value / contextual unit,5
+hitab,hitab:240_totto27228-1,ragcell-f579c3641a6d2915131a4136,How many total goals did the player score in their entire career according to the table?,5,5,1,equal numerical value / contextual unit,2
+hitab,hitab:240_totto27228-1,ragcell-73933db30816d544545efe8e,How many league goals did Alumni score in the 2007-08 season?,1,1,1,equal numerical value / contextual unit,4
+hitab,hitab:240_totto27228-1,ragcell-6ffabc841511afa3154e5a38,What was the number of league appearances for Tiro Federal in the 2008-09 season?,15,15,1,equal numerical value / contextual unit,4
+hitab,hitab:240_totto27228-1,ragcell-398696d7ba97d5b66ad10782,How many goals did America de Cali score in the 2001 season league matches?,0,0,1,equal numerical value / contextual unit,5
+hitab,hitab:240_totto27228-1,ragcell-b3d422af6fffbcfa747b176f,How many league appearances did Nueva Chicago have in the 2002-03 season?,34,34,1,equal numerical value / contextual unit,5
+hitab,hitab:2769,ragcell-9d276ad6ffd9e7ebb60c4154,What percentage of all territories did not report victimization incidents because no one was harmed or there was no financial loss?,49,49%,1,equal numerical value / contextual unit,2
+hitab,hitab:2769,ragcell-0e529d67d25b266bcf5bcc07,What percentage of people in the Northwest Territories did not report victimization incidents because no harm was intended?,37,37,1,equal numerical value / contextual unit,5
+hitab,hitab:2769,ragcell-48093c84eae9976de9cec1fe,What percentage of people in Yukon did not report victimization incidents because the crime was minor and not worth taking the time to report?,81,81%,1,equal numerical value / contextual unit,1
+hitab,hitab:2769,ragcell-2e105d638e929cc4032eb34e,What percentage of people in Nunavut did not want the hassle of dealing with the police as a reason for not reporting?,40,40,1,equal numerical value / contextual unit,5
+hitab,hitab:2769,ragcell-baab4747e92eeda351e8e57d,What percentage of all territories felt that police would not have been effective in handling the victimization incident?,37,37%,1,equal numerical value / contextual unit,2
+hitab,hitab:2769,ragcell-23fa40474a99ce2069ef2a3a,What percentage of people in Yukon cited lack of evidence as a reason for not reporting victimization incidents to the police?,45,45,1,equal numerical value / contextual unit,5
+hitab,hitab:2769,ragcell-94a1e8f1cc1f3e980be8bb37,"In the Northwest Territories, what percentage of people did not report because police wouldn't have found property or offender?",50,50,1,equal numerical value / contextual unit,1
+hitab,hitab:2769,ragcell-d694cde924a31726429830a5,"In Nunavut, what percentage of people did not report because the incident was a private or personal matter and was handled informally?",51,51,1,equal numerical value / contextual unit,5
+hitab,hitab:2769,ragcell-2213d7facab1c7bafeff95f5,What percentage of all territories did not want to get the offender in trouble as a reason for not reporting?,15,15%,1,equal numerical value / contextual unit,1
+hitab,hitab:2769,ragcell-09ac710dbe88eb02d1b158ad,What percentage of people in Yukon feared or did not want the hassle of dealing with the court process as a reason for not reporting?,20,UNKNOWN,0,no answer,1
+hitab,hitab:469_totto53693-2,ragcell-3a675172bc21d11468eeff4f,What is the number of draws for Atlante between 23 November 2010 and 15 November 2011?,7,7,1,equal numerical value / contextual unit,5

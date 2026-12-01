@@ -1,0 +1,278 @@
+aitqa,aitqa:Alaska-2017:table-0071,aitqa:q-467,How old were Alaska's aircraft in 2017?,7.4,7.6,0,different numerical value,2
+aitqa,aitqa:Alaska-2017:table-0189,aitqa:q-479,How much long term debt did Alaska airlines have in 2017?,"$2,262","$2,569",0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-497,What is the total number of aircrafts operated by Southwest Airlines as of December 2017 ?,706,754,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-499,What was the number of aircraft Southwest leased in 2017?,122,512,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-501,How many planes did Southwest operate at the end of 2017?,706,754,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0066,aitqa:q-502,what was Southwest's RPMs(in millions) for the year 2017 ? ,"129,041,420",117.499879,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0066,aitqa:q-503,What was Southwest's available seat miles (in millions) in the year 2017 ?,"153,811,072",153.811,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0066,aitqa:q-504,what was Southwest operating revenue per available ASM in the year 2017 ?,13.76,UNKNOWN,0,no answer,3
+aitqa,aitqa:Southwest-2017:table-0066,aitqa:q-510,"How much was the income of Southwest from operations, in 2015?","4,116",754,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0028,aitqa:q-14,How many passengers used United un year 2017?,"148,067",148067 thousand,1,equal numerical value / contextual unit,2
+aitqa,aitqa:United-2018:table-0064,aitqa:q-26,How much income tax was paid by United airlines in the year 2018 ?,529,1539,0,different numerical value,2
+aitqa,aitqa:Delta-2017:table-0037,aitqa:q-96,what was the percentage passenger load factor in 2016 for Delta?,84.6%,84.9%,0,different numerical value,1
+aitqa,aitqa:Delta-2017:table-0040,aitqa:q-103,how much did the operating revenue from passengers increase for Delta airlines in 2017 compared to 2016?,"1,042",$1042 million,1,equal numerical value / contextual unit,1
+aitqa,aitqa:United-2019:table-0036,aitqa:q-129,How much is the PRASM for United Airlines for the year 2018?,13.70,"13.70, 13.13, 13.18, 13.11, 13.72",0,"AI residual review: incorrect, incomplete, or ambiguous",1
+aitqa,aitqa:United-2019:table-0046,aitqa:q-135,How much rise was there in operating expenses for United airlines from 2018 to 2019?,$884,$884,1,equal numerical value / contextual unit,2
+aitqa,aitqa:United-2019:table-0062,aitqa:q-143,How much money was spend by United on salaries of employees for the year 2018?,"11,458","$11,458 million",1,equal numerical value / contextual unit,1
+aitqa,aitqa:Southwest-2018:table-0058,aitqa:q-157,How many Boeing 737 were owned by SouthWest in 2018?,627,396,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0058,aitqa:q-159,What is the total aircraft numbers owned by SouthWest in 2018?,627,432,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0058,aitqa:q-160,how many aircrafts did Southwest Airlines lease in 2018 ?,123,223,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0068,aitqa:q-177,what is the seats per trip for Southwest in year 2017?,149.03,150.70,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2017:table-0130,aitqa:q-230,what was the reported mainline RPM for American Airlines in 2017 ?,"201,351",226346 million,0,different numerical value,1
+aitqa,aitqa:Alaska-2018:table-0079,aitqa:q-250,What were Alaska airlines' consolidated operating revenues for 2017?,"$7,894","$5,598 million",0,different numerical value,2
+aitqa,aitqa:Alaska-2018:table-0124,aitqa:q-258,How many gallons of Fuel (in millions) were consumed by Alaska Airline in 2018?,839,839 million,1,equal numerical value / contextual unit,1
+aitqa,aitqa:Alaska-2018:table-0125,aitqa:q-264,How much was the payroll taxes for Alaska Airlines in 2017 ?,105,UNKNOWN,0,no answer,1
+aitqa,aitqa:United-2017:table-0029,aitqa:q-279,What is the highest stock rate of UAL in the second quarter of 2016?,58.90,64.16,0,different numerical value,1
+aitqa,aitqa:United-2017:table-0029,aitqa:q-280,What is the lowest stock rate of UAL in the 4th Quarter of 2017?,56.51,UNKNOWN,0,no answer,2
+aitqa,aitqa:United-2017:table-0033,aitqa:q-284,Find mainline RPM for United Airlines in 2017.,"193,444",205167 million,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2019:table-0022,aitqa:q-299,What was American's annual aircraft fuel consumption in 2019?,"4,537",4537 gallons,1,equal numerical value / contextual unit,1
+aitqa,aitqa:AmericanAirlines-2019:table-0242,aitqa:q-321,How much did American pay for benefits in 2019?,( 689 ),(689) million,1,equal numerical value / contextual unit,1
+aitqa,aitqa:Delta-2018:table-0026,aitqa:q-346,"In 2018, what is the average age of all the current fleet in Delta airlines?",16.0,16.0,1,equal numerical value / contextual unit,4
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-372,How much net income was made as of 2015 by Delta Airlines?,"$4,526","$4,195 million",0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-373,What was the net income of Delta Airlines for the period of 2015?,"$4,526",$4195,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-376,How much is the net income for Delta airlines in 2014? ,$659,$659,1,equal numerical value / contextual unit,3
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-380,What is the operating expense amount for Delta Airlines as of 2017?,"35,172","$39,174 million",0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0035,aitqa:q-385,what is the passenger load factor in 2018 for Delta Airlines?,85.5%,UNKNOWN,0,no answer,1
+aitqa,aitqa:AmericanAirlines-2018:table-0024,aitqa:q-401,How much did American Airlines pay for fuel in 2016?,"6,180",$6180 million,1,equal numerical value / contextual unit,1
+aitqa,aitqa:AmericanAirlines-2018:table-0128,aitqa:q-411,What is the percentage change on total CASM excluding special items and fuel for American Airlines from 2017 to 2018?,1.4,1.5%,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2018:table-0341,aitqa:q-431,What is the cargo based operating revenues of American Airlines in 2016?,785,$785,1,equal numerical value / contextual unit,2
+aitqa,aitqa:Alaska-2017:table-0007,aitqa:q-439,What fraction of Alaska's revenue was from mail and freight in 2017?,1%,UNKNOWN,0,no answer,2
+aitqa,aitqa:Alaska-2017:table-0023,aitqa:q-450,What 2017 revenue share for Alaska comes from international interline agreements?,2%,UNKNOWN,0,no answer,1
+aitqa,aitqa:Alaska-2017:table-0025,aitqa:q-454,What percentage of Alaska's fuel expenses in 2014 is attributed to refining crude oil into aircraft fuel?,18%,26.0%,0,different numerical value,2
+aitqa,aitqa:Alaska-2017:table-0071,aitqa:q-464,How many planes does Alaska operate as of 2017?,304,221,0,different numerical value,2
+aitqa,aitqa:Alaska-2017:table-0071,aitqa:q-467,How old were Alaska's aircraft in 2017?,7.4,7.6 years,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-497,What is the total number of aircrafts operated by Southwest Airlines as of December 2017 ?,706,703,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-499,What was the number of aircraft Southwest leased in 2017?,122,634,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0066,aitqa:q-510,"How much was the income of Southwest from operations, in 2015?","4,116","$3,522",0,different numerical value,1
+aitqa,aitqa:United-2018:table-0011,aitqa:q-4,Get me the fuel expenses of United in 2016.,"$5,813","$6,913 million",0,different numerical value,1
+aitqa,aitqa:United-2018:table-0011,aitqa:q-5,How much money was spent by United airlines on fuel in 2016 ?,"$5,813",5813,1,equal numerical value / contextual unit,1
+aitqa,aitqa:United-2018:table-0028,aitqa:q-7,What was United's total traffic in 2018?,"230,155",3.4,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0028,aitqa:q-8,Show the capacity of United Airlines for 2016.,"253,590",3709,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0028,aitqa:q-12,What was ASM for United Airlines in the year 2016 ?,"253,590",234576,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0038,aitqa:q-16,How much did United Airlines' revenue passenger miles change between 2017 and 2018?,6.4%,3244 million,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0044,aitqa:q-22,By what percentage did capacity of United airlines changed for domestic operations from 2016 to 2017?,4.9 %,3.5%,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0069,aitqa:q-30,How much did United spend on its share repurchase program in 2017?,"(1,844)",$383 million,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0131,aitqa:q-42,What was the fair value of United's cash and cash equivalent at the end of 2018?,"$1,694",1694,1,equal numerical value / contextual unit,1
+aitqa,aitqa:Southwest-2019:table-0085,aitqa:q-65,what was the percentage change for other operating expenses for Southwest in 2019?,7.3,-3.8%,0,different numerical value,1
+aitqa,aitqa:Southwest-2019:table-0095,aitqa:q-78,How much money was invested by Southwest to buy open market shares in 2019?,50,50 million,1,equal numerical value / contextual unit,1
+aitqa,aitqa:Delta-2017:table-0037,aitqa:q-89,What was the revenue passenger miles for Delta airlines in 2017?,"217,712","225,243 million",0,different numerical value,2
+aitqa,aitqa:Delta-2017:table-0037,aitqa:q-91,what is the passenger load factor for delta airlines in 2017?,85.6%,84.7%,0,different numerical value,1
+aitqa,aitqa:Delta-2017:table-0037,aitqa:q-92,how many gallons of fuel did Delta consume in 2016?,"4,016",3893 million gallons,0,different numerical value,1
+aitqa,aitqa:Delta-2017:table-0043,aitqa:q-117,what is the percentage increase in aircraft rent for Delta between 2016 and 2017?,23.2 %,23.2,1,equal numerical value / contextual unit,1
+aitqa,aitqa:United-2019:table-0016,aitqa:q-122,what was total fuel consumption of United airlines in the year 2019 ?,"4,292",4292 million fuel gallons,1,AI residual review: contextually equivalent,1
+aitqa,aitqa:United-2019:table-0036,aitqa:q-127,What was the capacity of United Airlines in 2019?,"284,999",15.18,0,different numerical value,1
+aitqa,aitqa:United-2019:table-0036,aitqa:q-130,What is the CASM for United in year 2016?,12.70,12.59,0,different numerical value,1
+aitqa,aitqa:United-2019:table-0143,aitqa:q-155,what was the 2018 net income in March quarter for united airlines?,145,"$2,234",0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0058,aitqa:q-159,What is the total aircraft numbers owned by SouthWest in 2018?,627,15 + 3 + 1 = 19,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+aitqa,aitqa:Southwest-2018:table-0068,aitqa:q-167,How much was the traffic for Southwest Airlines for year 2014?,"108,035,133",32.3%,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0068,aitqa:q-168,What was the ASM of Southwest in year 2016?,"148,522,051",148522,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0068,aitqa:q-169,How much was the capacity of Southwest Airlines in year 2015?,"140,501,409",140501 million available seat miles,1,AI residual review: contextually equivalent,1
+aitqa,aitqa:Southwest-2018:table-0068,aitqa:q-174,what is the RPM of Southwest Airlines in 2014?,"108,035,133","117,499,879",0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0068,aitqa:q-175,how many operational seat miles did Southwest Airlines have in the year 2016?,"148,522,051",131003957,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0068,aitqa:q-178,how many active full-time employees worked at Southwest in 2018?,"58,803",53536,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0081,aitqa:q-182,how much was the percentage change in maintenance and repair costs for Southwest Airlines in 2018?,6.2,13.0,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0112,aitqa:q-188,How much is the total operating expenses of SouthWest in 2017?,"17,739",15704,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0112,aitqa:q-191,what was the operating revenue from passengers in 2018 for Southwest Airlines?,"$20,455",4944,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0170,aitqa:q-194,what is the net income of southwest in the June quarter of 2018?,733,1136,0,different numerical value,2
+aitqa,aitqa:AmericanAirlines-2017:table-0076,aitqa:q-217,On average how old were the Airbus A321 fleet for American Airlines in 2017?,5.4,219,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2017:table-0076,aitqa:q-220,How many airplanes did American Airlines have in total as of 2017?,948,125 + 48 + 219 + 47 + 20 + 20 + 14 + 20 + 45 + 15 + 9 + 304 = 1086,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+aitqa,aitqa:AmericanAirlines-2017:table-0100,aitqa:q-221,what was American Airline's available seat miles (in millions) in 2017 for the mainline?,"243,806","276,493",0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2017:table-0130,aitqa:q-228,What was total revenue passenger miles for the American Airlines in year 2017 for Mainline and Regional ?,"226,346",223010,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2017:table-0130,aitqa:q-233,What was the total revenue per available seat mile for American Airlines in 2016?,14.70,15.27,0,different numerical value,1
+aitqa,aitqa:Alaska-2018:table-0072,aitqa:q-244,What is the total number of leased aircrafts for Alaska Airline in 2018?,112,8,0,different numerical value,1
+aitqa,aitqa:Alaska-2018:table-0076,aitqa:q-246,What is the average price paid per share for the Alaska Airline in the last 3 months of 2018?,$65.21,13.58¢,0,different numerical value,1
+aitqa,aitqa:Alaska-2018:table-0076,aitqa:q-247,What was the average price per share paid by Alaska Airlines in October 2018?,$63.48,61,0,different numerical value,1
+aitqa,aitqa:Alaska-2018:table-0079,aitqa:q-248,What is Alaska Airline's Available Seat Miles for the Mainline in 2018?,"65,335",49781000000,0,different numerical value,2
+aitqa,aitqa:Alaska-2018:table-0117,aitqa:q-255,What was the change in yield value for Alaska Airlines between 2017 and 2018 based on consolidated operating statistics?,0.1%,8.3%,0,different numerical value,1
+aitqa,aitqa:Alaska-2018:table-0124,aitqa:q-257,"What is the cost of Raw or ""into-plane"" fuel in Dollars for the Alaska Airline in 2018?","$1,938","$1,938",1,equal numerical value / contextual unit,1
+aitqa,aitqa:Alaska-2018:table-0144,aitqa:q-265,What is the amount of long-term debt (in millions) for Alaska Airline by the end of 2018?,"$1,617","$2,103 million",0,different numerical value,1
+aitqa,aitqa:United-2017:table-0021,aitqa:q-274,How many 777-200ER are leased by United airlines by the end of 2017?,15,40,0,different numerical value,1
+aitqa,aitqa:United-2017:table-0021,aitqa:q-276,What is the total number of 737-800 airplanes leased by United Airlines by the end of 2017?,64,4,0,different numerical value,2
+aitqa,aitqa:United-2017:table-0030,aitqa:q-281,"As of December 2017, how many shares of United Airlines have been purchased?","1,084,498","5,342,435",0,different numerical value,1
+aitqa,aitqa:United-2017:table-0030,aitqa:q-282,What are the total shares of United Airlines' stock purchased by December 2017?,"1,084,498",2852917,0,different numerical value,1
+aitqa,aitqa:United-2017:table-0030,aitqa:q-283,What is the average price paid per share for United Airlines' stock as of December 2017?,63.06,$58.93,0,different numerical value,2
+aitqa,aitqa:United-2017:table-0033,aitqa:q-284,Find mainline RPM for United Airlines in 2017.,"193,444",140369,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2019:table-0116,aitqa:q-309,Show the total revenue per ASM of American Airlines in 2018.,15.79,14.83,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2019:table-0162,aitqa:q-313,What was the liquidity of the American Airlines Group at the end of 2019?,"$7,069",7603,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2019:table-0242,aitqa:q-321,How much did American pay for benefits in 2019?,( 689 ),35,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0018,aitqa:q-330,how many millions of gallons were consumed by Delta in 2016?,"4,016",3893,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0030,aitqa:q-354,What is the total number of aircraft on Delta airlines' purchase commitments as of the end of 2018? ,330,100,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-366,what is the operating expense in 2018 for Delta airlines?,"39,174",41138,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-367,what is the income before income taxes for Delta Airlines in 2018?,"5,151",1072,0,different numerical value,3
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-372,How much net income was made as of 2015 by Delta Airlines?,"$4,526","$4,526 million",1,equal numerical value / contextual unit,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-376,How much is the net income for Delta airlines in 2014? ,$659,"$4,526 million",0,different numerical value,2
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-377,How much was the operating revenue for Delta airlines as of 2017?,"$41,138",44438,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-378,What was the operating revenue of Delta Airlines as of 2017?,"$41,138",44438,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0035,aitqa:q-388,what is the average price in 2016 in Delta airlines?,$1.49,16.23¢,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0035,aitqa:q-390,What were Delta's ASM in 2018?,"263,365",675,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0035,aitqa:q-396,How much fuel has been consumed by Delta Airlines in 2018?,"4,113",4113 million fuel gallons,1,AI residual review: contextually equivalent,1
+aitqa,aitqa:AmericanAirlines-2018:table-0102,aitqa:q-405,Return American Airlines' mainline fuel cost per available seat mile in 2016.,(1.85),12.13,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2018:table-0116,aitqa:q-407,For what percentage did the operating cost per available seat mile increase from 2017 to 2018 for American Airlines?,6.9%,"14.85 - 12.03 = 2.82  
+(2.82 / 12.03) * 100 = 23.44%  
+
+23.4%",0,"AI residual review: incorrect, incomplete, or ambiguous",1
+aitqa,aitqa:AmericanAirlines-2018:table-0116,aitqa:q-408,By how much did the ASM of American Airlines grow in 2017 compared to the year before?,1.1%,3.9%,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2018:table-0128,aitqa:q-410,What is the total CASM excluding special items and fuel for American Airlines in 2018?,11.06,14.85,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2018:table-0229,aitqa:q-417,What is the cargo revenue of American Airlines in 2017?,890,1013,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2018:table-0229,aitqa:q-418,How much cargo renevue has been made by American Airlines in 2017?,890,1013,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2018:table-0338,aitqa:q-427,Return the operating revenues of AAL in Q2 2018.,"$11,643",10401,0,different numerical value,2
+aitqa,aitqa:AmericanAirlines-2018:table-0341,aitqa:q-430,"How much did American Airlines spend on salaries, wages and benefits in 2018?","12,240","12,609 million",0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0011,aitqa:q-443,What was the stage length for Alaska's mainline operations in 2017?,"1,301",329.0,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0025,aitqa:q-454,What percentage of Alaska's fuel expenses in 2014 is attributed to refining crude oil into aircraft fuel?,18%,69%,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0075,aitqa:q-468,What was the peak share price for ALK in 2016?,91.88,83.05,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0134,aitqa:q-472,How much did Alaska's wage expenses grow in 2017 compared to the previous year?,17.8%,12.9%,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0134,aitqa:q-473,How much money did Alaska airlines spend on medical benefits of its employees in 2017 ?,216,$215 million,0,different numerical value,2
+aitqa,aitqa:Southwest-2017:table-0032,aitqa:q-490,Which labour union represents Dispatchers of Southwest airlines?,"Transportation Workers of America, AFL-CIO, Local 550 (""TWU 550"")","Transportation Workers of America, AFL-CIO, Local 550 (TWU 550)",1,same wording after typography normalization,1
+aitqa,aitqa:Southwest-2017:table-0032,aitqa:q-493,Which employees of Southwest airlines does IBT represent?,Southwest Flight Simulator Technicians,"Southwest Flight Simulator Technicians, Southwest Material Specialists, and Southwest Flight Crew Training Instructors",0,"AI residual review: incorrect, incomplete, or ambiguous",1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-495,Question: How many seats do Boeing 737-800 plane of Southwest Airlines had in 2017 ?,175,147.33,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-497,What is the total number of aircrafts operated by Southwest Airlines as of December 2017 ?,706,143 + 175 + 175 = 493,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-498,How many seats are there in Boeing 737-700 plane in southwest airlines?,143,149,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-500,What is the average age of planes used by Southwest in 2017?,11,7.4,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-501,How many planes did Southwest operate at the end of 2017?,706,143 + 175 + 175 = 493,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+aitqa,aitqa:Southwest-2017:table-0066,aitqa:q-502,what was Southwest's RPMs(in millions) for the year 2017 ? ,"129,041,420",135.77,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0066,aitqa:q-503,What was Southwest's available seat miles (in millions) in the year 2017 ?,"153,811,072","140,501",0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0066,aitqa:q-505,"What was southwest's operating expenses (in millions) per ASM, excluding fuel in the year 2017 ?",8.92,8.46,0,different numerical value,2
+aitqa,aitqa:United-2018:table-0028,aitqa:q-8,Show the capacity of United Airlines for 2016.,"253,590",246021,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0028,aitqa:q-9,List United's yield in 2015.,15.72,$1.94,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0038,aitqa:q-16,How much did United Airlines' revenue passenger miles change between 2017 and 2018?,6.4%,16746,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0044,aitqa:q-22,By what percentage did capacity of United airlines changed for domestic operations from 2016 to 2017?,4.9 %,18%,0,different numerical value,2
+aitqa,aitqa:United-2018:table-0044,aitqa:q-23,By how much domestic passenger load factor changed in 2017 when compared to 2016 for United Airlines ?,(0.2),0.2,0,different numerical value,2
+aitqa,aitqa:United-2018:table-0112,aitqa:q-39,What was compensation cost of RSUs for United airlines in 2017 ?,$63,UNKNOWN,0,no answer,1
+aitqa,aitqa:United-2018:table-0112,aitqa:q-40,What was the compensation cost of United airlines as reported in 218?,$101,2129,0,different numerical value,2
+aitqa,aitqa:Delta-2017:table-0037,aitqa:q-96,what was the percentage passenger load factor in 2016 for Delta?,84.6%,85.5%,0,different numerical value,2
+aitqa,aitqa:Delta-2017:table-0042,aitqa:q-110,What was the revenue from loyalty programs for Delta airlines in the year 2016 ?,"$1,782",$1782,1,equal numerical value / contextual unit,1
+aitqa,aitqa:Delta-2017:table-0042,aitqa:q-113,How much did the total revenue increase for Delta airlines in 2017 ?,$502,1645,0,different numerical value,1
+aitqa,aitqa:United-2019:table-0036,aitqa:q-126,"For the year 2015, how much was the traffic for United airlines?","208,611",1.6%,0,different numerical value,2
+aitqa,aitqa:United-2019:table-0046,aitqa:q-141,what is the increase in total operating expenses by United in 2019?,$884,884.0,1,equal numerical value / contextual unit,1
+aitqa,aitqa:United-2019:table-0046,aitqa:q-142,what was the percentage rise in total operating expenses for United airlines from 2018 to 2019?,2.3,2.34%,0,different numerical value,1
+aitqa,aitqa:United-2019:table-0143,aitqa:q-153,What is the Q2 operating revenue of United airlines in 2019?,"1,472",$41303,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0058,aitqa:q-157,How many Boeing 737 were owned by SouthWest in 2018?,627,39,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0068,aitqa:q-174,what is the RPM of Southwest Airlines in 2014?,"108,035,133",108035133,1,equal numerical value / contextual unit,1
+aitqa,aitqa:Alaska-2018:table-0020,aitqa:q-235,Find Alaska Airlines' total average stage length for mainline in 2018.,"1,298",UNKNOWN,0,no answer,1
+aitqa,aitqa:Alaska-2018:table-0072,aitqa:q-245,What was the total count of owned aircrafts for Alaska Airlines in 2018 in regional fleet?,56,30,0,different numerical value,1
+aitqa,aitqa:Alaska-2018:table-0115,aitqa:q-253,"What was the consolidated aircraft fuel expense, including hedging gains and losses for Alaska airlines in 2017?",2.33,$1914,0,different numerical value,1
+aitqa,aitqa:Alaska-2018:table-0144,aitqa:q-266,What was the change in stockholders' equity from 2017 to 2018 for Alaska Airlines ?,$291,291,1,equal numerical value / contextual unit,1
+aitqa,aitqa:United-2017:table-0016,aitqa:q-267,How much gallon of fuel has been consumed by United Airlines in 2016?,"3,904",3947,0,different numerical value,1
+aitqa,aitqa:United-2017:table-0016,aitqa:q-268,How much was the percentage of fuel expense in total operating expense of Alaska Airlines in 2017?,20%,32.0%,0,different numerical value,1
+aitqa,aitqa:United-2017:table-0021,aitqa:q-274,How many 777-200ER are leased by United airlines by the end of 2017?,15,55,0,different numerical value,2
+aitqa,aitqa:AmericanAirlines-2019:table-0192,aitqa:q-316,What amount of loyalty revenue did American recognize as part of the passenger revenue in 2019?,"3,179",6540,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-369,what is the basic earnings per share for Delta airlines for 2016?,$5.59,$5.69,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-372,How much net income was made as of 2015 by Delta Airlines?,"$4,526",$659,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-373,What was the net income of Delta Airlines for the period of 2015?,"$4,526",$3205,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-379,How much net income has been made by Delta as of 2018?,"$3,935",$4526,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0035,aitqa:q-398,What is the load factor of passengers for Delta Airlines in 2016?,84.6%,85.5%,0,different numerical value,2
+aitqa,aitqa:AmericanAirlines-2018:table-0116,aitqa:q-407,For what percentage did the operating cost per available seat mile increase from 2017 to 2018 for American Airlines?,6.9%,7.7%,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2018:table-0128,aitqa:q-411,What is the percentage change on total CASM excluding special items and fuel for American Airlines from 2017 to 2018?,1.4,1.0%,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0025,aitqa:q-453,Get the percentage of Alaska's fuel expense spent on buying crude oil in 2014?,72%,62.0%,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0075,aitqa:q-469,What was the lowest price of Alaska's shares in Q3 of 2017?,71.17,83.05,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0134,aitqa:q-471,What did Alaska airlines pay for medical coverage in 2017?,216,UNKNOWN,0,no answer,3
+aitqa,aitqa:Alaska-2017:table-0142,aitqa:q-475,How much did Alaska Airlines grow its freight revenue in 2016?,—%,2.0%,0,"AI residual review: incorrect, incomplete, or ambiguous",2
+aitqa,aitqa:Alaska-2017:table-0142,aitqa:q-478,How much did Alaska's operating revenues from freight and mail change between 2015 and 2016?,—%,0,1,AI residual review: contextually equivalent,1
+aitqa,aitqa:Southwest-2017:table-0032,aitqa:q-493,Which employees of Southwest airlines does IBT represent?,Southwest Flight Simulator Technicians,"Material Specialists (formerly known as Stock Clerks), Flight Simulator Technicians",0,"AI residual review: incorrect, incomplete, or ambiguous",1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-498,How many seats are there in Boeing 737-700 plane in southwest airlines?,143,754,0,different numerical value,2
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-500,What is the average age of planes used by Southwest in 2017?,11,83.6%,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0066,aitqa:q-503,What was Southwest's available seat miles (in millions) in the year 2017 ?,"153,811,072",153811.072,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0066,aitqa:q-510,"How much was the income of Southwest from operations, in 2015?","4,116",1278,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0028,aitqa:q-8,Show the capacity of United Airlines for 2016.,"253,590","246,021 million ASMs",0,different numerical value,1
+aitqa,aitqa:United-2018:table-0028,aitqa:q-10,What was United's cost per ASM in 2017?,13.00,14.31,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0038,aitqa:q-16,How much did United Airlines' revenue passenger miles change between 2017 and 2018?,6.4%,"51,551 million",0,different numerical value,1
+aitqa,aitqa:United-2018:table-0064,aitqa:q-24,What was the operating revenue of United Airlines from cargo in 2017?,"1,114",934,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0070,aitqa:q-31,How much did United spend to rent airplanes in 2016?,680,2165,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0149,aitqa:q-46,what was United's total income from operations in the last quarter of 2018 ?,652,776,0,different numerical value,2
+aitqa,aitqa:United-2019:table-0046,aitqa:q-135,How much rise was there in operating expenses for United airlines from 2018 to 2019?,$884,$949,0,different numerical value,1
+aitqa,aitqa:United-2019:table-0046,aitqa:q-139,how much did the united airlines spend in salary costs in 2019?,"$12,071","$12,071",1,equal numerical value / contextual unit,1
+aitqa,aitqa:United-2019:table-0143,aitqa:q-156,how much was the diluted earning per share for United Airlines in Q3 2018 ?,3.05,$6.76,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0058,aitqa:q-157,How many Boeing 737 were owned by SouthWest in 2018?,627,733,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0068,aitqa:q-169,How much was the capacity of Southwest Airlines in year 2015?,"140,501,409",$3616,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2017:table-0100,aitqa:q-223,How much was the total operating expenses for American Airlines in 2015 ?,"$34,786","$35,045 million",0,different numerical value,1
+aitqa,aitqa:United-2017:table-0029,aitqa:q-279,What is the highest stock rate of UAL in the second quarter of 2016?,58.90,$58.90,1,equal numerical value / contextual unit,1
+aitqa,aitqa:United-2017:table-0045,aitqa:q-298,What is the increase in expense for aircraft fuel from the year 2016 to the year 2017 for United airlines?,"1,100",$1100.0,1,equal numerical value / contextual unit,1
+aitqa,aitqa:AmericanAirlines-2019:table-0162,aitqa:q-313,What was the liquidity of the American Airlines Group at the end of 2019?,"$7,069","$7,590",0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0030,aitqa:q-356,How many aircraft do Delta airlines plan to purchase after 2021 as of 2018? ,108,UNKNOWN,0,no answer,1
+aitqa,aitqa:Delta-2018:table-0031,aitqa:q-364,"For the period of November 2018, how much was paid for the shares of Delta Airlines?",$56.38,"$123,381,111.84",0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-372,How much net income was made as of 2015 by Delta Airlines?,"$4,526","$4,526",1,equal numerical value / contextual unit,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-373,What was the net income of Delta Airlines for the period of 2015?,"$4,526","$4,195",0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0035,aitqa:q-390,What were Delta's ASM in 2018?,"263,365",5947915,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2018:table-0116,aitqa:q-407,For what percentage did the operating cost per available seat mile increase from 2017 to 2018 for American Airlines?,6.9%,7.35%,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2018:table-0128,aitqa:q-411,What is the percentage change on total CASM excluding special items and fuel for American Airlines from 2017 to 2018?,1.4,1.47%,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2018:table-0265,aitqa:q-420,"As of the end of 2018, what is the value of American Airlines' finance lease liabilities that mature within a year?",$124,$2554,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0045,aitqa:q-460,When was Peter Hunt made COO for Virgin America?,2017,UNKNOWN,0,no answer,1
+aitqa,aitqa:Alaska-2017:table-0134,aitqa:q-474,How much did Alaska spend on payroll taxes in year 2017?,105,UNKNOWN,0,no answer,1
+aitqa,aitqa:Southwest-2017:table-0012,aitqa:q-481,How much money was spent by Southwest on fuel in year in 2004?,"$1,470",$920,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-499,What was the number of aircraft Southwest leased in 2017?,122,129,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0011,aitqa:q-0,How much money did United spend for aircraft fuel in 2016?,"$5,813",5813,1,equal numerical value / contextual unit,1
+aitqa,aitqa:United-2018:table-0028,aitqa:q-8,Show the capacity of United Airlines for 2016.,"253,590","253,590 million available seat miles",1,AI residual review: contextually equivalent,1
+aitqa,aitqa:United-2018:table-0028,aitqa:q-9,List United's yield in 2015.,15.72,14.96 cents,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0028,aitqa:q-10,What was United's cost per ASM in 2017?,13.00,12.42,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0028,aitqa:q-12,What was ASM for United Airlines in the year 2016 ?,"253,590",3709,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0038,aitqa:q-17,What percentage increase was there in United's total traffic from 2017 to 2018?,6.4%,6.9%,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0044,aitqa:q-19,How much increase in domestic passenger revenue was reported by United airlines in 2017 when compared to 2016 ?,$885,$2340 - $2200 = $140 million,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+aitqa,aitqa:United-2018:table-0044,aitqa:q-23,By how much domestic passenger load factor changed in 2017 when compared to 2016 for United Airlines ?,(0.2),0.5%,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0064,aitqa:q-24,What was the operating revenue of United Airlines from cargo in 2017?,"1,114",1237 million,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0066,aitqa:q-29,How much was the total current assets of United Holdings in 2018?,"7,194","$5,396 million",0,different numerical value,1
+aitqa,aitqa:United-2018:table-0069,aitqa:q-30,How much did United spend on its share repurchase program in 2017?,"(1,844)","$554,000,000",0,different numerical value,1
+aitqa,aitqa:United-2018:table-0070,aitqa:q-31,How much did United spend to rent airplanes in 2016?,680,6569,0,different numerical value,1
+aitqa,aitqa:United-2018:table-0149,aitqa:q-47,How much was United's net income in the quarter which ended in September 2017?,645,58.90,0,different numerical value,1
+aitqa,aitqa:Southwest-2019:table-0070,aitqa:q-55,show me Southwest's Yield Per Passenger Mile in 2018,15.34,15.28 cents,0,different numerical value,1
+aitqa,aitqa:Southwest-2019:table-0070,aitqa:q-56,"In 2019, What was the CASM value for Southwest Airline excluding fuel ?",9.62,8.16,0,different numerical value,1
+aitqa,aitqa:Southwest-2019:table-0085,aitqa:q-66,How much was the expense per ASM for Southwest on oil and fuel in the year 2019?,2.76,11.26 - 8.53 = 2.73 cents per ASM,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+aitqa,aitqa:Delta-2017:table-0037,aitqa:q-102,How many fuel gallons were consumed by Delta airlines in 2017 ?,"4,032",4016 million,0,different numerical value,1
+aitqa,aitqa:United-2019:table-0036,aitqa:q-126,"For the year 2015, how much was the traffic for United airlines?","208,611",2.8%,0,different numerical value,1
+aitqa,aitqa:United-2019:table-0036,aitqa:q-127,What was the capacity of United Airlines in 2019?,"284,999",250003 million available seat miles (ASMs),0,"AI residual review: incorrect, incomplete, or ambiguous",1
+aitqa,aitqa:United-2019:table-0036,aitqa:q-130,What is the CASM for United in year 2016?,12.70,1.49,0,different numerical value,1
+aitqa,aitqa:United-2019:table-0046,aitqa:q-135,How much rise was there in operating expenses for United airlines from 2018 to 2019?,$884,433,0,different numerical value,1
+aitqa,aitqa:United-2019:table-0046,aitqa:q-137,What is the expense incurred on fuel by United in 2018 ,"9,307",9307,1,equal numerical value / contextual unit,1
+aitqa,aitqa:United-2019:table-0062,aitqa:q-143,How much money was spend by United on salaries of employees for the year 2018?,"11,458",101.0,0,different numerical value,1
+aitqa,aitqa:United-2019:table-0143,aitqa:q-155,what was the 2018 net income in March quarter for united airlines?,145,2234,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0058,aitqa:q-157,How many Boeing 737 were owned by SouthWest in 2018?,627,116,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0068,aitqa:q-167,How much was the traffic for Southwest Airlines for year 2014?,"108,035,133",32.3,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0068,aitqa:q-169,How much was the capacity of Southwest Airlines in year 2015?,"140,501,409",3616,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0068,aitqa:q-172,"For Southwest Airlines, how much was the passenger revenue per available seat miles in 2018?",12.80,13.75 cents,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0068,aitqa:q-175,how many operational seat miles did Southwest Airlines have in the year 2016?,"148,522,051","148,522,051",1,equal numerical value / contextual unit,1
+aitqa,aitqa:Southwest-2018:table-0112,aitqa:q-188,How much is the total operating expenses of SouthWest in 2017?,"17,739",16421,0,different numerical value,1
+aitqa,aitqa:Southwest-2018:table-0112,aitqa:q-191,what was the operating revenue from passengers in 2018 for Southwest Airlines?,"$20,455","$20,455 million",1,equal numerical value / contextual unit,1
+aitqa,aitqa:AmericanAirlines-2017:table-0076,aitqa:q-220,How many airplanes did American Airlines have in total as of 2017?,948,1254,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2017:table-0130,aitqa:q-233,What was the total revenue per available seat mile for American Airlines in 2016?,14.70,15.92,0,different numerical value,1
+aitqa,aitqa:Alaska-2018:table-0020,aitqa:q-235,Find Alaska Airlines' total average stage length for mainline in 2018.,"1,298",1298.0,1,equal numerical value / contextual unit,1
+aitqa,aitqa:Alaska-2018:table-0072,aitqa:q-244,What is the total number of leased aircrafts for Alaska Airline in 2018?,112,114,0,different numerical value,1
+aitqa,aitqa:Alaska-2018:table-0076,aitqa:q-246,What is the average price paid per share for the Alaska Airline in the last 3 months of 2018?,$65.21,26.37¢,0,different numerical value,1
+aitqa,aitqa:Alaska-2018:table-0115,aitqa:q-253,"What was the consolidated aircraft fuel expense, including hedging gains and losses for Alaska airlines in 2017?",2.33,"$1,437 million",0,different numerical value,1
+aitqa,aitqa:Alaska-2018:table-0117,aitqa:q-255,What was the change in yield value for Alaska Airlines between 2017 and 2018 based on consolidated operating statistics?,0.1%,13.58¢ - 13.02¢ = 0.56¢,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+aitqa,aitqa:Alaska-2018:table-0125,aitqa:q-263,How much did Alaska Airlines pay for the payroll taxes by the end of 2018?,113,113 million dollars,1,equal numerical value / contextual unit,1
+aitqa,aitqa:Alaska-2018:table-0144,aitqa:q-266,What was the change in stockholders' equity from 2017 to 2018 for Alaska Airlines ?,$291,3751 - 3460 = 291,1,AI residual review: contextually equivalent,1
+aitqa,aitqa:United-2017:table-0021,aitqa:q-275,What is the total number of leased airplanes by United airlines as of the year 2017?,186,1084498,0,different numerical value,1
+aitqa,aitqa:United-2017:table-0030,aitqa:q-281,"As of December 2017, how many shares of United Airlines have been purchased?","1,084,498",2852917,0,different numerical value,1
+aitqa,aitqa:United-2017:table-0033,aitqa:q-284,Find mainline RPM for United Airlines in 2017.,"193,444",108017,0,different numerical value,1
+aitqa,aitqa:United-2017:table-0033,aitqa:q-291,What is the revenue passenger miles or RPMs for mainline of United Airlines in the year 2017? ,"193,444",108017,0,different numerical value,1
+aitqa,aitqa:United-2017:table-0033,aitqa:q-295,What is the total number of consolidated passengers in 2016 for United Airlines?,"143,177",6569,0,different numerical value,1
+aitqa,aitqa:United-2017:table-0045,aitqa:q-297,How much is United airlines' expense on salaries and related costs in 2017?,"$11,045","$11,045 million",1,equal numerical value / contextual unit,1
+aitqa,aitqa:Delta-2018:table-0030,aitqa:q-354,What is the total number of aircraft on Delta airlines' purchase commitments as of the end of 2018? ,330,86,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0031,aitqa:q-364,"For the period of November 2018, how much was paid for the shares of Delta Airlines?",$56.38,"$123,387,668",0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-366,what is the operating expense in 2018 for Delta airlines?,"39,174",4113,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-372,How much net income was made as of 2015 by Delta Airlines?,"$4,526",$4195 million,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-373,What was the net income of Delta Airlines for the period of 2015?,"$4,526","$4,526",1,equal numerical value / contextual unit,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-377,How much was the operating revenue for Delta airlines as of 2017?,"$41,138","$44,438",0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-378,What was the operating revenue of Delta Airlines as of 2017?,"$41,138",$34819 million,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-379,How much net income has been made by Delta as of 2018?,"$3,935","$4,526",0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0032,aitqa:q-380,What is the operating expense amount for Delta Airlines as of 2017?,"35,172","$32,687",0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0035,aitqa:q-385,what is the passenger load factor in 2018 for Delta Airlines?,85.5%,84.9%,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0035,aitqa:q-388,what is the average price in 2016 in Delta airlines?,$1.49,1.49,1,equal numerical value / contextual unit,1
+aitqa,aitqa:Delta-2018:table-0035,aitqa:q-390,What were Delta's ASM in 2018?,"263,365","5,947,915",0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0035,aitqa:q-393,How many people were employed by Delta Airlines by the end of 2017?,"86,564",77755,0,different numerical value,1
+aitqa,aitqa:Delta-2018:table-0035,aitqa:q-394,How many full time equivalent employees were working for Delta Airlines by the end of 2017?,"86,564",77755,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2018:table-0102,aitqa:q-405,Return American Airlines' mainline fuel cost per available seat mile in 2016.,(1.85),1.73,0,different numerical value,1
+aitqa,aitqa:AmericanAirlines-2018:table-0116,aitqa:q-407,For what percentage did the operating cost per available seat mile increase from 2017 to 2018 for American Airlines?,6.9%,7.0%,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0007,aitqa:q-438,What was the mainline passenger revenue share in 2014 for Alaska? ,70%,15%,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0011,aitqa:q-444,What percentage of Alaska's mainline passenger capacity in 2014 came from Hawaii?,20%,15%,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0025,aitqa:q-453,Get the percentage of Alaska's fuel expense spent on buying crude oil in 2014?,72%,10.0%,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0025,aitqa:q-454,What percentage of Alaska's fuel expenses in 2014 is attributed to refining crude oil into aircraft fuel?,18%,26%,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0071,aitqa:q-465,How many seats did Alaska's Bombardier planes have in 2017?,76,11.0,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0071,aitqa:q-467,How old were Alaska's aircraft in 2017?,7.4,17.5,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0075,aitqa:q-470,What was the maximum amount Alaska's common stock traded for during 2016?,91.88,26.37¢,0,different numerical value,1
+aitqa,aitqa:Alaska-2017:table-0134,aitqa:q-472,How much did Alaska's wage expenses grow in 2017 compared to the previous year?,17.8%,$1924 - $1382 = $542 million,0,"AI residual review: incorrect, incomplete, or ambiguous",1
+aitqa,aitqa:Alaska-2017:table-0142,aitqa:q-478,How much did Alaska's operating revenues from freight and mail change between 2015 and 2016?,—%,$108 - $108 = $0,1,AI residual review: contextually equivalent,1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-497,What is the total number of aircrafts operated by Southwest Airlines as of December 2017 ?,706,681,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0053,aitqa:q-500,What is the average age of planes used by Southwest in 2017?,11,82.5,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0066,aitqa:q-504,what was Southwest operating revenue per available ASM in the year 2017 ?,13.76,13.48,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0066,aitqa:q-507,Return Southwest's 2017 traffic.,"129,041,420",140501409,0,different numerical value,1
+aitqa,aitqa:Southwest-2017:table-0066,aitqa:q-508,How many planes did Southwest own in 2013?,681,35.1,0,different numerical value,1
