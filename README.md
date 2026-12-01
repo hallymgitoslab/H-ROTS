@@ -98,9 +98,9 @@ python -m twine check dist/*
 
 See [release guide](docs/releasing.md) for PyPI Trusted Publishing. The existing research-only addon script is retained for repository history and is not installed by the library.
 
-## Acknowledgments (지원 및 사사)
+## Acknowledgments 
 
-본 과제(결과물)는 2026년도 교육부 및 강원특별자치도의 재원으로 강원앵커센터의 지원을 받아 수행된 지역성장 인재양성체계(앵커) 한림대학교 글로컬대학 30의 결과입니다.(2026-ANCHOR-10-009)
+This research was supported by the ANCHOR program(Glocal University30) through the Gangwon ANCHOR Center, funded by the Ministry of Education(MOE) and the Gangwon State(G.S.),Republic of Korea.(2026-ANCHOR-10-009)
 
 ## License
 
