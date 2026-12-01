@@ -262,6 +262,14 @@ python -m twine check dist/*
 
 See the [release guide](docs/releasing.md) for PyPI Trusted Publishing.
 
+## Contributors
+
+- [@Iamjunseok](https://github.com/Iamjunseok)
+- [@waitinghm-creator](https://github.com/waitinghm-creator)
+- [@hero707](https://github.com/hero707)
+
+Project repository: [@hallymgitoslab](https://github.com/hallymgitoslab).
+
 ## Acknowledgments
 
 This research was supported by the ANCHOR program(Glocal University30) through the Gangwon ANCHOR Center, funded by the Ministry of Education(MOE) and the Gangwon State(G.S.),Republic of Korea.(2026-ANCHOR-10-009)
