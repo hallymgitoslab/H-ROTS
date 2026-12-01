@@ -264,11 +264,12 @@ See the [release guide](docs/releasing.md) for PyPI Trusted Publishing.
 
 ## Contributors
 
-- [@Iamjunseok](https://github.com/Iamjunseok)
-- [@waitinghm-creator](https://github.com/waitinghm-creator)
-- [@hero707](https://github.com/hero707)
-
-Project repository: [@hallymgitoslab](https://github.com/hallymgitoslab).
+| GitHub | Role |
+| --- | --- |
+| [@hallymgitoslab](https://github.com/hallymgitoslab) | Developer |
+| [@Iamjunseok](https://github.com/Iamjunseok) | Development Support |
+| [@waitinghm-creator](https://github.com/waitinghm-creator) | Development Support |
+| [@hero707](https://github.com/hero707) | Technical Advisor / Project Support |
 
 ## Acknowledgments
 
