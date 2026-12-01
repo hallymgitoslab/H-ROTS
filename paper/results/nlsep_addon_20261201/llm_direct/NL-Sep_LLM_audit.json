@@ -1,0 +1,106 @@
+{
+  "protocol": "Direct conversational ChatGPT judgment (not API run); blind grouped review; no EM/numeric gates or hybrid labels; all question/reference/candidate combinations reviewed; prior 638 direct-review labels retained; 5137 reviewed in 22 batches; generic reasons for new judgments; uncertain counted as not correct; no independent human or inter-judge validation; no source-table verification; no deterministic replay claim.",
+  "archive": "nlsep_qa_only.zip",
+  "archive_sha256": "e6d084a867529254ac3ee0d5f3bed63118a407ca0ef366503bf590aff7716d65",
+  "unique_inputs": 5775,
+  "responses": 24575,
+  "conditions": 69,
+  "scope_counts": [
+    {
+      "scope": "aitqa_c128",
+      "conditions": 9,
+      "responses": 4302,
+      "semantic_correct": 1595,
+      "semantic_incorrect": 2427,
+      "semantic_uncertain": 280,
+      "semantic_accuracy": 0.3707577871,
+      "semantic_pct": 37.075779
+    },
+    {
+      "scope": "aitqa_c256",
+      "conditions": 9,
+      "responses": 4302,
+      "semantic_correct": 1899,
+      "semantic_incorrect": 1968,
+      "semantic_uncertain": 435,
+      "semantic_accuracy": 0.4414225941,
+      "semantic_pct": 44.142259
+    },
+    {
+      "scope": "aitqa_c512",
+      "conditions": 9,
+      "responses": 4302,
+      "semantic_correct": 2148,
+      "semantic_incorrect": 1520,
+      "semantic_uncertain": 634,
+      "semantic_accuracy": 0.4993026499,
+      "semantic_pct": 49.930265
+    },
+    {
+      "scope": "cross_model",
+      "conditions": 6,
+      "responses": 3566,
+      "semantic_correct": 2888,
+      "semantic_incorrect": 655,
+      "semantic_uncertain": 23,
+      "semantic_accuracy": 0.8098710039,
+      "semantic_pct": 80.9871
+    },
+    {
+      "scope": "embedding",
+      "conditions": 9,
+      "responses": 5349,
+      "semantic_correct": 4674,
+      "semantic_incorrect": 647,
+      "semantic_uncertain": 28,
+      "semantic_accuracy": 0.8738081884,
+      "semantic_pct": 87.380819
+    },
+    {
+      "scope": "hctqa_c128",
+      "conditions": 9,
+      "responses": 918,
+      "semantic_correct": 393,
+      "semantic_incorrect": 523,
+      "semantic_uncertain": 2,
+      "semantic_accuracy": 0.4281045752,
+      "semantic_pct": 42.810458
+    },
+    {
+      "scope": "hctqa_c256",
+      "conditions": 9,
+      "responses": 918,
+      "semantic_correct": 555,
+      "semantic_incorrect": 362,
+      "semantic_uncertain": 1,
+      "semantic_accuracy": 0.6045751634,
+      "semantic_pct": 60.457516
+    },
+    {
+      "scope": "hctqa_c512",
+      "conditions": 9,
+      "responses": 918,
+      "semantic_correct": 659,
+      "semantic_incorrect": 256,
+      "semantic_uncertain": 3,
+      "semantic_accuracy": 0.7178649237,
+      "semantic_pct": 71.786492
+    },
+    {
+      "scope": "overall",
+      "conditions": 69,
+      "responses": 24575,
+      "semantic_correct": 14811,
+      "semantic_incorrect": 8358,
+      "semantic_uncertain": 1406,
+      "semantic_accuracy": 0.6026856562,
+      "semantic_pct": 60.268566
+    }
+  ],
+  "unique_verdict_counts": {
+    "incorrect": 2740,
+    "correct": 2691,
+    "uncertain": 344
+  },
+  "complete": true
+}
