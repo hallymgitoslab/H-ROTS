@@ -145,6 +145,8 @@ These are project contribution roles, not a declaration of manuscript authorship
 ## Acknowledgments
 This research was supported by the ANCHOR program(Glocal University30) through the Gangwon ANCHOR Center, funded by the Ministry of Education(MOE) and the Gangwon State(G.S.),Republic of Korea.(2026-ANCHOR-10-009)
 
+The authors also acknowledge Hallym University for its support.
+
 ## License
 
 Original H-ROTS software and documentation are licensed under [Apache-2.0](LICENSE). Third-party dependencies and datasets retain their respective licenses. Research data is not distributed in this package.
