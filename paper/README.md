@@ -2,14 +2,9 @@
 
 These scripts read the existing local experiment and dataset files. They do not rewrite the parser, historical outputs, datasets or the main repository. Generated results/configuration remain under `paper/rs`, `paper/variants`, and `paper/*.json` (local configs ignored).
 
-## Current manuscript evidence
+## Research status
 
-The complete manuscript inventory comprises 5 datasets, 506 indexed tables, 2,363 unique questions, 722 experimental conditions and 329,562 logical response records. This includes the earlier 653-condition inventory and the 69-condition NL-Sep supplement (24,575 responses). The scripts below are validation and replay tools, not a claim that all historical runs can be reproduced from this checkout alone.
-
-- [Research overview and algorithm](../readme.md#architecture)
-- [NL-Sep supplementary evaluation](results/nlsep_addon_20261201/README.md)
-- [Direct LLM judgment audit](results/nlsep_addon_20261201/llm_direct/NL-Sep_LLM_audit.json): 14,811/24,575 correct (60.27%); uncertain labels count as incorrect.
-- [Blinded single-author agreement](results/human_validation_20261201/README.md): separate sampled cohorts, including a provisional-label cohort; not independent multi-rater validation.
+The manuscript and detailed findings will be announced after acceptance, when disclosure is appropriate. The following instructions describe local validation tools.
 
 ## CPU
 
