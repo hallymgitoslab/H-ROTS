@@ -57,3 +57,5 @@ The original H-ROTS software and original project documentation are licensed und
 ## Acknowledgments (지원 및 사사)
 
 본 과제(결과물)는 2026년도 교육부 및 강원특별자치도의 재원으로 강원앵커센터의 지원을 받아 수행된 지역성장 인재양성체계(앵커) 글로컬대학 30의 결과입니다.(2026-ANCHOR-10-009)
+
+The authors also acknowledge Hallym University for its support.
