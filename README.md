@@ -59,17 +59,33 @@ See the [research core](https://github.com/hallymgitoslab/H-ROTS/blob/paper/html
 
 ## Installation
 
-Python 3.10 or newer. Until the first PyPI release is published, install directly from GitHub:
+Requires Python 3.10 or newer.
+
+Install or upgrade from [PyPI](https://pypi.org/project/h-rots/) when the package is available:
+
+```bash
+python -m pip install --upgrade h-rots
+```
+
+To install this exact version after it has been published to PyPI:
+
+```bash
+python -m pip install h-rots==0.1.1
+```
+
+For the current development checkout, install directly from GitHub:
 
 ```bash
 python -m pip install "h-rots @ git+https://github.com/hallymgitoslab/H-ROTS.git@main"
 ```
 
-After publication on PyPI:
+Check the installed version:
 
 ```bash
-python -m pip install h-rots
+h-rots --version
 ```
+
+See the [release history](https://github.com/hallymgitoslab/H-ROTS/releases) and [changelog](CHANGELOG.md).
 
 ## Quick start
 
@@ -157,7 +173,7 @@ python -m build
 python -m twine check dist/*
 ```
 
-See [release guide](docs/releasing.md) for PyPI Trusted Publishing. The existing research-only addon script is retained for repository history and is not installed by the library.
+See [release guide](docs/releasing.md) for PyPI Trusted Publishing. Research-only experiment scripts are maintained on the paper branch and are not installed by the library.
 
 ## Project contributors
 
