@@ -8,7 +8,7 @@
 
 H-ROTS is a deterministic, query-independent preprocessing framework for complex HTML tables in retrieval-augmented generation (RAG). It infers structural roles and resolves semantic context **before serialization and indexing**, rather than relying on the downstream language model to reconstruct table structure from retrieved fragments.
 
-This is the research implementation and reproducibility branch accompanying the H-ROTS manuscript. The `main` branch is reserved for the production library and future PyPI distribution.
+This is the research implementation and reproducibility branch accompanying the H-ROTS manuscript. The [`main` branch](https://github.com/hallymgitoslab/H-ROTS/tree/main) contains the lightweight production-oriented Python library and CLI.
 
 ## Why H-ROTS?
 
@@ -23,31 +23,50 @@ Neither structural inference nor serialization requires model training, embeddin
 
 ## Architecture
 
+H-ROTS is deterministic, query-independent preprocessing. Its structural inference selects the first applicable interpretation, and both serializers receive the same ordered records. Span-aware origin tracking and contextual integration are applied where the selected branch requires them.
+
 ```mermaid
 flowchart TD
-    A["Complex HTML table"] --> B["Cell-origin tracking and span-aware grid"]
-    B --> C["Adaptive structural and schema inference"]
-    C --> D["Dynamic context integration"]
-    D --> E["Ordered intermediate semantic records"]
-    E --> F["FullPath serialization"]
-    E --> G["Compact serialization"]
-    G --> H["Compact decoder"]
-    H -. "Record reconstruction" .-> E
-    F --> I["Chunking and indexing"]
-    G --> I
-    I --> J["Retrieval and answer generation"]
+    subgraph H["H-ROTS preprocessing (CPU, no model calls)"]
+        A["Source HTML table"] --> B["Parse top-level table and row groups"]
+        B --> C{"Explicit THEAD?"}
+        C -->|Yes| D["Header paths and recovery of misplaced observations"]
+        C -->|No| E{"Body contains TH?"}
+        E -->|Yes| F["Mixed matrix → leading header row → sectioned KV → KV fallback"]
+        E -->|No| G["Report preamble → TD matrix → spanned fallback → typed fallback → offset pairs → KV fallback"]
+        D --> K["Branch-specific record extraction"]
+        F --> K
+        G --> K
+        K --> L["Span-aware cell origins, header paths, row groups and dynamic section / unit / schema context where applicable"]
+        L --> M["Ordered intermediate observation records; append supported footer note"]
+        M --> N["FullPath: explicit hierarchical paths"]
+        M --> O["Compact: contiguous shared-prefix factoring"]
+        O --> P["Compact decoder"]
+        P -.->|Reconstruct supported records| M
+    end
+    subgraph R["Downstream RAG (outside H-ROTS)"]
+        Q["FullPath: chunking → indexing → top-5 retrieval → answer"]
+        S["Compact: chunking → indexing → top-5 retrieval → answer"]
+    end
+    N --> Q
+    O --> S
 ```
 
-### Core components
+Arrows within each branch denote the priority of candidate interpretations, not transformations that must all run. When the selected extraction strategy supports dynamic transitions, buffered observations are emitted under their previous context before a section, unit or schema change. Compact decoding reconstructs supported intermediate records, not original HTML or visual layout. Each representation is independently chunked and indexed during the retrieval evaluation.
 
-| Component | Purpose |
+### Core implementation
+
+| Component | Research implementation |
 | --- | --- |
-| Cell-origin tracking | Preserves original cell identity when interpreting rowspan and colspan. |
-| Hierarchical header construction | Builds ordered header paths from explicit and inferred structures. |
-| Adaptive structural inference | Selects appropriate parsing strategies for conventional, key-value, implicit TD-only and irregular tables. |
-| Dynamic contextual integration | Handles supported section, unit and schema transitions within tables. |
-| Semantic record normalization | Constructs ordered records shared by both serialization modes. |
-| Compact prefix factoring | Reduces repeated path prefixes without merging or reordering records. |
+| Structural branch selection | `process_html_table_be()` |
+| Span-aware source-cell tracking | `_cell_origin_grid()` |
+| Hierarchical header paths | `_build_header_paths_from_rows()` |
+| Dynamic context integration | `_extract_data_with_dynamic_headers()` |
+| FullPath serialization | `json_to_multiline_text()` |
+| Compact serialization | `rows_to_compact_text()` |
+| Compact reconstruction | `compact_text_to_rows()` |
+
+See the [research core](https://github.com/hallymgitoslab/H-ROTS/blob/paper/html_table.py) for the exact implementation and branch acceptance rules.
 
 The parser also handles nested tables, row-group context and explicit header references where supported. In ambiguous cases, conservative fallback strategies are used rather than assuming a complete schema.
 
@@ -143,6 +162,7 @@ The main evaluation comprises 300 tables and 1,783 direct-lookup questions acros
 | --- | ---: | ---: |
 | **H-ROTS Compact** | **92.44%** | 79.35% |
 | **H-ROTS FullPath** | 92.16% | **80.71%** |
+| TableProvider NL-Sep | 88.38% | — |
 
 Compact exceeds the strongest observed semantic baseline (TableProvider NL-Sep) by **4.07 percentage points** (individual 95% CI: 2.44–5.78 pp; approximate Holm-adjusted p = 0.0006). FullPath exceeds the same baseline by 3.79 pp. Baseline selection is post hoc; these are exploratory paired comparisons, not confirmatory superiority tests.
 
@@ -155,12 +175,22 @@ Compact reduces serialization tokens by **5.84%** relative to FullPath and recon
 | Datasets | 5 |
 | Tables | 506 |
 | Unique evaluation questions | 2,363 |
-| Experimental conditions | 653 |
-| QA response records | 304,987 |
+| Experimental conditions | 722 |
+| QA response records | 329,562 |
 
 The five collections are WTQ, HiTab, RealHiTBench, AIT-QA and HCT-QA (derived or selected evaluation subsets). Response records include repeated questions across experimental conditions; they are not independent samples or necessarily new inference calls.
 
-With unchanged inference rules, Compact leads five of six external dataset–chunk-size combinations. CSV leads AIT-QA at the 512-token setting. A blinded single-author review of 150 external responses yields 97.33% agreement with AI-assisted labels (Cohen's kappa = 0.9453); this is not independent multi-rater validation.
+With unchanged inference rules, Compact leads five of six external dataset–chunk-size combinations among the six compared representations. CSV leads AIT-QA at the 512-token setting. On HCT-QA, Compact exceeds CSV by up to 12.85 percentage points.
+
+### Supplementary NL-Sep evaluation
+
+The previous inventory (653 conditions, 304,987 responses) is extended by 69 conditions and 24,575 NL-Sep response occurrences. These correspond to 5,775 unique six-field judge inputs. The direct conversational LLM judgment archive reports 14,811 correct occurrences (60.27%); 1,406 uncertain occurrences are counted as incorrect. The earlier provisional 65.90% label set is retained as historical evidence and is not the final direct-judgment score. No deterministic API replay or independent inter-judge validation is claimed.
+
+See the [supplementary evaluation inventory](paper/results/nlsep_addon_20261201/README.md) and [direct judgment audit](paper/results/nlsep_addon_20261201/llm_direct/NL-Sep_LLM_audit.json).
+
+### Human agreement audit
+
+Blinded single-author scoring is documented for a main proposed-method cohort (147/150, 98.00%, kappa 0.9268), an NL-Sep **provisional-label** cohort (143/150, 95.33%, kappa 0.9026), and an earlier external cohort (146/150, 97.33%, kappa 0.9453). Combined descriptive agreement is 436/450 (96.89%); it is not a population-weighted estimate. The provisional-label cohort does not independently validate the later direct-judgment labels. See the [human validation archive](paper/results/human_validation_20261201/README.md).
 
 ### Structural reference evaluation
 
@@ -198,6 +228,8 @@ Start with the research guides rather than treating every archived result as a f
 | [Main evidence inventory](results/paper_complete_20261129/README.md) | Archived condition counts, selected QA evidence and original summaries for 383 conditions. |
 | [External generalization artifacts](paper/rs/external_generalization/final_analysis/) | External evaluation summaries, paired comparisons and response parts. |
 | [GPU semantic evaluation](paper/results/gpu_semantic_evaluation_20261129.md) | Recorded semantic evaluation report. |
+| [NL-Sep supplementary evaluation](paper/results/nlsep_addon_20261201/) | 69 additional conditions and 24,575 response occurrences; historical and direct-judgment evidence. |
+| [Human agreement audit](paper/results/human_validation_20261201/) | Blinded single-author sample agreement and verification scripts. |
 
 ### Local tests
 
@@ -251,6 +283,17 @@ Manuscript: *H-ROTS: Adaptive Structural Inference and Hierarchical Semantic Pat
 Research implementation: https://github.com/hallymgitoslab/H-ROTS/tree/paper
 
 A formal bibliographic citation and DOI will be added when available. No publication or acceptance status is asserted here.
+
+## Project contributors
+
+| GitHub | Role |
+| --- | --- |
+| [@hallymgitoslab](https://github.com/hallymgitoslab) | Lead Developer |
+| [@hero707](https://github.com/hero707) | Project Support |
+| [@Iamjunseok](https://github.com/Iamjunseok) | Development Support |
+| [@waitinghm-creator](https://github.com/waitinghm-creator) | Development Support |
+
+These are project contribution roles, not a declaration of manuscript authorship or author contributions.
 
 ## Acknowledgments (지원 및 사사)
 
