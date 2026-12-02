@@ -2,6 +2,15 @@
 
 These scripts read the existing local experiment and dataset files. They do not rewrite the parser, historical outputs, datasets or the main repository. Generated results/configuration remain under `paper/rs`, `paper/variants`, and `paper/*.json` (local configs ignored).
 
+## Current manuscript evidence
+
+The complete manuscript inventory comprises 5 datasets, 506 indexed tables, 2,363 unique questions, 722 experimental conditions and 329,562 logical response records. This includes the earlier 653-condition inventory and the 69-condition NL-Sep supplement (24,575 responses). The scripts below are validation and replay tools, not a claim that all historical runs can be reproduced from this checkout alone.
+
+- [Research overview and algorithm](../readme.md#architecture)
+- [NL-Sep supplementary evaluation](results/nlsep_addon_20261201/README.md)
+- [Direct LLM judgment audit](results/nlsep_addon_20261201/llm_direct/NL-Sep_LLM_audit.json): 14,811/24,575 correct (60.27%); uncertain labels count as incorrect.
+- [Blinded single-author agreement](results/human_validation_20261201/README.md): separate sampled cohorts, including a provisional-label cohort; not independent multi-rater validation.
+
 ## CPU
 
 From repository root:
@@ -34,6 +43,17 @@ python3 paper/run_gpu.py > paper/rs/gpu.log 2>&1
 Local scripts tested with the uploaded 2026-11-28 parser snapshot and synthetic fixtures D/E/G, hash match smoke, bootstrap and blind agreement. Real 300-table inputs, raw 26B answers/contexts, local runner and GPU server were not available in the review environment. No real experiment results are asserted by these tools. Python dependencies: beautifulsoup4; tiktoken for tokens; GPU ablations additionally require the existing repository evaluator dependencies (BM25/BGE-M3, etc.).
 
 Optional separate semantic judge (explicit paid API opt-in): `python3 paper/judge_new.py --qa paper/rs/cross_model/qa.jsonl --judge-model gpt-4.1-2025-04-14 --out cross_model_judged --confirm-api`. Use the same judge protocol on both historical and new comparison groups before claiming semantic cross-model differences; otherwise report new EM/numeric independently. Do not call the API if source-data terms prohibit it.
+
+## Project contributors
+
+| GitHub | Role |
+| --- | --- |
+| [@hallymgitoslab](https://github.com/hallymgitoslab) | Lead Developer |
+| [@hero707](https://github.com/hero707) | Project Support |
+| [@Iamjunseok](https://github.com/Iamjunseok) | Development Support |
+| [@waitinghm-creator](https://github.com/waitinghm-creator) | Development Support |
+
+These are project contribution roles, not a declaration of manuscript authorship or author contributions.
 
 ## License
 
