@@ -103,6 +103,447 @@ assert decode(compact) == records
 text = convert(html, mode="compact")
 ```
 
+## Complex table examples
+
+Five regression-backed examples demonstrate how H-ROTS interprets different HTML layouts, not just how it reformats text. The tables below are rendered from the same fixture HTML shown in each expandable source block. Examples use small, illustrative test data, not benchmark claims. The expected FullPath and Compact text is derived from the regression records and serializer implementation.
+
+For any source below, run:
+
+```python
+from h_rots import parse, serialize, decode
+
+records = parse(html)  # Paste the HTML source into this variable.
+fullpath = serialize(records, mode="fullpath")
+compact = serialize(records, mode="compact")
+print(fullpath)
+print(compact)
+assert decode(compact) == records
+```
+
+Blank lines separate records. Compact factors adjacent shared prefixes within a record and uses `@list` / `@dict` markers for real nested containers. Decoding restores supported semantic records, not the original DOM layout.
+
+### 1. Multi-level headers and repeated header rows
+
+A merged group header defines hierarchical column paths. A repeated header inside the body is recognized as schema context rather than emitted as a data record.
+
+**Input table**
+
+<table>
+<thead>
+<tr><th colspan="2">G</th><th>H</th>
+</tr>
+<tr><th>A</th><th>B</th><th>C</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2</td><td>3</td>
+</tr>
+<tr><th>A</th><th>B</th><th>C</th>
+</tr>
+<tr><td>4</td><td>5</td><td>6</td>
+</tr>
+</tbody>
+</table>
+
+<details>
+<summary>Copy HTML source</summary>
+
+```html
+<table>
+<thead>
+<tr><th colspan="2">G</th><th>H</th>
+</tr>
+<tr><th>A</th><th>B</th><th>C</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2</td><td>3</td>
+</tr>
+<tr><th>A</th><th>B</th><th>C</th>
+</tr>
+<tr><td>4</td><td>5</td><td>6</td>
+</tr>
+</tbody>
+</table>
+```
+
+</details>
+
+**FullPath**
+
+```text
+G.A: 1
+G.B: 2
+H.C: 3
+
+G.A: 4
+G.B: 5
+H.C: 6
+```
+
+**Compact**
+
+```text
+G:
+    A: 1
+    B: 2
+H.C: 3
+
+G:
+    A: 4
+    B: 5
+H.C: 6
+```
+
+<details>
+<summary>Expected intermediate records (JSON)</summary>
+
+```json
+[
+  {
+    "G.A": "1",
+    "G.B": "2",
+    "H.C": "3"
+  },
+  {
+    "G.A": "4",
+    "G.B": "5",
+    "H.C": "6"
+  }
+]
+```
+
+</details>
+
+Regression fixture: [`F10`](tests/test_parser_audit_v3.py).
+
+---
+
+### 2. Rowspan with a local header transition
+
+The row label R spans three body rows. When the column headers change from A/B to C/D, the inherited row context is retained while only the active column paths change.
+
+**Input table**
+
+<table>
+<thead>
+<tr><th></th><th>A</th><th>B</th>
+</tr>
+</thead>
+<tbody>
+<tr><th scope="row" rowspan="3">R</th><td>1</td><td>2</td>
+</tr>
+<tr><th scope="col">C</th><th scope="col">D</th>
+</tr>
+<tr><td>3</td><td>4</td>
+</tr>
+</tbody>
+</table>
+
+<details>
+<summary>Copy HTML source</summary>
+
+```html
+<table>
+<thead>
+<tr><th></th><th>A</th><th>B</th>
+</tr>
+</thead>
+<tbody>
+<tr><th scope="row" rowspan="3">R</th><td>1</td><td>2</td>
+</tr>
+<tr><th scope="col">C</th><th scope="col">D</th>
+</tr>
+<tr><td>3</td><td>4</td>
+</tr>
+</tbody>
+</table>
+```
+
+</details>
+
+**FullPath**
+
+```text
+R.A: 1
+R.B: 2
+
+R.C: 3
+R.D: 4
+```
+
+**Compact**
+
+```text
+R:
+    A: 1
+    B: 2
+
+R:
+    C: 3
+    D: 4
+```
+
+<details>
+<summary>Expected intermediate records (JSON)</summary>
+
+```json
+[
+  {
+    "R.A": "1",
+    "R.B": "2"
+  },
+  {
+    "R.C": "3",
+    "R.D": "4"
+  }
+]
+```
+
+</details>
+
+Regression fixture: [`F20`](tests/test_parser_audit_v3.py).
+
+---
+
+### 3. TD-only grouped matrix with multiline values
+
+No TH tags are present. The parser distinguishes the two parallel groups, infers their header paths and keeps the line break in the first value. Compact quotes the newline rather than discarding it.
+
+**Input table**
+
+<table>
+<tbody>
+<tr><td colspan="3">G</td><td colspan="3">H</td>
+</tr>
+<tr><td></td><td>A</td><td>B</td><td></td><td>A</td><td>B</td>
+</tr>
+<tr><td>R</td><td>5<br>6</td><td>2</td><td>R</td><td>3</td><td>4</td>
+</tr>
+</tbody>
+</table>
+
+<details>
+<summary>Copy HTML source</summary>
+
+```html
+<table>
+<tbody>
+<tr><td colspan="3">G</td><td colspan="3">H</td>
+</tr>
+<tr><td></td><td>A</td><td>B</td><td></td><td>A</td><td>B</td>
+</tr>
+<tr><td>R</td><td>5<br>6</td><td>2</td><td>R</td><td>3</td><td>4</td>
+</tr>
+</tbody>
+</table>
+```
+
+</details>
+
+**FullPath**
+
+```text
+G.R.A:
+    5
+    6
+G.R.B: 2
+
+H.R.A: 3
+H.R.B: 4
+```
+
+**Compact**
+
+```text
+G.R:
+    A: "5\n6"
+    B: 2
+
+H.R:
+    A: 3
+    B: 4
+```
+
+<details>
+<summary>Expected intermediate records (JSON)</summary>
+
+```json
+[
+  {
+    "G.R.A": "5\n6",
+    "G.R.B": "2"
+  },
+  {
+    "H.R.A": "3",
+    "H.R.B": "4"
+  }
+]
+```
+
+</details>
+
+Regression fixture: [`F02`](tests/test_parser_audit_v3.py).
+
+---
+
+### 4. Multiple body groups, nested cells and a table footnote
+
+Both TBODY groups are processed. The inner table remains a nested value rather than becoming an unrelated outer row, and the footer is represented separately from body data.
+
+**Input table**
+
+<table>
+  <thead><tr><th>항목</th><th>값</th></tr></thead>
+  <tbody>
+    <tr><td>사용자</td><td>
+      <table><tbody><tr><td>이름</td><td>민지</td></tr></tbody></table>
+    </td></tr>
+  </tbody>
+  <tbody><tr><td>상태</td><td>완료</td></tr></tbody>
+  <tfoot><tr><td colspan="2">참고</td></tr></tfoot>
+</table>
+
+<details>
+<summary>Copy HTML source</summary>
+
+```html
+<table>
+  <thead><tr><th>항목</th><th>값</th></tr></thead>
+  <tbody>
+    <tr><td>사용자</td><td>
+      <table><tbody><tr><td>이름</td><td>민지</td></tr></tbody></table>
+    </td></tr>
+  </tbody>
+  <tbody><tr><td>상태</td><td>완료</td></tr></tbody>
+  <tfoot><tr><td colspan="2">참고</td></tr></tfoot>
+</table>
+```
+
+</details>
+
+**FullPath**
+
+```text
+항목: 사용자
+값:
+    값.이름: 민지
+
+항목: 상태
+값: 완료
+
+Table.Footnote: 참고
+```
+
+**Compact**
+
+```text
+항목: 사용자
+값: @list
+    - @dict
+        이름: 민지
+
+항목: 상태
+값: 완료
+
+Table.Footnote: 참고
+```
+
+<details>
+<summary>Expected intermediate records (JSON)</summary>
+
+```json
+[
+  {
+    "항목": "사용자",
+    "값": [
+      {
+        "이름": "민지"
+      }
+    ]
+  },
+  {
+    "항목": "상태",
+    "값": "완료"
+  },
+  {
+    "Table.Footnote": "참고"
+  }
+]
+```
+
+</details>
+
+Regression fixture: [`test_nested_tbody_rows_stay_nested_and_tfoot_is_not_data`](tests/test_multiple_tbodies.py).
+
+---
+
+### 5. Three-level nested key-value tables
+
+Recursive parsing preserves the outer student-information context, the grades context and the innermost subject. FullPath exposes the complete semantic path, while Compact keeps the actual list/dictionary boundaries for decoding.
+
+**Input table**
+
+<table><tr><th>학생정보</th><td>
+  <table><tr><th>성적</th><td>
+    <table><tr><td>과목</td><td>AI</td></tr></table>
+  </td></tr></table>
+</td></tr></table>
+
+<details>
+<summary>Copy HTML source</summary>
+
+```html
+<table><tr><th>학생정보</th><td>
+  <table><tr><th>성적</th><td>
+    <table><tr><td>과목</td><td>AI</td></tr></table>
+  </td></tr></table>
+</td></tr></table>
+```
+
+</details>
+
+**FullPath**
+
+```text
+학생정보:
+    학생정보.성적:
+        학생정보.성적.과목: AI
+```
+
+**Compact**
+
+```text
+학생정보: @list
+    - @dict
+        성적: @list
+            - @dict
+                과목: AI
+```
+
+<details>
+<summary>Expected intermediate records (JSON)</summary>
+
+```json
+[
+  {
+    "학생정보": [
+      {
+        "성적": [
+          {
+            "과목": "AI"
+          }
+        ]
+      }
+    ]
+  }
+]
+```
+
+</details>
+
+Regression fixture: [`test_three_level_nested_table_preserves_full_key_path`](tests/test_nested_tables.py).
+
 ## CLI
 
 ```bash
