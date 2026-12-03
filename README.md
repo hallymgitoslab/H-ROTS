@@ -16,15 +16,29 @@ H-ROTS converts HTML tables into ordered intermediate semantic records before se
 
 ```mermaid
 flowchart TD
-    A["Complex HTML table"] --> B["Structural inference"]
-    B --> C["Semantic context integration"]
-    C --> D["Intermediate semantic records"]
-    D --> E["FullPath"]
-    D --> F["Compact"]
-    F --> G["Compact decoder"]
-    G -.-> D
-    E --> H["Downstream RAG"]
-    F --> H
+    A[Complex HTML Table]
+
+    subgraph H[H-ROTS]
+        B[DOM Parsing and Cell-Origin Preservation]
+        C[Adaptive Structural Inference]
+        D[Stateful Semantic Context Inference]
+        E[Ordered Semantic Records]
+        F[FullPath Serialization]
+        G[Compact Serialization]
+        I[Compact Decoder]
+
+        B --> C
+        C --> D
+        D --> E
+        E --> F
+        E --> G
+        G --> I
+    end
+
+    A --> B
+    F --> R[Downstream RAG]
+    G --> R
+    I --> J[Reconstructed Semantic Records]
 ```
 
 H-ROTS runs on the CPU without LLM calls or model training. Retrieval and answer generation are outside the library's scope. Compact decoding reconstructs supported intermediate records, not the original HTML or visual layout.
