@@ -105,7 +105,7 @@ text = convert(html, mode="compact")
 
 ## Complex table examples
 
-Five regression-backed examples demonstrate how H-ROTS interprets different HTML layouts, not just how it reformats text. The tables below are rendered from the same fixture HTML shown in each expandable source block. Examples use small, illustrative test data, not benchmark claims. The expected FullPath and Compact text is derived from the regression records and serializer implementation.
+Five examples based on regression fixtures demonstrate how H-ROTS interprets different HTML layouts, not just how it reformats text. The tables below use the HTML shown in each expandable source block. Examples 4 and 5 adapt Korean-language fixtures into English while retaining their table structures. Examples use small, illustrative test data, not benchmark claims. The expected FullPath and Compact text is derived from the regression records and serializer implementation, with corresponding English labels and values for the adapted examples.
 
 For any source below, run:
 
@@ -394,14 +394,14 @@ Both TBODY groups are processed. The inner table remains a nested value rather t
 **Input table**
 
 <table>
-  <thead><tr><th>항목</th><th>값</th></tr></thead>
+  <thead><tr><th>Item</th><th>Value</th></tr></thead>
   <tbody>
-    <tr><td>사용자</td><td>
-      <table><tbody><tr><td>이름</td><td>민지</td></tr></tbody></table>
+    <tr><td>User</td><td>
+      <table><tbody><tr><td>Name</td><td>Alice</td></tr></tbody></table>
     </td></tr>
   </tbody>
-  <tbody><tr><td>상태</td><td>완료</td></tr></tbody>
-  <tfoot><tr><td colspan="2">참고</td></tr></tfoot>
+  <tbody><tr><td>Status</td><td>Complete</td></tr></tbody>
+  <tfoot><tr><td colspan="2">Note</td></tr></tfoot>
 </table>
 
 <details>
@@ -409,14 +409,14 @@ Both TBODY groups are processed. The inner table remains a nested value rather t
 
 ```html
 <table>
-  <thead><tr><th>항목</th><th>값</th></tr></thead>
+  <thead><tr><th>Item</th><th>Value</th></tr></thead>
   <tbody>
-    <tr><td>사용자</td><td>
-      <table><tbody><tr><td>이름</td><td>민지</td></tr></tbody></table>
+    <tr><td>User</td><td>
+      <table><tbody><tr><td>Name</td><td>Alice</td></tr></tbody></table>
     </td></tr>
   </tbody>
-  <tbody><tr><td>상태</td><td>완료</td></tr></tbody>
-  <tfoot><tr><td colspan="2">참고</td></tr></tfoot>
+  <tbody><tr><td>Status</td><td>Complete</td></tr></tbody>
+  <tfoot><tr><td colspan="2">Note</td></tr></tfoot>
 </table>
 ```
 
@@ -425,28 +425,28 @@ Both TBODY groups are processed. The inner table remains a nested value rather t
 **FullPath**
 
 ```text
-항목: 사용자
-값:
-    값.이름: 민지
+Item: User
+Value:
+    Value.Name: Alice
 
-항목: 상태
-값: 완료
+Item: Status
+Value: Complete
 
-Table.Footnote: 참고
+Table.Footnote: Note
 ```
 
 **Compact**
 
 ```text
-항목: 사용자
-값: @list
+Item: User
+Value: @list
     - @dict
-        이름: 민지
+        Name: Alice
 
-항목: 상태
-값: 완료
+Item: Status
+Value: Complete
 
-Table.Footnote: 참고
+Table.Footnote: Note
 ```
 
 <details>
@@ -455,26 +455,26 @@ Table.Footnote: 참고
 ```json
 [
   {
-    "항목": "사용자",
-    "값": [
+    "Item": "User",
+    "Value": [
       {
-        "이름": "민지"
+        "Name": "Alice"
       }
     ]
   },
   {
-    "항목": "상태",
-    "값": "완료"
+    "Item": "Status",
+    "Value": "Complete"
   },
   {
-    "Table.Footnote": "참고"
+    "Table.Footnote": "Note"
   }
 ]
 ```
 
 </details>
 
-Regression fixture: [`test_nested_tbody_rows_stay_nested_and_tfoot_is_not_data`](tests/test_multiple_tbodies.py).
+Adapted from regression fixture: [`test_nested_tbody_rows_stay_nested_and_tfoot_is_not_data`](tests/test_multiple_tbodies.py).
 
 ---
 
@@ -484,9 +484,9 @@ Recursive parsing preserves the outer student-information context, the grades co
 
 **Input table**
 
-<table><tr><th>학생정보</th><td>
-  <table><tr><th>성적</th><td>
-    <table><tr><td>과목</td><td>AI</td></tr></table>
+<table><tr><th>Student Information</th><td>
+  <table><tr><th>Grades</th><td>
+    <table><tr><td>Subject</td><td>AI</td></tr></table>
   </td></tr></table>
 </td></tr></table>
 
@@ -494,9 +494,9 @@ Recursive parsing preserves the outer student-information context, the grades co
 <summary>Copy HTML source</summary>
 
 ```html
-<table><tr><th>학생정보</th><td>
-  <table><tr><th>성적</th><td>
-    <table><tr><td>과목</td><td>AI</td></tr></table>
+<table><tr><th>Student Information</th><td>
+  <table><tr><th>Grades</th><td>
+    <table><tr><td>Subject</td><td>AI</td></tr></table>
   </td></tr></table>
 </td></tr></table>
 ```
@@ -506,19 +506,19 @@ Recursive parsing preserves the outer student-information context, the grades co
 **FullPath**
 
 ```text
-학생정보:
-    학생정보.성적:
-        학생정보.성적.과목: AI
+Student Information:
+    Student Information.Grades:
+        Student Information.Grades.Subject: AI
 ```
 
 **Compact**
 
 ```text
-학생정보: @list
+Student Information: @list
     - @dict
-        성적: @list
+        Grades: @list
             - @dict
-                과목: AI
+                Subject: AI
 ```
 
 <details>
@@ -527,11 +527,11 @@ Recursive parsing preserves the outer student-information context, the grades co
 ```json
 [
   {
-    "학생정보": [
+    "Student Information": [
       {
-        "성적": [
+        "Grades": [
           {
-            "과목": "AI"
+            "Subject": "AI"
           }
         ]
       }
@@ -542,7 +542,7 @@ Recursive parsing preserves the outer student-information context, the grades co
 
 </details>
 
-Regression fixture: [`test_three_level_nested_table_preserves_full_key_path`](tests/test_nested_tables.py).
+Adapted from regression fixture: [`test_three_level_nested_table_preserves_full_key_path`](tests/test_nested_tables.py).
 
 ## CLI
 
