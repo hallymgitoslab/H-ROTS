@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2
+
+- Refactor the monolithic core into private modules for DOM handling, span grids, header paths, schema inference, semantic context, records and serialization.
+- Preserve existing algorithms, public APIs, CLI behavior, dependencies and serialization formats. Keep `h_rots._core` as a compatibility facade.
+- Add compatibility regression tests and update developer documentation.
+
 ## 0.1.1
 
 - Align architecture documentation with the actual priority-based structural inference, contextual integration, FullPath and Compact implementation.

@@ -29,6 +29,8 @@ flowchart TD
 
 H-ROTS runs on the CPU without LLM calls or model training. Retrieval and answer generation are outside the library's scope. Compact decoding reconstructs supported intermediate records, not the original HTML or visual layout.
 
+The implementation is split into private modules under `src/h_rots/_internal/`; public imports from `h_rots` remain unchanged. See [API documentation](docs/api.md) for the module layout.
+
 ## Installation
 
 Requires Python 3.10 or newer.
@@ -42,7 +44,7 @@ python -m pip install --upgrade h-rots
 To install this exact version after it has been published to PyPI:
 
 ```bash
-python -m pip install h-rots==0.1.1
+python -m pip install h-rots==0.1.2
 ```
 
 For the current development checkout, install directly from GitHub:

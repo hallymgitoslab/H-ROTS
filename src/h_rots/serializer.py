@@ -3,9 +3,9 @@
 import json
 from typing import Any, Literal
 
-from ._core import (
-    json_to_multiline_text,
-    rows_to_compact_text,
+from ._internal.fullpath import json_to_multiline_text
+from ._internal.compact import rows_to_compact_text
+from ._internal.conversion import (
     html_table_to_multiline_text,
     html_table_to_compact_text,
     html_table_to_markdown_text,

@@ -1,6 +1,6 @@
 # Release process
 
-The package version in `pyproject.toml` is the single source of truth for the distribution and the installed Python/CLI version. The next release target is `0.1.1` (Git tag `v0.1.1`).
+The package version in `pyproject.toml` is the single source of truth for the distribution and the installed Python/CLI version. The next release target is `0.1.2` (Git tag `v0.1.2`).
 
 ## Before release
 
@@ -13,7 +13,7 @@ The package version in `pyproject.toml` is the single source of truth for the di
    python -m pip install build twine
    python -m build
    python -m twine check dist/*
-   python -m pip install dist/h_rots-0.1.1-py3-none-any.whl
+   python -m pip install dist/h_rots-0.1.2-py3-none-any.whl
    python -m unittest discover -s tests -v
    h-rots --version
    ```
@@ -34,16 +34,16 @@ In GitHub Settings → Environments, configure appropriate protection rules for 
 
 ## Publish
 
-Create a GitHub release from the tested `main` commit using the tag `v0.1.1`, or the corresponding tag for future versions. Include the relevant changelog entries in the release notes.
+Create a GitHub release from the tested `main` commit using the tag `v0.1.2`, or the corresponding tag for future versions. Include the relevant changelog entries in the release notes.
 
 The publish workflow checks that the tagged commit belongs to main history and that the release tag exactly matches the package version. It builds and checks the distributions, installs and tests the wheel, then publishes using OIDC-based Trusted Publishing. No API token is required or stored. Ordinary pushes do not trigger publication.
 
 After the publish workflow succeeds, verify installation in a fresh environment:
 
 ```bash
-python -m pip install h-rots==0.1.1
+python -m pip install h-rots==0.1.2
 h-rots --version
-python -c "import h_rots; assert h_rots.__version__ == '0.1.1'"
+python -c "import h_rots; assert h_rots.__version__ == '0.1.2'"
 ```
 
 For subsequent releases, replace the example version with the version being released. See https://docs.pypi.org/trusted-publishers/creating-a-project-through-oidc/.

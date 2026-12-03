@@ -2,7 +2,7 @@
 
 from typing import Any
 
-from ._core import compact_text_to_rows
+from ._internal.compact import compact_text_to_rows
 
 
 def decode(text: str) -> list[dict[str, Any]]:

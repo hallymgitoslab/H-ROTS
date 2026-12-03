@@ -2,7 +2,7 @@
 
 from typing import Any
 
-from ._core import process_html_table_be
+from ._internal.engine import process_html_table_be
 
 
 def parse(html: str) -> list[dict[str, Any]]:
