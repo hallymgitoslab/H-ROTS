@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3
+
+- Infer local column-header transitions without explicit scope when an inherited TH rowspan and aligned adjacent TD rows provide structural evidence.
+- Preserve existing row context and conservative fallback for ambiguous TH data; add regression coverage for repeated local transitions and Compact round-trip.
+
 ## 0.1.2
 
 - Refactor the monolithic core into private modules for DOM handling, span grids, header paths, schema inference, semantic context, records and serialization.

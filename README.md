@@ -58,7 +58,7 @@ python -m pip install --upgrade h-rots
 To install this exact version after it has been published to PyPI:
 
 ```bash
-python -m pip install h-rots==0.1.2
+python -m pip install h-rots==0.1.3
 ```
 
 For the current development checkout, install directly from GitHub:

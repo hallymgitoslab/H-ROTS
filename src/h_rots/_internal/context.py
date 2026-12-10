@@ -125,6 +125,40 @@ def _detect_split_section_row(tr: Tag, headers: list[str]) -> str | None:
     return _clean_text(label.get_text(" ", strip=True)) or None
 
 
+def _infer_inherited_schema_refresh(rows, origins, row_idx, positions, inherited):
+    """Infer an unscoped local schema only between aligned TD data rows."""
+    if row_idx == 0 or row_idx + 1 >= len(rows) or len(positions) < 2:
+        return False
+    tr = rows[row_idx]
+    cells = tr.find_all(["th", "td"], recursive=False)
+    if not all(c.name == "th" and str(c.get("scope", "")).lower() in ("", "col")
+               and process_cell_spans(c) == (1, 1)
+               and not c.find("table")
+               and _clean_text(c.get_text(" ", strip=True))
+               and (not _td_numeric_text(_clean_text(c.get_text(" ", strip=True)))
+                    or _td_period_text(_clean_text(c.get_text(" ", strip=True))))
+               for c in cells):
+        return False
+    origin = origins[row_idx]
+    if not all(origin[j].name == "th"
+               and str(origin[j].get("scope", "")).lower() in ("", "row", "rowgroup")
+               for j in inherited):
+        return False
+    # Require the same inherited cell identities and fresh TDs in the same
+    # visual slots on both sides. Do not consume ambiguous TH body records.
+    for i in (row_idx - 1, row_idx + 1):
+        neighbor = rows[i]
+        other = origins[i]
+        if neighbor.parent is not tr.parent or len(other) != len(origin):
+            return False
+        if any(other[j] is not origin[j] for j in inherited):
+            return False
+        if any(other[j] is None or other[j].name != "td"
+               or other[j].parent is not neighbor for j in positions):
+            return False
+    return True
+
+
 def _extract_data_with_dynamic_headers(rows: list[Tag], initial_headers: list[str], *,
                                        allow_all_th_schema_refresh: bool = True,
                                        blank_corner_row_headers: bool = False,
@@ -188,8 +222,13 @@ def _extract_data_with_dynamic_headers(rows: list[Tag], initial_headers: list[st
                 positions = [j for j, c in enumerate(full_origins[row_idx])
                              if c is not None and c.parent is tr]
                 cells = tr.find_all(["th", "td"], recursive=False)
+                explicit_columns = all(c.name == "th" and str(c.get("scope", "")).lower() == "col"
+                                       for c in cells)
+                inferred_columns = (allow_all_th_schema_refresh and
+                                    _infer_inherited_schema_refresh(
+                                        rows, full_origins, row_idx, positions, inherited))
                 if (len(positions) == len(new_headers) and
-                        all(c.name == "th" and str(c.get("scope", "")).lower() == "col" for c in cells)):
+                        (explicit_columns or inferred_columns)):
                     updated = current_headers + [f"COL_{j}" for j in range(len(current_headers), len(full_origins[row_idx]))]
                     for j, h in zip(positions, new_headers):
                         updated[j] = h
@@ -201,7 +240,8 @@ def _extract_data_with_dynamic_headers(rows: list[Tag], initial_headers: list[st
             flush_buffer()
             current_headers = new_headers
             current_unit = None
-            current_blank_corner_row_headers = (_has_blank_corner_header(tr) and _header_leaf(new_headers[0]) in ("COL", "COL_0"))
+            if not inherited:
+                current_blank_corner_row_headers = (_has_blank_corner_header(tr) and _header_leaf(new_headers[0]) in ("COL", "COL_0"))
             continue
         section_text = _detect_section_row(tr, current_headers)
         if not section_text and split_sections[row_idx]:
