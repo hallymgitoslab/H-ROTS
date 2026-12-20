@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.4
+
+- Keep independent header schemas for multiple THEAD blocks separated by body data, while preserving adjacent multi-level THEAD blocks.
+- Recognize structurally supported multi-row TH header transitions inside table bodies instead of interpreting lower header rows as records.
+- Add four regression tests covering both transitions, adjacent headers, multiple sections, footnotes and Compact round-trip.
+
 ## 0.1.3
 
 - Infer local column-header transitions without explicit scope when an inherited TH rowspan and aligned adjacent TD rows provide structural evidence.
