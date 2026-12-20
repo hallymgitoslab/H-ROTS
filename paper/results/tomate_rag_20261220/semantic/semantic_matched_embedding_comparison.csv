@@ -1,0 +1,5 @@
+method,responses,semantic_correct,semantic_micro_pct,semantic_dataset_macro_pct,semantic_table_macro_pct,source
+tomate_json,5349,4313,80.63189381192745,68.00978734113308,77.72461456671984,TOMATE retrospective mixed-provenance review
+tomate_text,5349,4368,81.66012338754908,67.77990538612235,77.92910306068201,TOMATE retrospective mixed-provenance review
+proposed_fullpath,5349,4943,92.4097962235932,83.81595425205055,90.1555023923445,Historical H-ROTS embedding semantic rankings
+proposed_compact,5349,4936,92.27893064124135,88.11906826349544,91.0344674818359,Historical H-ROTS embedding semantic rankings

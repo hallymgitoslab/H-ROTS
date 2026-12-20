@@ -1,0 +1,1297 @@
+uid,correct,reason_code,reason,response_count,historical_conflict
+1cdca54bafe5fc684adfae54d79655c31570c20226315800474d9f6232d283c9,0,N,Candidate does not answer the question.,18,0
+b5e28584699f1cd1623b19679f4a100e3e3cb18316687c41991d5e211aa6a4c8,0,N,Candidate does not answer the question.,18,0
+9f23d4b74e3f815e1755ce121f9eed7c77c8cb4f28f2e238d3b533e5023b6b23,0,N,Candidate does not answer the question.,18,0
+646dadabdb0a0e15ee72a10b96fae4e44078af3a4d2948041d1afd92be269500,0,N,Candidate does not answer the question.,18,0
+8b5747768eaa32af5c3cd3dbeefb06f76d16e60e7953895197486109a5048686,0,N,Candidate does not answer the question.,18,0
+f0f0e0c7bbcdca45f485fcb97fbc68fd6b79d3f704f90027d3c98b0c959c1705,0,N,Candidate does not answer the question.,18,0
+47581b23cc44ee44718546419851f24052c350e5a33bbb1ed7c10409796a9baf,0,N,Candidate does not answer the question.,18,0
+14860d27b89ab4ea66e7446d8ec94031feb6354629892bcbbc0e8199be4a018e,0,N,Candidate does not answer the question.,18,0
+1a581e3d029f3df6bfc262591f034c765707b62295b76e7496b3c9858a91867b,0,N,Candidate does not answer the question.,18,0
+62f0135d24f84304e55ff921ee5c7c15ffa49b310b48d2df04c369f0c43b96bb,0,N,Candidate does not answer the question.,18,0
+f32702c7a3647e21327c74a7dfb1d13814dcc92a5f0e0ec02159a51414ea1221,0,N,Candidate does not answer the question.,18,0
+b879d9dbf826c75a9bff58a5da328e4ef067746e0fd28e23f00cf27d41454600,0,N,Candidate does not answer the question.,18,0
+646e82e2046c2bb48411d12f269302c7e912b434b0985549cc6112d8678ba0b3,0,N,Candidate does not answer the question.,18,0
+7a55b116ccb8316c25346853ada26e57d323936eb758d59855ca5f967aa86ede,0,N,Candidate does not answer the question.,18,0
+6c7b3474fd4a38278cbfb5f300d94e156aa06aa5a279691787bd7a1b06c17ccd,0,N,Candidate does not answer the question.,18,0
+29c09637273d7453ba4f8a020c4c0d8b81a5988969e925a0800eb0f8725c5eb5,0,N,Candidate does not answer the question.,16,0
+99b247ba1f82fb727a535167a2ffb5921b6dd25427f31e5b0f0f43dbbdba4354,0,V,Candidate gives a different requested numerical value or date.,16,0
+75f0a15fb31cbd6d94c86c9f51bc27c41e8ad24cc23252743a8eed5747845c55,0,N,Candidate does not answer the question.,16,0
+a8bb7bd7e3d3908f8d9ca5aa1c4e894d76cf2740132b3a825d79ee8c3a8b938b,1,E,Candidate gives the same requested information.,15,1
+65107f4c08e7ad24a3a65c7e83fb5171b2a9431642bb5d67d7fd62cac82c55d9,0,N,Candidate does not answer the question.,15,0
+4a5e8b8dd261593031fd7c528c32be320d08d6b8141f87aeb8fdb5cd18d82175,0,N,Candidate does not answer the question.,15,0
+04354b9144fa60bd710f55e588829d9c749dbf0151e4e50369c8badb178288ab,0,N,Candidate does not answer the question.,15,0
+d15f64c566b2b74dbca072c44351459f803b761c7fc289eef1c76626bfeadb23,0,N,Candidate does not answer the question.,15,0
+ca93194f1696246ae0587c2520c7cce5bf4cb8695d37dc148c64443f3ce30cd7,0,N,Candidate does not answer the question.,15,0
+cab43612f4e87dd38559e1d57cc8f794472a9a559fb6a0da06366b9d832fbd6e,0,N,Candidate does not answer the question.,14,0
+ba4b172814389c3f453e2180f98407ca16d2d7cbe157909b99381674d2fb5e36,0,V,Candidate gives a different requested numerical value or date.,13,0
+85f77504be1f554be49f6d2159e32264da79e14002ff5464f3077de2822d2724,0,N,Candidate does not answer the question.,13,0
+49376e5d30f2774096a92181ab13011394c1b2fd3ab1841e61b049a4a94a1441,0,N,Candidate does not answer the question.,13,0
+6b69774e06de1534d7b1b8a0ad8c48c71fb13a63f302b53d78a31cef34e488f3,0,N,Candidate does not answer the question.,13,0
+718e227273721fed020a84554aae6db0ddbd2bfcfcfa02f9ca83b28f52e4f957,0,N,Candidate does not answer the question.,12,0
+e622366d244221689c9bccc10d5526c97a86ecbbce3487c94fa02a0e7ce7e591,0,N,Candidate does not answer the question.,12,0
+733b2d36a46f11dc16dd79d6a1faf3300522d297dae179bb1232134ab843c730,0,N,Candidate does not answer the question.,12,0
+aacbd0bc7516afe62ab43764882b9044e4fac40d81496cdc959747362655878c,0,N,Candidate does not answer the question.,12,0
+88e42baacf03c2f5bd313cfdf3896b3f1ef01c0151cab79e64b361876b530845,0,N,Candidate does not answer the question.,12,0
+cffc76c7e0eba959b1e954b66428c5c4ac616d97b27136d7a887f390bac2938e,0,N,Candidate does not answer the question.,12,0
+683d39e20815bffe185815c401f00e08b30a32c2aa07a9f0af450d806797ca3a,0,N,Candidate does not answer the question.,12,0
+2450bbf52e9d471961a3c823bde7761e7bddb42bbd67832c300ec7720371b002,0,N,Candidate does not answer the question.,12,0
+f118244055a90b5a69dab45880f6609ef3f17b106a55fe2f781c53278b122b41,0,N,Candidate does not answer the question.,12,0
+033cd7f1ef6ccec6644d21e59aa24dd42f068e31d7e71fcecb7d2d7b4c06002d,0,N,Candidate does not answer the question.,12,0
+2a7caa937d02663845352c4339cae3f61bab1a3babf0b40208dcd39ad8d975a7,1,E,Candidate gives the same requested information.,12,0
+6e45911ab86ab0632e18f46c742a7f0add50e8c22e07a1cfa7f69203454aaccc,0,N,Candidate does not answer the question.,12,0
+bb40c0d6ee7016972ece932aee59dafaac036b2d92846f0efdad90e34adddca1,0,N,Candidate does not answer the question.,12,0
+4924a139dcaf19fb7b678a72910e5e3d4bbb6555b0760291ffe048d8af84a557,0,N,Candidate does not answer the question.,12,0
+8aa0026fb9615b48406b3273ef94566f3640ac3dcd8378c5beef17e60e2eb97e,0,N,Candidate does not answer the question.,11,0
+1b8103230c710f595baba10de1b1dfbc2c2c615a85cd9fc7803d4280753b0e96,0,V,Candidate gives a different requested numerical value or date.,11,0
+3300ceb02fb78c02f8fa8083f6a58c07c4c2b21b6611c85b87b118a13ba9ac52,0,N,Candidate does not answer the question.,11,0
+1b7965fab5cb04b38f4b8dbe8f7926c1c91c5cb46b7816079e43040980bc0541,0,N,Candidate does not answer the question.,11,0
+1c1a0156da87fd5a456cb2cf1608868b9cdf2290958bf64b84720f0b1719b089,0,N,Candidate does not answer the question.,11,0
+fc65b1ece8b46d258a1e95f5c39219e7c903b793d3e270205ad3901838a736de,1,F,"Candidate gives equivalent formatting, units, or notation.",11,0
+25e3c8a3a833781dcf7d2fd153a12ebab1277e1a5c2247692a2d5f3d51005253,0,N,Candidate does not answer the question.,11,0
+013331aab8e4c3a2b406626b67db1c9da2d4a86ebed22b91bbd7093dea8dcc55,0,N,Candidate does not answer the question.,10,0
+f422567fb1710f53518dfad93ce8e60c3204ee25039b1ddda18d79932a198f53,0,N,Candidate does not answer the question.,10,0
+332f671902182b31c8a4b20743bc103109f25eb0a7b09b1d6a4aa61ea0a18b9c,0,V,Candidate gives a different requested numerical value or date.,10,0
+d1b691f9911a179b005ec470a97d3a787a639e8824cd9fb3bf66d605e0534112,0,N,Candidate does not answer the question.,10,0
+4fd446ef81f7a93a806ef6f51bf5f7e244a37b7fe180fb067b423aff4ab6e8f7,0,N,Candidate does not answer the question.,10,0
+c1121dbf701f56006996e9d6be360dd52243e7b7edf5426390ba3976830c7624,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",10,0
+28269c2e30bb6a7711b09a93f9045ac4dfe30d1a5b69d3e0887cf28c3f17af8f,0,N,Candidate does not answer the question.,10,0
+3a6a74931dda87b06f82585b26e7d5e5720c0fc8a1c12032d75c26b7044c015d,1,F,"Candidate gives equivalent formatting, units, or notation.",10,0
+d90e5f2cf0971c94ae9d3609b133f3be73bfd7ed1dec35ab992073cc9c50daf2,0,N,Candidate does not answer the question.,10,0
+d8d6dfe6d7ada85b382e65361120f7831e6d5cb1a0d0590f9a7d3262dedad036,0,N,Candidate does not answer the question.,9,0
+3c5592b491f893f9e0a09be640673e518a534a21a456a97d15cfc150e9b1b3b5,0,N,Candidate does not answer the question.,9,0
+b8343946c0aa9e740e84102772e3b6c8de43865a2268b7731cef113bd0b2796e,0,V,Candidate gives a different requested numerical value or date.,9,0
+3f0824e33cb93472c385dc7be2cfba2d780195135c62ab65cc552c4005043272,0,N,Candidate does not answer the question.,9,0
+a54324939e91148fae21934c4917a4af6c411dc70b39a44d5083c3ec40294652,0,N,Candidate does not answer the question.,9,0
+1cf54b13cc6aefd3563d9eceee07809af7ecc74b59f000e962d907cd9a2d3633,0,N,Candidate does not answer the question.,9,0
+9d29ab79db11a3a3b33ddfeddd9dc8209d0d6b32a73156d6f7891c1cdc1ac543,0,N,Candidate does not answer the question.,9,0
+7e56f9830269a45f386529dd38f85099e64e5e0ef54cb3884c996edc03a35b7f,0,N,Candidate does not answer the question.,9,0
+c485e9f568a5b1a44ce43e1c2e2b09efb81eb3c3d8e13f7e6b851519669159fa,0,N,Candidate does not answer the question.,9,0
+585cc339a8daed6c7a0bccb62b8195d627b4c8724524a863540fdd136fd38c96,0,N,Candidate does not answer the question.,9,0
+a3a5e2b04d2e77ab6a7912f679b358170fd76edcd320bb28d55c28ecc3c99abb,0,N,Candidate does not answer the question.,9,0
+1256d440fe1424181fd58d494306eff0a568a62dab490c3b4c014b8010af28c8,1,E,Candidate gives the same requested information.,9,0
+e3d25848be4258883e58ab996566ebd275c52708d0510162d424f94cc2d1d410,1,E,Candidate gives the same requested information.,9,0
+1246100f9be08e16adbd7db058cbfe14a24559d07d42f9eaf8bfaada49617f0a,1,E,Candidate gives the same requested information.,9,0
+2d453ad39a925d8cc5b7865be90a77d527843077c4e0a5cc977b20cacf18ee1e,0,N,Candidate does not answer the question.,9,0
+4b35280d298f7a2f1033ed3dbe489468470495572e7a026de36559c97bccc2fa,0,N,Candidate does not answer the question.,8,0
+6ce67f72f72854d24d964c77b5c1967d24859d8f6e3b154ae639ce2e15066d3a,0,N,Candidate does not answer the question.,8,0
+5a1ef53bad46e08a02a8ca76ddc240ce8112eef29b889a6fa5a54e255781280a,0,N,Candidate does not answer the question.,8,0
+8ca152f14108b6282cf5f65813ba05605cedd5e807e1c9c6a5bedfadd6d9fb06,0,N,Candidate does not answer the question.,8,0
+05480fe79f5d56d8235ff9442436ed779d743aabc83f0fb36d5091494f9d7f58,0,V,Candidate gives a different requested numerical value or date.,8,0
+8eeee36961654dc8bfb3cf55c9598fffa9a5c670caf3640e5d85ce4fec6e28a3,0,N,Candidate does not answer the question.,8,0
+c85f0b52b49e4bd68d33e4d060241c65994cdc91102123dd3d81c8e4765e2ea0,1,E,Candidate gives the same requested information.,8,0
+bd0218f95bcd4b066ebb548e85a537c9f48d6b3384c21505c89e7a50184d7fc1,1,E,Candidate gives the same requested information.,8,0
+0425237aadfd940b8d82bc55726a2e321ff92b808f227beccee1a151c7d46401,1,E,Candidate gives the same requested information.,8,0
+4b3fdb9c58e0257edd01d9a3998b14371c376707a1d4beb1dd23f570c5250273,1,E,Candidate gives the same requested information.,8,0
+8f94537da86957257a8c7b6e5f3d49c1bc86d3a240fb307b8cac72903c394464,1,E,Candidate gives the same requested information.,8,0
+fa31d3dce04561cf584e0a90a1f8e5fec8717334f3147f6d2a96e5f96375eb18,0,N,Candidate does not answer the question.,7,0
+0f032e7822959060f6fbb0d38561c31df2fade9952fc00d3baa86a67307405ba,0,N,Candidate does not answer the question.,7,0
+620e6adfeedf5a3a726862e4a01781efa8cc8731f91d7b7147bf9741f02104d6,1,F,Fractional person count indicates a scaled count; explicit thousands preserves the reported figure.,7,1
+4d7726d26f467c9fc12a96bf70bf31bcd56ff5281b2bba975db6b18c71008d62,1,E,Candidate gives the same requested information.,7,0
+f3c0d056ea09b372d5171d0758289ad66dc9762fbba4b54b873118e333e40831,1,E,Candidate gives the same requested information.,7,0
+8d3a33d109552460e8872cbb4cd5517e682426389713431f5069eaae13b02941,0,N,Candidate does not answer the question.,7,0
+8be78ea2455e656fc616fcfbb49702a08a149af9cc7b252a0df92a48dcc4f52f,1,F,"Candidate gives equivalent formatting, units, or notation.",7,0
+2251f389ec444d640b3e8c57681e7e8af40f358dfe72fdedf38985b4e264cd1e,0,N,Candidate does not answer the question.,6,0
+b31da1136dd471de89122cd2e92cd6290167523d9d1f49cbc2200db126e9cebf,0,V,Candidate gives a different requested numerical value or date.,6,0
+a2aedd88a738b4232927a233eb606be98f9ca50b1df7085136984a78daeb8474,0,N,Candidate does not answer the question.,6,0
+d4b98847e321c540b3bc75dab0405609f240ad0e46a091a071b2662f8c808b85,1,F,"Candidate gives equivalent formatting, units, or notation.",6,0
+039cd6227d6df02b31b41f635e40e42d8857169c12c0a4bca015b8159499bb70,0,V,Candidate gives a different requested numerical value or date.,6,0
+cff9d457d17c87b92f47b7c579fb458d131569811cb9e98975fce8902afb9f4d,0,V,Candidate gives a different requested numerical value or date.,6,0
+61efa19bb66d5d6bd0bb03432ce994d0983293eab19c98d1f38b1915838a9b2a,0,N,Candidate does not answer the question.,6,0
+83d4eaf5ee6f88109bd2ec357e2aa82744387317abccc4976fed3eeb9b97c4e7,0,V,Candidate gives a different requested numerical value or date.,6,0
+fb4ad0a003f5906ed057d8a7b930c21821c5ca1932fc329e382315d4b0b971e3,0,N,Candidate does not answer the question.,6,0
+bd88f02355f45dcf6fa1bea7b014347448253b839f55123912fc8ac426087172,0,N,Candidate does not answer the question.,6,0
+6532e629cc560e7614ce3665ec76f5d669ef4db535a641fe7c69c05c48a6c407,0,N,Candidate does not answer the question.,6,0
+14203a78df013aa977b9568f8ea34450da7092ea819e734a60c6a64dc560b7ef,0,N,Candidate does not answer the question.,6,0
+62795ecd6b8b60135d2c9505e6edc2ea5af926c40dc5612939873865fad9b156,0,N,Candidate does not answer the question.,6,0
+754f26c2badde5f89e7fb432328155d6a03b042ca6bd6969f7eb26c5ac4bf08c,0,N,Candidate does not answer the question.,6,0
+4fdc19195cfe2c1f90a230e61a7c2202c2ff3e275bb96aacdb764b9b027d6da0,0,N,Candidate does not answer the question.,6,0
+0a4221c4c771bb3f1b0d442812ebc274699fa185733a45206899dbe0da4a78bd,0,V,Candidate gives a different requested numerical value or date.,6,0
+43492a9f9fff8673bc75b0a2044b3a543372171a76c5a20771a6fdc808f82ead,0,V,Candidate gives a different requested numerical value or date.,6,0
+fa1141b4fb1a3bef77661afbbe6bb92e52a3ae63615ea006e22e4544763c276e,1,F,Fractional person count indicates a scaled count; explicit thousand preserves the reported figure.,6,1
+f2e62847ced768c3c1446f7926ee6699de6d864041e838564993934d12a10a4d,0,V,Candidate gives a different requested numerical value or date.,6,0
+723b4678175250e1e797ac3069d6450fe46e96b91712cd791c6390f40452f87f,0,N,Candidate does not answer the question.,6,0
+ec4cfa1f1ffb462606b0296bd4985be885065fe80d9716c9f83cb8bca36bdcda,0,N,Candidate does not answer the question.,6,0
+c159f6df8814e0637bd29ed61f4c46110c9f96cec69e8c0908abc1dd2f735043,0,V,Candidate gives a different requested numerical value or date.,6,0
+440f9bdfac75d56b30742dede220f9f2bcd6ade0f3494588ef2aa677f4e0c654,1,E,Candidate gives the same requested information.,6,0
+d03c8d2cb96fed3202dc66fa50f6c1c61417fb33b0fe0ba80cb1a139f61cde1c,1,E,Both requested states are given; coordinates are not requested.,6,0
+f8bde621c04293d8465b17036eaebb772f96b2bf8d4b78be0539d24b92329abd,0,N,Candidate does not answer the question.,6,0
+84f0565f0e2bdb28bc180fdb31fb92ab2383d35ce9828ab32aad0c4aa6e7c137,1,E,Candidate gives the same requested information.,6,0
+bad1a18a736b04ae0834e9f36a42dea9437094a7dd8597371156d35fffa1d548,0,N,Candidate does not answer the question.,6,0
+a2b0cd9d9ab584d907358fa622f3ce1c1563395a6bd1b3b25c4b9e524feadb3a,0,N,Candidate does not answer the question.,6,0
+31631b138234443f38edbf3c19828f5ed6d2aa7b33afc3d782742d8bfca19a36,1,F,"Candidate gives equivalent formatting, units, or notation.",6,0
+d3b10549361ee127955657ca9d734fa6a63616137737c9b40e4301662662b17f,0,N,Candidate does not answer the question.,6,0
+d8f51a8e5b6227137a120eccc2a4375a8822fbf0fae94576f797b9a36d027aeb,0,N,Candidate does not answer the question.,6,0
+f0cbe7e636077dc4afa724f7355b3e5104bb48f87b0156c5e03944f438e999b2,0,N,Candidate does not answer the question.,6,0
+88ddf9a0ab7933ca74b1a00afa177efaf3a29ad21b20beb087caa844ed644678,0,N,Candidate does not answer the question.,6,0
+d3dbda67a960cadcd5b509e30be370b68d734c20878c778b9ae7baf9a16ace9a,0,M,"Candidate identifies a different entity, attribute, or answer.",6,0
+80af7ffd3a54f6c23f8c1b6f19d278f878f107d88ed2e9e7dfd803c060d95fea,1,E,Candidate gives the same requested information.,6,0
+86364d9a8ce1732567179542049924c7475de5227440a304d30aa38cdd742517,0,N,Candidate does not answer the question.,6,0
+4c376a34c15b36b4bcbcf53c9fb81827884440332b82cf1262f3044172708fa1,1,E,Candidate gives the same requested information.,6,0
+6c8e1549b7e272868e2f180c15b8782217a09415b442f8ff46cd755a9bdb7263,0,N,Candidate does not answer the question.,6,0
+a4a123be986021810f7504918f19400ebc67ed463da13b9d9f1a938014b49878,0,N,Candidate does not answer the question.,6,0
+24953e43ddf86ea7883c3ea992fdc16dd5b69e5952c98b48c5f1bae3d6e7bcbf,0,N,Candidate does not answer the question.,6,0
+9ea02c4dda2fa80a7e64598cac2dbf521de262f9f3fc87d95ca23a05129e4c3c,0,N,Candidate does not answer the question.,6,0
+b1e7db77964f8c5699a7b943f65c5ca4c847cf5af65046be007607ef099459cc,1,F,"Candidate gives equivalent formatting, units, or notation.",6,0
+d641f95d98ef80cb4fe5b01de19fad9cc04523ad5e7cde3d4e0a28bb028bbee2,1,F,"Candidate gives equivalent formatting, units, or notation.",6,0
+89437eb0cfea4176fd742cbb42a8f5865774eca94efc428675fce9e69b7d04e3,0,N,Candidate does not answer the question.,5,0
+60f3653ef1c295273eb5a93a078d6fdf18cb8622dcda33984b20508bf1f85483,0,V,Candidate gives a different requested numerical value or date.,5,0
+520929534e8c6bf51e1b55acf64f2fc92ab0c56624f81570c0b4811bebedc2cd,0,V,Candidate gives a different requested numerical value or date.,5,0
+32a80ffcb06b0253e0e048391ed9c0bd681cc30a1e3718aa3ce70dd28058dcec,0,V,Candidate gives a different requested numerical value or date.,5,0
+99eb8187aeb8951f4b5b7f5251e79095b88ab775a1967479f09315a687e9e18b,0,N,Candidate does not answer the question.,5,0
+add1d9f18483c91df531466ccc6435d56d96597035d36fa8d6d898b6638f2c26,0,V,Candidate gives a different requested numerical value or date.,5,0
+ba82e74280a15213fd22ced2e2c4022f24611d77b5e14be310387b2e0e65bcde,0,V,Candidate gives a different requested numerical value or date.,5,0
+436c25e07535c82331cee78706ae94b59407c0f7dd6c9587b7c6aed4409d9f98,0,V,Candidate gives a different requested numerical value or date.,5,0
+3fcbc326f863262c72efd3c6ae35e52406c541d7b3e83095de5a798b85fa87ae,0,V,Candidate gives a different requested numerical value or date.,5,0
+4a40d691aaf15dfa424b80112b25383edff30730f60747f4b9de3791eca73672,0,V,Candidate gives a different requested numerical value or date.,5,0
+7d6923705b72535eb1dcca46dc93479bec98086ce325a0fa7ef341c9fde5b706,0,V,Candidate gives a different requested numerical value or date.,5,0
+87fa780233ad208a314876abc4818640c33c7a7953158afe7b6d4a106d64bef1,0,V,Candidate gives a different requested numerical value or date.,5,0
+017449af4c7923b1e65d6b1ab8dd089425d5243cb3c5f31e7134c3bf801c0336,0,V,Candidate gives a different requested numerical value or date.,5,0
+c07437a10e1f5d0f2ce04b82061f808c192dd9aff9693f642a02bb1427e87925,0,V,Candidate gives a different requested numerical value or date.,5,0
+ad377c3269b418690a46f448ae913ace76925d9caa151e7336923fc92fc045de,0,V,Candidate gives a different requested numerical value or date.,5,0
+96cf5b455e685d6333a3404f77f3f18406538de577bee5d29cc06560b0a5a326,0,N,Candidate does not answer the question.,5,0
+a04874106ddcd8e39117a6738d08bf358a2d0ff290a1cc3e835eccd321b27645,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",5,0
+e8bb03594457039a231ee1985e6a3b3b27be303304d633c6851207d6fbfc7265,0,V,Candidate gives a different requested numerical value or date.,5,0
+8b28b0c9dc2b16a7439a26fa95c460a7cec9c54cfcf9d6c6dce58820a34eb9c4,0,V,Candidate gives a different requested numerical value or date.,5,0
+e43db96870a3de52aff48d92486b17e00b79d3690016c2d0882371360a969add,1,E,Candidate gives the same requested information.,5,1
+f1bbb91ad7103ea82e0f40dc28b908b076c55ff6d71aa3269c862fd428c5a6db,0,N,Candidate does not answer the question.,5,0
+fe6126797478b90ea8e9070b1f759b03ba54d8ec05fd15e19f5fa2d9c5de5186,0,N,Candidate does not answer the question.,5,0
+14f6baa7459fcd18dac3b8799f53a1cb9c9577a4aedc1ace32ec82a3a058e476,0,V,Candidate gives a different requested numerical value or date.,5,0
+4581b6c530592867361dd1400049299b7d0b1975983d9f4f9ed0d5abab9baae7,0,V,Candidate gives a different requested numerical value or date.,5,0
+59799946734e3c6bb327751245c14327e8d3e0482f935193326ed92b86a52112,0,N,Candidate does not answer the question.,5,0
+9f3bf302838e7da29da2b8ae4e1f62fb3093e042f3351868d9ccf6327b6c4150,0,V,Candidate gives a different requested numerical value or date.,5,0
+6145400cdbdfff23c619b05f49c34c9fcfc4429906091e52ac80179d4248f2d6,0,V,Candidate gives a different requested numerical value or date.,5,0
+6c0e176fe98f1ec4986017779e36a6de0d30ae810cdcb0e6b0b547fe36fd7e83,0,V,Candidate gives a different requested numerical value or date.,5,0
+dd26d49cd14814495220c6e7801d2f4277acef508ccffd70bc9ef64cf6b26959,0,V,Candidate gives a different requested numerical value or date.,5,0
+81c968ca1f1e814e527d2164cb72d020f833029876778832919e177fd9d736e4,0,V,Candidate gives a different requested numerical value or date.,5,0
+2b389b4cc0d0018f10511a9e4eaab44bf7a9bc739670a3121131c1b760fc5dad,1,F,Fractional person count indicates a scaled count; explicit thousand preserves the reported figure.,5,1
+f1d337909745f54113a8142abbc119a968b43006d4f14615b8e3afdc05e75550,1,F,Fractional person count indicates a scaled count; explicit thousand preserves the reported figure.,5,1
+9949719a1b600c797edddc26aeb8f587a864aa9c4d616e0ae237b281470d8fc5,0,V,Candidate gives a different requested numerical value or date.,5,0
+66639f3cf6fcde375c5ed9727546e05bb88e5ffdbed6f2dc92be8784a264a093,0,V,Candidate gives a different requested numerical value or date.,5,0
+c607a0e5c1d96942f89d10d2514f60700e393fe7662826fab5be3ace5b76e671,0,N,Candidate does not answer the question.,5,0
+7eee7987322ecb301c276f1ceb857d696ac055fb5d9c70357940fc3074811ffd,0,V,Candidate gives a different requested numerical value or date.,5,0
+2ca978473b11638e47549cbf02ca749c02ef3da9932fb0a2fe2456cf98fb5731,0,N,Candidate does not answer the question.,5,0
+5c67dc3fafa40c7eea0bf6d52810acd6b23c483aad2b2d6789be44fa204b0fcc,1,E,Candidate gives the same requested information.,5,0
+576d18218f4be4304b68a4d0e0af920534ded363db0728a3d3130a8d8e4767f8,0,N,Candidate does not answer the question.,5,0
+a0af1abb43a50228a06c653b6cb29538e35d33e4d828767d4beb3671d986d66e,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",5,0
+3d5a39f6c9a7b1bbc50f2c6a556b9234ba132c2e4056f1e148fc9ace5064d54c,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",5,0
+9da65f2351ff700c8de0028c76401a80831778a80dabba7aad62cb21c4d2024b,0,N,Candidate does not answer the question.,5,0
+611bc27ea03c93d471c2ece3a42a3bcc08aa663d100c2f3691dadea7c435a69d,0,N,Candidate does not answer the question.,5,0
+814a5cb0701ae98b75d53ddac2336ecd70bc524ae2a9ff0fa4418c4480c7f66b,0,M,"Candidate identifies a different entity, attribute, or answer.",5,0
+966fe7ed8aab3f1f5a089f030cc808c700cfb48eef470b060e3232c780d7e981,0,N,Candidate does not answer the question.,5,0
+45df35a25bba70844bfc238494e5a95728fbc2da9582481e255bd4e5c9baea78,1,E,Candidate gives the same requested information.,5,0
+13c6fd976fb85932937e423e2c833bfaa9b6aeaa848ef388e6c18b9f1c21e772,1,E,Candidate gives the same requested information.,5,0
+edd0bb86217404f2aaec83902df06a137feb342ddc775f71cbf7e6c5963a0bc8,0,N,Candidate does not answer the question.,5,0
+ebdc9b856624ef4e9c92ef5c6e8b316b3adb19ad78f757251dac7cb97c3aac59,0,V,Candidate gives a different requested numerical value or date.,4,0
+30bf47d77188d0a7c957beeef596e584998e18c79213a6e816016ea18c9dab46,0,N,Candidate does not answer the question.,4,0
+b6c2ace81251b73c6337634429a0aa1dd4bec53d047e62629399f91c14c476e8,0,V,Candidate gives a different requested numerical value or date.,4,0
+5d115d6444e474ce5c51d4965be71c3e0833ee6ae06026831cec6fac1d426244,0,V,Candidate gives a different requested numerical value or date.,4,0
+45ebad8b81e73955fa2b4ee0fd01e7bff396645287a4cb1eeaff0fe130302232,0,V,Candidate gives a different requested numerical value or date.,4,0
+6b401415e133332007362ac306eb5b9147dc38a6519edf38c2a7ae33c6b21a0a,0,N,Candidate does not answer the question.,4,0
+12216068e35ef155f178735e3ca486251bbbc8942df2b1af19c1c2dd98063930,0,V,Candidate gives a different requested numerical value or date.,4,0
+87d08ca609de4209acfa27d8824790f40ea0762a859ed56abdd79de2915ea60d,0,V,Candidate gives a different requested numerical value or date.,4,0
+74df3abff0209df75340b13152b0ac4c580146d4ab8eb8863bf6b025cd86695d,0,V,Candidate gives a different requested numerical value or date.,4,0
+815df64322e36475c560cb2d5a55223e4272b72ae2f5400988cd009b668841bb,0,V,Candidate gives a different requested numerical value or date.,4,0
+c68bd559a9f288b0878790890f40b7b690399c1b3a22dd0ca75c6ff46979471f,0,V,Candidate gives a different requested numerical value or date.,4,0
+1d177938bf1c62cd69febd2ee53d27483c783b15a2c7fac8ea4e32be430b2d6a,0,N,Candidate does not answer the question.,4,0
+3fd47301e2e934577c8d1b0404f8a7150f1f121938846ea5b5111a154e5d864d,0,V,Candidate gives a different requested numerical value or date.,4,0
+5e0e941d822a28e815b3c25500ab0489d8b1591a112a6715371e94aa3eca7e11,0,N,Candidate does not answer the question.,4,0
+82e3606bd49ffe9563988813b304daf2365acf1d56ddd1d87062c0adc9586700,0,N,Candidate does not answer the question.,4,0
+ddfe236feb31511b05bebd14f07a88f05b4d922c47f99d49fc429a8b0f4b3e4e,1,F,"Candidate gives equivalent formatting, units, or notation.",4,0
+fef0c735dc54814732ca4eed4f7302b327cdaa31e0b9bb066ca556ac2abdf77c,0,V,Candidate gives a different requested numerical value or date.,4,0
+fbca2772352480bb9f0c105ac73c6f26478006196162c072c6c6960745d7cb07,0,N,Candidate does not answer the question.,4,0
+34d75a41d9c8327aaa5f29e759da5784c04a870ce4169c52a4168b48cc44895f,0,N,Candidate does not answer the question.,4,0
+2645db39e4f07f24a8966b5ef729ec4272d438427c13f5cc6dd69cd2befd5c82,0,V,Candidate gives a different requested numerical value or date.,4,0
+609ae86673b8ffd52664b3561e08a05a46c55bc1db217b717cc5327305aeb4a5,0,N,Candidate does not answer the question.,4,0
+0acce879fac3e984f5df1246ccf18fea4690b2c2af89774143f70c21c3d4ca9c,0,V,Candidate gives a different requested numerical value or date.,4,0
+d9443d6eb8bf1f9f0ce984435733046afc974b3625ed92e3f96455a545945c23,0,N,Candidate does not answer the question.,4,0
+161fd51399c40ba6fb9158ad6b368eb56c0e0b948977be50c4be6e7113bad7ad,0,V,Candidate gives a different requested numerical value or date.,4,0
+31552bfd3602c169e2f09ea085ee1648e4ee1cb4214ca661fd263622bf0141aa,0,N,Candidate does not answer the question.,4,0
+874d91d71f18ceaba084e182eb1f330065f02defdc51659d364360184997a5c0,0,N,Candidate does not answer the question.,4,0
+2b832e0b9ba59d0f8b88079aa873814bec8c4d2dfd66b26f7b5b364f681d9f5d,0,V,Candidate gives a different requested numerical value or date.,4,0
+142e2f9371280dca75097d4f98fcfa56b7d27103723f53fd37330c7d18c16c26,0,N,Candidate does not answer the question.,4,0
+f5892a083d1b100d01d4d16fb992d3c6e0edf55228e095b07609df04909f89df,0,V,Candidate gives a different requested numerical value or date.,4,0
+269a5895052a2a711e712fae7dffbd71109bce229371b80fffb75d5bcab74527,0,N,Candidate does not answer the question.,4,0
+c972d36e5f86b81e7ac05611b040e372f12ce675731f56920d7125aa7ee4e55b,0,N,Candidate does not answer the question.,4,0
+d0d7c90a0cb27b69a288ac80ee1f25ea45db5de3e265db750dcd2476842c1549,0,N,Candidate does not answer the question.,4,0
+8103f04dd2c0ac86dc8643fb35a029985d010230dac353bd768b33156c2ee424,0,V,Candidate gives a different requested numerical value or date.,4,0
+4d2be7d41b87ec38f0d9ea89481fd5dc10dfcfd5fb83987ae01ac2858a1dff82,0,V,Candidate gives a different requested numerical value or date.,4,0
+bd7cffacb84d78e4eb41b138a240b8787b55628a14dee3ffb661ae9f1f3a3828,0,N,Candidate does not answer the question.,4,0
+4cc5015fd52d0e25a41ae978958f422b354c529a3639e0ae0a2c95fcd20ccf7a,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",4,0
+0845f66879f72e7532feb04a64272a2101fe12a9b2b21d6e5a76c68861d4d8cb,0,V,Candidate gives a different requested numerical value or date.,4,0
+e1f37caaf445bb786b3c4e030dd1b8056148a1f8b63dba5db0975e82a01a0a70,0,V,Candidate gives a different requested numerical value or date.,4,0
+5ce4c176a0fed026cb4bbbd9a32d8639241816e7ebb14530ddd579dd34b15e56,0,V,Candidate gives a different requested numerical value or date.,4,0
+890ed04c54c959f09eb37601040823f24533040cc92786061bf85736e5d826b3,1,F,Fractional person count indicates a scaled count; explicit thousand preserves the reported figure.,4,1
+7826856761c3fdba0c305a8e1ea2f4feae15ef1ae84a3c1875f36cb30e2e67b8,0,V,Candidate gives a different requested numerical value or date.,4,0
+9aa67b8ce5a424a89f3f0c2dd8e3c9ea8ba7a9fe189a508e833c3fe08a1a200b,0,V,Candidate gives a different requested numerical value or date.,4,0
+089b22d3b31516ed15d1b07c4fc5aa7bcce806b9fe56b58ddd7672a862da88ec,0,V,Candidate gives a different requested numerical value or date.,4,0
+700772a97339ce7c41a594e494f742adadbc415d2fd7c32668bf5d6457344fcc,0,N,Candidate does not answer the question.,4,0
+7d2bef6f2559daef4a3df72abceb618ff56d4268dd33a5a6f91d7cb0593437f4,0,M,"Candidate identifies a different entity, attribute, or answer.",4,0
+c5a32ce34173b2b54dfdb439e6435f82e62ccbcf542bc57cef28d900ab5ced6a,0,V,Candidate gives a different requested numerical value or date.,4,0
+3fa877b080b9411376ccac0ab09236d962a01dd57dec78938ce6b459b5843fb9,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",4,0
+bbf3aed1ae9825ced6f955a6cec5cfc97222df44061156bdf98cc7969974d849,1,E,Candidate gives the same requested information.,4,0
+84bf3e07c0f65a07e18ba4321389d1977f3c34ae1c24f2e59f4e96eebf2d550c,1,E,Candidate gives the same requested information.,4,0
+8d013e690cbfb4141d54d08ff1719c3d1eaa7e708d9480e2421b3c5abfd8d57e,0,N,Candidate does not answer the question.,4,0
+66e93398a28aecad9a123c282febe44c3b9a5d8248dd646933ec446676dface9,0,V,Candidate gives a different requested numerical value or date.,4,0
+3b6252daab53e726a95ce6d3a0722580c4ec9d0a8203f45073da8adb19308e12,0,M,"Candidate identifies a different entity, attribute, or answer.",4,0
+b4204fefb10ab2b31e2fda6d8e1a82202af884e95b3a463e0e73b3f3c029bde8,0,V,Candidate gives a different requested numerical value or date.,4,0
+de8bafe71348950a2f20b76e06bd1f677e55e7cc2b2c3f60451d402b435fdec4,0,N,Candidate does not answer the question.,4,0
+79a3a8f894502a69b5a1e1352e9811d954ff64353e4b56158dd1a71f1b198ca8,0,N,Candidate does not answer the question.,4,0
+92da8ccf4738485289385011f46bef99552551c050dd05fbba04160c3b874847,0,V,Candidate gives a different requested numerical value or date.,4,0
+2aa49b79084d6939381a964296479defe6ff2821c53e86cd5387ec30f33b3267,1,F,"Candidate gives equivalent formatting, units, or notation.",4,0
+41580486398480e7f3e21b378cffe417e2d23c94dd1e4e5f6d4500fcc0c2b5b2,1,E,Candidate gives the same requested information.,4,0
+e81c340eec295a4c694a110c9ec01ebb821b3e9fb5ac072a332151da1c7d9f7a,1,E,Candidate gives the same requested information.,4,0
+c002e1ac79034a096b7a2c67c3c97090de1fd7228ebda29ef603eb3660c61346,1,E,Candidate gives the same requested information.,4,0
+d47bd0e7a895ca28ae0b1ecd585acece6a4826113388bfd12a16f0c38bf8e2a5,1,E,Candidate gives the same requested information.,4,0
+6fb9eb935ce5c0c69e79f44c9c38af28f2f6583766b018f2032b53e509d144e1,1,E,Candidate gives the same requested information.,4,0
+1a4a8dd5b9913a511d8b903f14e2fdfb52fef81ac2563ea2bf4dea8d99b3debd,1,E,Candidate gives the same requested information.,4,0
+84fa84721e710769e7ef9a43039c133d563ff0e19330950847d7c24d554bd7c8,1,E,Candidate gives the same requested information.,4,0
+c2c261856af81222643d99347bb9066aa715e9fec022327db6872595035a7864,1,E,Candidate gives the same requested information.,4,0
+047b1029a846c171dc6d5976f1340d11e8837376a997c331b44616f8a5624b64,1,E,Candidate gives the same requested information.,4,0
+60719919ab5a67cc2f4c5fb375abbf6f5fea0b6f2bcbee3faed0b9bf20a5a90b,1,E,Candidate gives the same requested information.,4,0
+069c138a8215c70b0ae64821f052d05402170f48a4e711405cebe181961612c4,0,N,Candidate does not answer the question.,4,0
+00b3a3213ab3d3b8e7c35dafb7f5f6ac2de0e3fad911565abf940e67be37fb5c,0,P,State alone omits the more specific location in the reference.,4,0
+297edbe2cbc4b84df925c379f1066290d05438afa068710e0f1f23669bba8f33,1,E,Candidate gives the same requested information.,4,0
+487a1327759fdbfe01b3a31df043442fbfbcf70b9df40fb5589caa23fb575147,0,V,Candidate gives a different requested numerical value or date.,3,0
+9b26267ed6b22546bf26801bc8edff449920ac773aca32c6e5c36ed08a583cce,0,V,Candidate gives a different requested numerical value or date.,3,0
+6509f0b135b9cd7915d776857fc18732b83b8094a45d43e3ba1dc3d4cb324e03,0,N,Candidate does not answer the question.,3,0
+2d7b728e55757343aed9ca7f1c213f63f8fa086f6a8c98d11311534c0e781414,0,N,Candidate does not answer the question.,3,0
+9d2bb240671fa86d46b9ef7ee90bf07175e39ad484c2e71b3be9d6967ff9a479,0,N,Candidate does not answer the question.,3,0
+f188012080a3cb84c1a19dff024f8af743e80f19cd23f30a9c53dd0f9f511757,0,V,Candidate gives a different requested numerical value or date.,3,0
+adddeee4b8dc770ba84b72e28a509d87b85820e80b5c992569221b62beb1265c,0,V,Candidate gives a different requested numerical value or date.,3,0
+afb517ab22b4c074738b44d34bc009995de7094ef419a8652669c720a444e39d,0,V,Candidate gives a different requested numerical value or date.,3,0
+cbb398b6511ecbc57b9e977d4e507da540389c56187a0f160a26a9af836f2ca4,0,N,Candidate does not answer the question.,3,0
+2af1be95d515a78dc60274a4c522da60ce3e2d7d8375af5ff8d39cc40be90e80,0,V,Candidate gives a different requested numerical value or date.,3,0
+90a379e70cad392af5d9acc6ca8fe15e4d95882528a528f1c4a6a1822287d20e,0,V,Candidate gives a different requested numerical value or date.,3,0
+b80f75ad8ac382837753a07f5e4a48b5397b7d427a273ca62b16a4551e68fccd,0,N,Candidate does not answer the question.,3,0
+52055ae843efe0b28eba8a0b58aa7c13e7db953dfbfd85ed7a1abee2ec420624,0,V,Candidate gives a different requested numerical value or date.,3,0
+c26798763f5d6e4bfc1a62ded5eddb69f3c4c0829236e380840680e495a5d52a,0,V,Candidate gives a different requested numerical value or date.,3,0
+8bfec4ca77442495195fb8c712a5dabdf1d89f3ef4d3f2c6723a6c73d582c762,0,V,Candidate gives a different requested numerical value or date.,3,0
+b5aabbd8d3b890a5e11a69e008cd5895653501552fd5509d29ce48e07d5db568,0,V,Candidate gives a different requested numerical value or date.,3,0
+dc0cbcd85b33aabb1c649a39db797e4808dbfe501e131813875bd359f64654f0,0,V,Candidate gives a different requested numerical value or date.,3,0
+1fcd417ce36e6e949f32ce6a62d29fd45cc07ad8c9d9a778c9f07cb4c2fc89cd,0,V,Candidate gives a different requested numerical value or date.,3,0
+faab0c58dd5c89bc0fc94876e17c3f3c008eec0af9f8b75c243d5c07803150fc,0,V,Candidate gives a different requested numerical value or date.,3,0
+3843cfb2c33a89bb5c0ca2e1e791361c8872a02052f457b104ef01d8ef55a62b,0,N,Candidate does not answer the question.,3,0
+0d387df7c06b81d8cdf2b363f3e99bef30175e9bf2f5d219711a4f9a86a3fc3d,0,V,Candidate gives a different requested numerical value or date.,3,0
+2837de43ce25acec0507a83cb400ca20b342646c53ae0a9825210a855691514c,0,V,Candidate gives a different requested numerical value or date.,3,0
+da24d1ea6e5c6fa5840d4a9fa2fe1fa838476cd391163a9a2b0b21cdac59eaf9,0,N,Candidate does not answer the question.,3,0
+3abcb5f5d92a4f57ac2b3b1711558f4df325c6b4cd08dd697269e74b277aa952,0,V,Candidate gives a different requested numerical value or date.,3,0
+89dadf2bba1756efe32396c1573d1ca4995c5facecb8d03079d3e6b4aec65226,0,V,Candidate gives a different requested numerical value or date.,3,0
+48b7a3147e60ec2a96b61fdb03c80be7ea0b5e8ccced17ebb398df937dec070d,0,N,Candidate does not answer the question.,3,0
+9c5e64ed7b559245e16f72fbb91f5b4e7a126fb25d7659cc9efe5d587f7aa2af,0,N,Candidate does not answer the question.,3,0
+d43f86fd0cb8c18af53c853313c2a878986d55f65be94098fd0225f89b17fa50,0,N,Candidate does not answer the question.,3,0
+fd68b9921e8532e1033ebc25af3480ab038d1c4c43f59af3e6b5923cf7b2e754,0,N,Candidate does not answer the question.,3,0
+d1c62d9bf0e07f784ea71c2f4ded806d06a9eee823f30cbd22b4df206c55c5f4,0,N,Candidate does not answer the question.,3,0
+3b79b0e764ea90ac7b87bc41722675b84f9bd3b3b0ebb28db00a09e7eef4dc25,0,N,Candidate does not answer the question.,3,0
+459ee049ae754724a637a3507e2e2c8cf181102a5b59e634186084c6acc9e3c7,0,V,Candidate gives a different requested numerical value or date.,3,0
+947b47a4f53b2923f6fe0c54f57bb378b74f8bc0600275f3ce6509b824160802,0,V,Candidate gives a different requested numerical value or date.,3,0
+625cdcff1a122c4c8485e4b610c47ee42831559fb87c1f410087819c7e48f98f,0,V,Candidate gives a different requested numerical value or date.,3,0
+c65f781f93b0f5c43d54ce1f94ebe9e55ddacffa0f2edd2ff72dccd3000cb67b,0,V,Candidate gives a different requested numerical value or date.,3,0
+92e29544ad4c3d12c4fb0fb7eb4f7fa39f9a3c1de5c17299f79c9c8671dab64e,0,V,Candidate gives a different requested numerical value or date.,3,0
+067d4b9a305158293552316fad5e278c6ddd971ef0de132aa74944fd0e0c9841,0,V,Candidate gives a different requested numerical value or date.,3,0
+21a99ed984af56230e5cf61c3cd10d8c97570870bed9ef98ecbd96cbd68384e6,0,N,Candidate does not answer the question.,3,0
+3b9a137fed632c90ba742a78f99fe9dab58edeb31a0838c4075a3734913d2cde,0,V,Candidate gives a different requested numerical value or date.,3,0
+4de44bd4211aaf55b3a0c86bde4e2d6a670a8d28b27ba507af20025b892cabba,0,N,Candidate does not answer the question.,3,0
+27fdf5dca3a0b13b1cbb1bd3cf29329d3f90a25f6901a6cb4fd35855e712053c,0,V,Candidate gives a different requested numerical value or date.,3,0
+183f48c07c137ba82c015f1018b1bcb0da5cc800c2376fef7f42f395137975d8,0,U,Integer reference has no explicit thousands unit in the judge input; scaling cannot be verified.,3,0
+b9d95ec8aa0158494f538205ce2e5c4653de29e03802dc4e698e8e72f0216e85,0,U,Integer reference has no explicit thousands unit in the judge input; scaling cannot be verified.,3,1
+663664822f303a17bc918e5e92c68660f4886f56f3145046486a4d83c9788860,0,M,"Candidate identifies a different entity, attribute, or answer.",3,0
+90ee0d5a16145df9d08c2888a2599ee1216739fec81de89686fccb457ba6d689,0,V,Candidate gives a different requested numerical value or date.,3,0
+ceb2d68562b1216092d0a9695cef8853679c01593347297b8c151ae624948fed,0,V,Candidate gives a different requested numerical value or date.,3,0
+57348e3490e812aae6d62fa435033c1e92ebb9fd20577d8f64dfe332905d7099,0,V,Candidate gives a different requested numerical value or date.,3,0
+0a773f27694f81bd8f131c80f958c05f1f3b84a8c26ebf8498215daab39cb3b1,0,N,Candidate does not answer the question.,3,0
+544418392d76b066dd4a22799755f0983d15f8943f770452747090a897785ace,0,V,Candidate gives a different requested numerical value or date.,3,0
+7f1454af032b138e7cf3566a18b6bd54b27f060f0e03160905c469d855eb9167,0,N,Candidate does not answer the question.,3,0
+95f3db879f6ec9f0f728f626f2dddf366bc51ecab127c8b9fd213e1c2430460e,0,N,Candidate does not answer the question.,3,0
+9a0016240b90b60a80fa8395925489c874a704950d3194555108447d79c1b902,0,V,Candidate gives a different requested numerical value or date.,3,0
+e71a607206194608063360249adecc475c7d53d69c91317db7e732f950a2e0aa,0,V,Candidate gives a different requested numerical value or date.,3,0
+076f2b4efb3efde66ed457c0908b2890289773901cdd57c69c4b78fe3c264904,0,V,Candidate gives a different requested numerical value or date.,3,0
+69350df9dc2fa48c37d9600b26787fcc7dc8bfae2c5577a129f90735e3679d4f,0,V,Candidate gives a different requested numerical value or date.,3,0
+98e6c0f188eeb0f504c1b88fe47fe854870d2b590e85721a3475736e65880331,0,V,Candidate gives a different requested numerical value or date.,3,0
+a3c011283e22a95ec87faf5cbb696174724a73262d64079e2f455534c5335ee0,0,V,Candidate gives a different requested numerical value or date.,3,0
+b261f6ff9126a974f0a16ffea94ef14bbb45a69ca328f4c03105119b205ca1d3,0,N,Candidate does not answer the question.,3,0
+aabb4ec2327a00e231fdc3f14c61eacec6f4ff2195bf1c04de2b6010d64a7dac,0,V,Candidate gives a different requested numerical value or date.,3,0
+b03afa879fbbe2acf7f789c2899fb158e28ed36647eeade4a49defa5b5369d28,0,V,Candidate gives a different requested numerical value or date.,3,0
+d9fac333fdbc0063593b7bfa9f78b0e253a4435587bda5a8322c9a6e844746ef,0,V,Candidate gives a different requested numerical value or date.,3,0
+82c9c66451ec3e1c0a8f81558bd599bc460847d3af12e79af779b93a2251ecae,0,V,Candidate gives a different requested numerical value or date.,3,0
+f4b02538b6be9814c07d4550ea9aa5b7adf1da747386d8f7cf10f785b06e7658,0,V,Candidate gives a different requested numerical value or date.,3,0
+de61396c090182ebb51f8b229ac7a83bf46d40f7b9183cbfcd68f05294dc3b93,0,V,Candidate gives a different requested numerical value or date.,3,0
+66f26008eb399d72d4288c6a136f914613a3bdb2bf2a8f9d7e15fa827ac5a568,0,V,Candidate gives a different requested numerical value or date.,3,0
+ee74cdd4bf27b3210c9e34a35d810ec832d785cf94455c7deb8af69fd4493617,0,V,Candidate gives a different requested numerical value or date.,3,0
+e043a187ca17b304d51ad8f0978f15dc33847e2500db29e5a17bd8fb1aad6387,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",3,0
+19a10270892ac6270e48bc716b652d1bfe4770f10030527b88756098f9b5688f,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",3,0
+240b2ccc0bc3cfa3da5fa4504cdd0f89b71ec8c7bf62ef790cd11a8600f9e2fc,0,V,Candidate gives a different requested numerical value or date.,3,0
+977728c3039d1297553537038fafd51ecb00e4317547c19ffb832a97dfd06098,0,V,Candidate gives a different requested numerical value or date.,3,0
+ec165fee4ad5e1790c7870ed04576e25bb7b1fb810761bcb1c46bc304e11c23e,0,N,Candidate does not answer the question.,3,0
+0f2a8b3f4ecca343d5f83071582af2b1774efd4d9ed1b176381a12b7272e12db,0,V,Candidate gives a different requested numerical value or date.,3,0
+03f188e7896e91c3893018458885620efa0402b2f021aef0d6d24518f9616b7d,0,V,Candidate gives a different requested numerical value or date.,3,0
+787d427332ec92ff969b8d4c2521a22dba34f9275873696214ded37fa36784d1,0,N,Candidate does not answer the question.,3,0
+050c39ed2a09e8773cd98bc6ff3e94e134fa500517c9151c50144fc5f040363c,0,V,Candidate gives a different requested numerical value or date.,3,0
+977b90d5b72b909a4f4498a09e0ac0e5291a256ecce8e8030081eb342dc796e7,0,V,Candidate gives a different requested numerical value or date.,3,0
+99df19492fd8adfde5d2089e8d7fc1a644cf5de3e3e13fa7d2d6e19db51c3e6a,0,N,Candidate does not answer the question.,3,0
+5ed81173b7a3a06bbbe9b8421d968819a26eaf4a6c68096d80f7c9a8f1dfd4c3,0,V,Candidate gives a different requested numerical value or date.,3,0
+0a3142ca51d2a822bc0b95d14afe3f7eede88311170e914d2a6115e42ffd16b0,0,V,Candidate gives a different requested numerical value or date.,3,0
+b300fb4cb38118763289659050ea68d342a258de32dfff429c4c363b09907a96,0,V,Candidate gives a different requested numerical value or date.,3,0
+2c6f63abff7773765517062b0de58f12b4d7ff29fcc4927a5aff396534cf1ffb,0,V,Candidate gives a different requested numerical value or date.,3,0
+9002c169d4e4b6ef55bf332b0baeaf8d2440cc4297ea198c5fe72229318bd843,0,V,Candidate gives a different requested numerical value or date.,3,0
+49b711a3221935eba6cfe12bbef71ed7b85a06910557c4a35b11c6f24a1e45bd,0,V,Candidate gives a different requested numerical value or date.,3,0
+848158a0a9c1fbda38f96456ec523a53a61e9c6cb225c1d912a68099bfda8288,1,F,Rounding candidate to the two decimal places explicitly requested gives 15.59.,3,0
+c6535f77ea1207afe69441f688bf9a46b7207555f07bcba5db1ed694b4f51d8e,0,V,Candidate gives a different requested numerical value or date.,3,0
+1b30904c618f7d9c229ef1a44e00f31126f1a499994fe61dc5ec2eb1faed5d54,0,N,Candidate does not answer the question.,3,0
+dd549e3445a7d758acaba1b8007e64788807f53f8542f3aab87b207a117c39fd,0,N,Candidate does not answer the question.,3,0
+fd6f76fc900c77646cb72742904b47094f9b805e9396c7e82a781c02864ac4fd,0,N,Candidate does not answer the question.,3,0
+9e93821a19646774deaa079aa114306ae408e0f92e9bc7bed6c9087ea0c5df04,0,N,Candidate does not answer the question.,3,0
+57f6e017b368ce55f833eadd6c1915c8312eac7ceeff778b310bbbc7a24a7bcb,0,V,Candidate gives a different requested numerical value or date.,3,0
+c29e9179334861708d19deac46cf1095ec5478830bb5dd6e7fd4df4d0faa12bb,1,E,Candidate gives the same requested information.,3,0
+213a1fe649af5d4dcca6427878f16d449c5c9edb46fc5c3ab54379b2deddc5ba,1,E,Candidate gives the same requested information.,3,0
+60a42c755897aca3b18531f876f791522286a53bb7379063cf53fd9ce3bc6e49,1,E,Candidate gives the same requested information.,3,0
+e2d0e20c8af4c29461c92e3ffe58a7c0745969e99ee3725c916b401689b0ae2f,1,E,Candidate gives the same requested information.,3,0
+891bbcdc0cfd0a974a72ceee369f1ae7104d7b8043d17b797ac4fbf26d2f6115,0,N,Candidate does not answer the question.,3,0
+59ac38aa461d0936031cf4fdd8f7da5404c44ece7ff9e624d550680166934668,1,E,Candidate gives the same requested information.,3,0
+4332737e5560d86892c396d4bc361f45fd089fd4cd9971c6aeb6182988cdca09,0,N,Candidate does not answer the question.,3,0
+d6c8f252b6c234557c8870c909823b5fcfc1878770787777d1d5dc2d45581647,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",3,0
+d57ef57c471f7a8eb88fd9350b1b15c81d123a01c847319008cd7e1afe13d266,0,N,Candidate does not answer the question.,3,0
+8855aa037446631da1f147d9f303c9089476d7bdab60b268779e9e21069747e3,0,M,"Candidate identifies a different entity, attribute, or answer.",3,0
+0188efdd55dfdcce647b9764ead9049b63a6f267bb1f89d4f22419b9427aec3b,1,F,"Candidate gives equivalent formatting, units, or notation.",3,0
+9b68a187454e88a471e039ba3852b4cfec511f6d9bd614461d9e5de714c87fb1,0,N,Candidate does not answer the question.,3,0
+5d8a9e62c54d033229f709510d51282613c4d2ad8967d4a0bfd2c3f5c8e2355b,0,V,Candidate gives a different requested numerical value or date.,3,0
+132bd8da2f787dc75331235b93163f517477d6928ecc46e4a85df0926a41ff6f,0,V,Candidate gives a different requested numerical value or date.,3,0
+087a08718381ecaba11c1c0e198e07fe4d1cecc0f6e2d01ee85c54e4105be68b,1,E,Candidate gives the same requested information.,3,0
+d05e600f42423864e0fd72a38e830ce70dbfac563a0b8e7f300f30bec1ec570b,1,E,Candidate gives the same requested information.,3,0
+2d884118007a0f292a21a503fb71545c44e7a0d87ee13125b224de1a3cd52805,1,E,Candidate gives the same requested information.,3,0
+0e23870af251fb1889c5b87de65a144c396996ee4fb5c18551bcc72767813c43,1,E,Candidate gives the same requested information.,3,0
+e04f919298bf296b057f7662129d857563c0b57601f9fd505f4d4984e700768f,0,V,Candidate gives a different requested numerical value or date.,3,0
+5f6b7de15f00a9f161a448279e2ed874589c44894b1b1e0cf297f9b1b47e849f,0,N,Candidate does not answer the question.,3,0
+b1fb058519837511cc2211b0c586fb19805e8c53f1f374fc8d2094e60c6c3d33,0,N,Candidate does not answer the question.,3,0
+76505950f027c3a8e845f6efbf2da477d30a5cffd3b5e0073e7cadc037c0a21b,0,N,Candidate does not answer the question.,3,0
+dc5fae9f9501f6319414fd2c9c749653e3f79c674662e0512db2bef1101de33a,1,E,Candidate gives the same requested information.,3,0
+8a21c624a34ae9c4f3ca636659109f969375e82596a61c4d708d7b55f3fd5411,0,M,"Candidate identifies a different entity, attribute, or answer.",3,0
+e09560caaf5a92a8a505e1b8c014cdcb491720449e7b766294727b1323e1662e,1,E,Candidate gives the same requested information.,3,0
+b24e5ca1db54a8081e6249a12b47e3aa47d43216e02548fe019095ca9e76699c,0,N,Candidate does not answer the question.,3,0
+c5ce63d36372e9478713e0c67fb9944b2f835a79c7f64f31c646248ebe5c56ee,1,E,Candidate gives the same requested information.,3,0
+e9a2f5290934441df0f7349f8b43d7ce08e767639496b2b12881acfd0a9e2ed7,1,E,Candidate gives the same requested information.,3,0
+7240d81cdfcb4091eae6792b7217e2e671d5c1889cd9de4ec3d1f35545ae5597,0,M,"Candidate identifies a different entity, attribute, or answer.",3,0
+af126491dd128bc495d1b34625c5b8f6f8f60212564d64d29e4ececf8302f8b0,0,N,Candidate does not answer the question.,3,0
+38aece7f06674ef7f6c030d4bcf82295358054b3229e4e285fc723f66c32d9b2,0,N,Candidate does not answer the question.,3,0
+37730e29b12629284e1f574b0ca67de625e09f27c0c1d59dd100287ceee5718f,1,E,Candidate gives the same requested information.,3,0
+351ba602beb06dbada0a12dd2f82e4a51726c30fd363bca1774873f5716e5a2c,0,V,Candidate gives a different requested numerical value or date.,3,0
+7f98dbd203728a6d776c278138d3e539c5a5d7508aadc9be12527e377bb37f82,0,V,Candidate gives a different requested numerical value or date.,3,0
+3757a7513db60d6b1b36f2c5e9220645119b8e01bacc88f3a5f4b2783c1a174d,0,N,Candidate does not answer the question.,3,0
+b1291f67f4757df91e09b8a96e282666febfc9e299c701b5ad469a8562ccada2,1,E,Candidate gives the same requested information.,3,0
+58c4fcafdee6d4ef5607edfc5bdd352be70be71c42892e19541f47c7ae28968a,0,N,Candidate does not answer the question.,3,0
+9654383a218c509916d0318d8cd92b1675b2d56740a2132e23e3224cfb0d5966,1,E,Candidate gives the same requested information.,3,0
+c27cad1bc7e91f57bb8afeadeae66fad222c4c497c3608e63189662af19c4179,0,N,Candidate does not answer the question.,3,0
+4e5da3b93b77ad59f031b48f410b7b58c3620a11ea809002649aebd434d77aa8,1,E,Candidate gives the same requested information.,3,0
+50c89a896bdbbd820e9520318a26c95b93b3b763e4f81ac7f801a75c4a4cae0b,1,E,Candidate gives the same requested information.,3,0
+4fac697d0539a82eb48e9caf0515b0bed9c78b2d02f078ba66af789f2e647779,1,F,"Candidate gives equivalent formatting, units, or notation.",3,0
+8d1dea4fd98f9ffd0a24b5c52001c032041167538e193fc01a6ebabcd3f8bd91,0,V,Candidate gives a different requested numerical value or date.,3,0
+97beece44b763f33fd94cadc07bc826d3c0c3d54d5d29564064920e79f962c17,1,E,Candidate gives the same requested information.,3,0
+503762b4d21e6796e6f354bd0019a9a315abafca70aaa28fe80ccde23b144495,1,E,Candidate gives the same requested information.,3,0
+ca965f1dc01d264429038d36385a0e016f3387d369eca1d64b7da2ab4249d1ff,1,E,Candidate gives the same requested information.,3,0
+d3482d04a2610e35609d345c62a8e61fbdb2b58a444ac7a8671a8ef5fd699ad4,0,N,Candidate does not answer the question.,3,0
+3bf9b19df037ddab60b9d03baf9beed034e553a3fe7b275d7953eb673f56890a,1,E,Candidate gives the same requested information.,3,0
+8b1623fcd20724142997c0807b2752900ae1a3a6246044c0c410c821d53e3a79,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",3,0
+0c8978ba7edf130e35a36542da75d41d742d916c868ed85cf85a3b1500a5c56f,0,N,Candidate does not answer the question.,3,0
+349da3a3f500a605c2cca1adb784f8768125b6bf244d78da83b3eb7463f225aa,1,E,"Question asks dimensions, not weight; diameter is supplied.",3,0
+4c35e72c5c92efb75f52e1026fd451d87dce508c914ddf875c0fcf70fbd30c33,0,N,Candidate does not answer the question.,3,0
+4fb0c42de24a438435e7eedc3f9381db3343c2943484e068051d36c9af520b1e,0,N,Candidate does not answer the question.,3,0
+2fd81e555d3a145460ac4566ceb09e715c50b7c81e0b737f188951f2f6b02e26,0,V,Candidate gives a different requested numerical value or date.,3,0
+dd735f329dd5b18e6b07c77e0ff8341426afcb39e4b1ba70bbd7167a9c151248,0,N,Candidate does not answer the question.,3,0
+0691b526f168099c874aeaef220f6629c7b76d96cf7f01e280d644a461946d1d,0,V,Candidate gives a different requested numerical value or date.,3,0
+84f2d0cc0ac80a28b99c0fa3d2e64485a4852bb0659cfe92a3d35a133f3dff32,0,N,Candidate does not answer the question.,3,0
+018c2a293a7393081901775e1b144de811a3c912a6cd21b1af23f31be124407f,0,V,Candidate gives a different requested numerical value or date.,3,0
+b453fe6b3c3c477d529140cb44df9d6f88dd41cdb33606416808a7f16e59becc,0,N,Candidate does not answer the question.,3,0
+4f0c2ba00dfd2aeb9cfc441ead475014212a8512dbe3731b2e3c98565a1da7e1,0,V,Candidate gives a different requested numerical value or date.,3,0
+c6bb37e6263864b93cb06b81a0f9e9062f7197aa333b0396a61fbc65664c594a,0,N,Candidate does not answer the question.,3,0
+10d9ee0053e1dd8cf9693eaf4f814ab276426cdc72fb8f1ef2ce127c99356ab6,0,N,Candidate does not answer the question.,3,0
+8d759e88d99af1565f05dbeb37781d70d1fea5cc620fa027e722082d441839c3,0,N,Candidate does not answer the question.,3,0
+bbc0a44714df9b45d9e5fd6a11d14ab3759afe8e0cbeab052fdc83ad51df4b9d,0,N,Candidate does not answer the question.,3,0
+5775bd0ddd03ddb54af9579497e1e6e29193d4df9e54d5833c4b57cc3c16cb21,0,N,Candidate does not answer the question.,3,0
+d24f8ed29b05b8bd029c8eac10d034920e7c4ee4ded6238a6aa55242410854e4,1,E,Candidate gives the same requested information.,3,0
+7f847c7f45c5980c209ca61879af373ab59643d9479e96f9d5b66202d9b94672,1,E,Candidate gives the same requested information.,3,0
+d5a762ac19a4192c35c30c8b84f28a786908dd1f1842b29e7ac3cd0aebfddba7,0,V,Candidate gives a different requested numerical value or date.,3,0
+75dcdeeaa082d033f1e0951caf2c98a344ac2c657bb67d2799796167c462b018,0,V,Candidate gives a different requested numerical value or date.,2,0
+80fb00f0e4c8d9c1ce22a1499ed54b00c7e748fbef5407840c0771239b70c1da,0,N,Candidate does not answer the question.,2,0
+0aab62c261bd4aab27e229850c3aa28a9d72ba747c5c83b3d4f3124302c8614a,0,V,Candidate gives a different requested numerical value or date.,2,0
+df476d288595d0c471b61b8df65844d9e203af2035e8143e76f20f3661e49ced,0,V,Candidate gives a different requested numerical value or date.,2,0
+b34d31857fca60fa4cd1581afc12445f0582c8a9042a5820f5bdb903a13b6ee6,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+feec7896fd9adc5229e75d7fe5c6557aa6ace4eb54e8a43c3b8d79cb4c468fdb,0,V,Candidate gives a different requested numerical value or date.,2,0
+2f566ae1a28cb0afebdedf72b18adb7e17cb26d35470eb26320e2bcedcaf9cda,0,V,Candidate gives a different requested numerical value or date.,2,0
+06e305ad6d21f7cbafadf4276523ef77b5cdf516e1a7294bf4bf155f26bc0007,0,V,Candidate gives a different requested numerical value or date.,2,0
+272e63058e9c60ff2bc077e18c5f622163ee18f37ba79c5a8bf1e4ec3aad2508,0,V,Candidate gives a different requested numerical value or date.,2,0
+5f4138b002da517e6a63694fbbb80ae0891ebf8a2df3473243cdc896944c6006,0,N,Candidate does not answer the question.,2,0
+e60794114c6838c2e28d456a7b75d0e66db0075c3fa667c82f889675a48d1142,0,V,Candidate gives a different requested numerical value or date.,2,0
+013ef7c38f2825a30ab0977c8bea18edab2ae450bfcb3b5d11dfbb78c5945b7d,0,V,Candidate gives a different requested numerical value or date.,2,0
+5cd925c2ec8d55175b2a4036bc4e0f976fc61749c739acbf5ee9cf392fca2674,0,V,Candidate gives a different requested numerical value or date.,2,0
+14bbb0086f2f88c5689fe83ddf4d01755c20faa11deecbdfd805af304285e6ef,0,V,Candidate gives a different requested numerical value or date.,2,0
+cd4f488f8e16bf467de66035655f568c8f2d4714974b53973820fd73eaa199c2,0,V,Candidate gives a different requested numerical value or date.,2,0
+6331a84daa2a2d5264f359943e6369699b5484cc227d9fe0c04118abed6be110,0,V,Candidate gives a different requested numerical value or date.,2,0
+2a326d9f92ff6d3104bb629e72052e05e5e3dca9914c3a6137578d90912c860e,0,V,Candidate gives a different requested numerical value or date.,2,0
+2f32d52fba5594c3d7dd04937280eca5515f83372080ee70c67543268b0da50f,0,V,Candidate gives a different requested numerical value or date.,2,0
+154ec9d8b6dbcb0d5dbdb5b597ef0721ef0645f1212fa3056cb57af7ab05e5ed,0,V,Candidate gives a different requested numerical value or date.,2,0
+faada8877ed6a7b45794458e7769c756023c7213f601d9e65e77a147d649961c,0,V,Candidate gives a different requested numerical value or date.,2,0
+9ad10d76f7fa8fa696f00075616cfe5b0ecfc256d49ab7a3b96e5db67ba0f9e5,0,V,Candidate gives a different requested numerical value or date.,2,0
+28842e7fe11333c96bff1b0faa5cfb11738902969a9b0c264b73e3d2437e8300,0,V,Candidate gives a different requested numerical value or date.,2,0
+f2e5bc574e08dbdda0ef3db70e69f0769f1c2eea9a4d9c7d9890666b881b135d,0,V,Candidate gives a different requested numerical value or date.,2,0
+33c60fbb6567ac1b7fab62cbfe7b8ab7e9d62e2763436c99b5ab3f5030939f77,1,F,"Candidate gives equivalent formatting, units, or notation.",2,0
+da1f11f7b17db9431b7f4737fe409a586de0895fb7ef80642144af295869330e,0,V,Candidate gives a different requested numerical value or date.,2,0
+1fe5ed299c929f3fbb80f1272e51929eccb48dd746904e9876e00f30893fab63,0,V,Candidate gives a different requested numerical value or date.,2,0
+ef56b41829e5044f56fedc74c4a36e038fcfeebfa278d1baac1da696e958f646,0,V,Candidate gives a different requested numerical value or date.,2,0
+1fc600f336649af0592bdd2d70f64c7f2c9c27c0bdbfc1a3c602a88ea0383dd8,0,V,Candidate gives a different requested numerical value or date.,2,0
+67cd04879c0f179c237fca048cac84c9a73dc2efdae3f8d0f483849de0f35025,0,N,Candidate does not answer the question.,2,0
+cbfc83f0f141dfb5c3305bd78a6d9495e4033ba4a1e9ea7f430870393b10286d,0,V,Candidate gives a different requested numerical value or date.,2,0
+805a88f002c103aea8e083569507c6c465090129682e35191d2e2270fd655cd4,0,V,Candidate gives a different requested numerical value or date.,2,0
+5526a9f022a1898d0f2ef7ffca19defb8f9232d0a78c3fb45d5e202d06485ae6,0,V,Candidate gives a different requested numerical value or date.,2,0
+05d3025143c95442514243e2936484d88d457f70af07ae465d69416774bbeb5e,0,V,Candidate gives a different requested numerical value or date.,2,0
+33feb6a9d48710e64a71a1a4d259da176240c81becbd2456b6c3b3a56df44940,0,V,Candidate gives a different requested numerical value or date.,2,0
+8a3256be0012c69786fdb760e6f6b28085f5c46eda6413ab4d974896c9cc29cc,0,V,Candidate gives a different requested numerical value or date.,2,0
+88d746f3ef9f334148ccbe77b78a1d9644a9ef4d2ee9ac6d345fc930156c3f7c,0,V,Candidate gives a different requested numerical value or date.,2,0
+6794bac65332be8d0aea443da1accddc52679cc8c6d292ead20b8512adfa96a2,0,V,Candidate gives a different requested numerical value or date.,2,0
+1af233ab81279c656569b09691019f67de4d9f659ff7a55ac86ff939acd2146b,0,V,Candidate gives a different requested numerical value or date.,2,0
+3c23fe5e5e804e7e8c4bc0dd387f9d402472c3437e0df3997554c769c3e38c17,0,V,Candidate gives a different requested numerical value or date.,2,0
+a39b6bd84faf38700ccd918e038b72574888e3ef3aba2b562ef8023114f6d7dc,0,V,Candidate gives a different requested numerical value or date.,2,0
+af20690e13ba01095e50ee40ec93be1a3d90861d92f85da103c3071dbb3f9b8d,0,N,Candidate does not answer the question.,2,0
+e905307a3e03471c964d056e18f063c0509f64a94f3f4512b844cc1146b82230,0,V,Candidate gives a different requested numerical value or date.,2,0
+3db2bc7bcd4a0b0c8d6137747f79daad42c2885c448bc8619022fc74f6dad9ad,0,V,Candidate gives a different requested numerical value or date.,2,0
+00bb5758cf1eaa68d84af0c22c768d90eea9e5401297a377399a7ddd0918aa5c,0,N,Candidate does not answer the question.,2,0
+ddd9b7704a5a6d38002479efd1574550fecbc67b724ab14d3e0a64c8a2cc8f5c,1,F,"Candidate gives equivalent formatting, units, or notation.",2,0
+631e3648c2f85b7ec2687a9bb356e18e32f9ca05e7a8745bc7e38a7bc9d57505,0,N,Candidate does not answer the question.,2,0
+49adb068fc81c4729ef603893fbf456291bffdc0246588cc469041dcabd1c7c9,0,N,Candidate does not answer the question.,2,0
+bf3184cb28e2aed8cc0342ccfadb5bcda5f6691f3d0a8c449b91740bc7765f5c,0,V,Candidate gives a different requested numerical value or date.,2,0
+bcbbe431936bff7d53b28c8baad3b23f89aff389585ccb9420294df0b3898822,0,N,Candidate does not answer the question.,2,0
+ff36b2e7e27291d327d60fe939f1022677480dec874c221b9cf086b4d07b8047,0,N,Candidate does not answer the question.,2,0
+6a1f68f475a8d883e817e2c66298947510bd34f88ecb53cb508027434e15df1b,0,N,Candidate does not answer the question.,2,0
+deb4e38027a283d2bf764731e25d01a6099bb0fdf0b9ad91fcc1282a6baef448,1,F,"Candidate gives equivalent formatting, units, or notation.",2,0
+c79d84995dbe54c9862b78c5d6c81b12fad26023dc1040d29f70177c55e1c41e,1,F,"Candidate gives equivalent formatting, units, or notation.",2,0
+fa4a3a84d805d8362ab451621c5d723e14ae1e16a6c71f6f62261c801ef6f874,0,V,Candidate gives a different requested numerical value or date.,2,0
+194bad22843de4f37aa227b11e1a6e78683bc317cf5dc84e9796b0dab9dddf6c,0,V,Candidate gives a different requested numerical value or date.,2,0
+a9b505079b05e12069b99bf838709e451e2406284d35005ce22436dad7ed98f0,0,N,Candidate does not answer the question.,2,0
+beb4c62bc73399d46ef8bdee4193550ccd4ac39e7c22425d70595b3166d7b865,0,N,Candidate does not answer the question.,2,0
+c7bc2bb3bdb51ec0ae19c74f7be0e6f2b9da9df0f9196d48367af2a833a12906,0,V,Candidate gives a different requested numerical value or date.,2,0
+a56b28715bedf7089b94c8573c11e8ce2df345f2ae77689f6f0793f74988fbec,0,V,Candidate gives a different requested numerical value or date.,2,0
+4067ffb64230709d40f1e993e279323f3b104967634b2ea50b8ef0144064ea2c,0,N,Candidate does not answer the question.,2,0
+5b24622b4c3e146e2428516d341c9bb9e2e1646797fd8709c43c05cab8b3690b,0,V,Candidate gives a different requested numerical value or date.,2,0
+02335c0f67db93d2a8b9652242752656bb2ce948654388c257df3525d2874932,0,V,Candidate gives a different requested numerical value or date.,2,0
+d2d0372bbc70c1d2bb7459cb8a2a54c414a426edad28ffb55b427bc88167b7d3,0,V,Candidate gives a different requested numerical value or date.,2,0
+acd1d2e3da74c4af9ef1c2423e38d89323f1b31073032eb0758175f6eea9427b,0,V,Candidate gives a different requested numerical value or date.,2,0
+1a150286b6b050c3b4a0bff6f419a6a0870e0441652dbc8a42d1d23e86e8eab8,0,V,Candidate gives a different requested numerical value or date.,2,0
+ae7e505073025760cce16b26c22fc744691a456b9a4c1555f111b367993cc17e,0,V,Candidate gives a different requested numerical value or date.,2,0
+412ed0e585f0a45ae9c7f3cbeda98902eaf803615992d4d655c4ece1e444e6a5,0,V,Candidate gives a different requested numerical value or date.,2,0
+c7471a3ee0400bec7f23ee0ec8cbcb0343cf099eca41b0e9dc6ff1b63584807f,0,V,Candidate gives a different requested numerical value or date.,2,0
+4d42a3bef426d6ecc021632cabee0b24c70f23b63398f3d7aadf41b5f7890e83,0,V,Candidate gives a different requested numerical value or date.,2,0
+6d339766ab29a286cb8ef51ea00ca95bf8c004edd914fd6c848cb8eb44c51721,0,V,Candidate gives a different requested numerical value or date.,2,0
+32b51ec51db681f9a19b31dd2622ea0e957a2e15ab8e29e770b61ed3294cfbee,0,V,Candidate gives a different requested numerical value or date.,2,0
+df863a1e148373cd815a6ef916a0b12045cea32536e780136bfbf459411fdfd8,0,U,Integer reference has no explicit thousands unit in the judge input; scaling cannot be verified.,2,0
+91243be94090521e72b53e90b017421e4f8e5d410774ab18c937eb2a48804930,0,N,Candidate does not answer the question.,2,0
+91683ecfd4cc147bf8da473d1b0528efd6d136b8487bbadcea000d4fc7555593,0,V,Candidate gives a different requested numerical value or date.,2,0
+9c278206aacee9ac402a8a685352517fa491a6dc1a5e51023dd5dd2007aebd3f,0,V,Candidate gives a different requested numerical value or date.,2,0
+52c2fa65f2f43e84bd6128c11b8fb73956a0e5ccd4399025ff644ef30629f60b,1,F,"Candidate gives equivalent formatting, units, or notation.",2,0
+bad429f37850c438143e189184d58060df9e6fffcd4d76e7185da14a4f2fdec0,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+edd69580084ed45e0ba3c26d1a25b89d1f7c8e8a868b50d61c761b99c0617631,0,V,Candidate gives a different requested numerical value or date.,2,0
+d730b7c5fa132063e17dc20a6845a7b9f65c3d1916f90936b41b942feabc6e77,0,V,Candidate gives a different requested numerical value or date.,2,0
+d59e3f945ec0d60135a34d316336ba2a3ef02e84b709b0f75bf17c5bc53b45b8,0,N,Candidate does not answer the question.,2,0
+b3b49e33af2fd874034ce604e7f0c3defe9f650134ce4d5c66d34d3d8efa86b2,0,V,Candidate gives a different requested numerical value or date.,2,0
+283a58b2a8848a66dd9fc789cc19a3dfe55b094a49e4d189b423cd397c125560,0,V,Candidate gives a different requested numerical value or date.,2,0
+862fc44d12e71eed109379f589255ef261d50e4acc02848c14a2383298f80777,0,N,Candidate does not answer the question.,2,0
+17622c174008ed821bf8d94d3feb2cc8131d1f115f48267f50665fc45ec7912c,0,N,Candidate does not answer the question.,2,0
+dbd7fbd22ef4865f9c7f8940403af1365d45752bbb1b2cfb356719fb05e26cb9,0,V,Candidate gives a different requested numerical value or date.,2,0
+ff155dc8e7bb919cbd57af06ccd93b3421b63ef4de8d0d0ed19ab79cf7decdb3,0,V,Candidate gives a different requested numerical value or date.,2,0
+562e355d7d134b5fb0df76b72c061aaae1b61af78663f7b99a8bc0005060d54e,0,V,Candidate gives a different requested numerical value or date.,2,0
+6dddcd4a05357395d0afee962724ff826fb71bcbd684d30409520bfb96d6367f,0,V,Candidate gives a different requested numerical value or date.,2,0
+3f2ee7adf0240f1daaae691ff6dfce79b32577200ea483bceae293924f62e0d3,0,V,Candidate gives a different requested numerical value or date.,2,0
+8d2fea9d1375c8acf175917ec02269ead3b80531cc508397ab1c4af49f378151,0,V,Candidate gives a different requested numerical value or date.,2,0
+136987ececd80ecdcde940b6a84e8a39e4af3535d686fda0747f2e92ddca44b9,0,N,Candidate does not answer the question.,2,0
+4cd8829790714334a2f94d60cf813d499b8421661a0cad19fa256f770a87600c,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",2,0
+43d2ab9f0baeab5caf4ffdb144e4e835fbed5ad8dd0c8a26be5bf97020500292,0,V,Candidate gives a different requested numerical value or date.,2,0
+96f03ec81d8a61dcd76f375ad74be2e822092112fe089d757a47665d828a7692,0,V,Candidate gives a different requested numerical value or date.,2,0
+87213a8bf0a362979489cd6aa4adb87a007f9a8f8d86c100e456846b8367df58,0,V,Candidate gives a different requested numerical value or date.,2,0
+4e435311b78b2bf2888994b5bad0db45892a3d4ebe2a789f4a70bdc16a349697,0,N,Candidate does not answer the question.,2,0
+bdc89379559313160ac039a2e9778c2613b5a8991f303b38805ef39cc7d87868,0,V,Candidate gives a different requested numerical value or date.,2,0
+68cdf6bfe18bd1b676198054055f30b1332f7d4c52454da65eac82140fdd495e,0,N,Candidate does not answer the question.,2,0
+554dbb8e8ace8a8e89bedd11398cda6dbc8226eec17eac952d3f1774535009e0,0,N,Candidate does not answer the question.,2,0
+f71d4957c8389913917e3622e32c7888c02cf554e2f050867b9c7f877cce1d28,0,V,Candidate gives a different requested numerical value or date.,2,0
+4c6b09215aeb3e1b370ce01e44a6aa3025dcc0f3c7292a36f59f364676d46195,0,V,Candidate gives a different requested numerical value or date.,2,0
+446a1e140aac5dca79535b3e43d790bcee440398150e1ff14e32e58a90605912,0,N,Candidate does not answer the question.,2,0
+b3f3e8e1e44d06e14b3cd79437fd4330a14b8dbc042a1497c61f717bb7fa60ef,0,V,Candidate gives a different requested numerical value or date.,2,0
+42f96b81b7f7945bff448325192eae2d1745422ea6cc2ca9cb6807f8560bcaf8,0,V,Candidate gives a different requested numerical value or date.,2,0
+f505152ec2e7b7370b82e86edbf5ec87141fab6b23ac4b95633e4f68bae06e55,0,V,Candidate gives a different requested numerical value or date.,2,0
+7c5baca953a54d465bbb4dbbcf8bbee1f635f59b5dad03d6dd668e3eb2a2c1de,0,V,Candidate gives a different requested numerical value or date.,2,0
+b65ce4efd38030dd0da8d17d6faab3a5f34752afcdda19d8eb5e4881cab453a2,0,V,Candidate gives a different requested numerical value or date.,2,0
+f289692d5ddd3098e48a0fc995902f4efeac19c581e1b19054a536348279a8c3,0,V,Candidate gives a different requested numerical value or date.,2,0
+9299a6ef5d18ea4ac3dbbb0a336a35fc0252b2398cea6c4e97ed7df05fb508bf,0,V,Candidate gives a different requested numerical value or date.,2,0
+46faef5cb1c37762dfd79a23e889ae30b017256b44a11e3aedf46a1b7145337d,0,V,Candidate gives a different requested numerical value or date.,2,0
+7aeffc3019e87c9ee194c9cc9cd5224d40fd8b127e9f278ea6ed5586ae10a30a,0,V,Candidate gives a different requested numerical value or date.,2,0
+778e5d79723c08af0855da0bc5803a304fd0f9de11f476f16509ad1df53dc026,0,V,Candidate gives a different requested numerical value or date.,2,0
+08387df8c32efda7e76db236c81fcd09dd91fa450ac716f6950084abdcde0a5d,0,V,Candidate gives a different requested numerical value or date.,2,0
+38b9b4708b934aa69891e16bc65c1de165d9f6fdb732c084622ca1e7b7073c23,0,N,Candidate does not answer the question.,2,0
+f94e4579bee26b8a19c98da65d468ff136f7be8dc904f0262b1c0adede4056b0,0,V,Candidate gives a different requested numerical value or date.,2,0
+e3cb6ef462a4587d043a058400fa128f5d7ab560b4bebea625515593864716f9,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",2,0
+8f6ddacb4402fa4a32cda5363d67b895c6c8b6fa29f977fb8ef8f04b5d412bb6,0,V,Candidate gives a different requested numerical value or date.,2,0
+55d0f25cb6bd4d98bf5ac5725cf417f027cd9b205afbd93e041807d23e6afcb2,0,N,Candidate does not answer the question.,2,0
+02310bb8ba3febe92a7160dde79395a5369de4f8349a962fc206d63600acb1c8,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",2,0
+a0de1795ed8aa66cf2d31856b88887ba5f031f922d8fe557bacece39a803c1e5,0,V,Candidate gives a different requested numerical value or date.,2,0
+f1cc55263bdfe2aa4b7b818ecbfc22fb577b374233a71dbaefe72289932d6d48,0,N,Candidate does not answer the question.,2,0
+fbb79627746c4bb145c3e85096e237b997aed93ff61f09cfc4d5b3e30091fbcd,0,N,Candidate does not answer the question.,2,0
+75a23fbb5ca1ef36ca28fd5a80078142b40ae1ec1025a2ab9a345ceeb0706f7f,0,V,Candidate gives a different requested numerical value or date.,2,0
+58a0ead9ee02fe067c877579617b95f5d9760739034423312a8169664e5e626a,0,V,Candidate gives a different requested numerical value or date.,2,0
+5d43c30d2ad4f62fbd21f987fee228484ef20b6d792b89669326970c3223357b,0,V,Candidate gives a different requested numerical value or date.,2,0
+b9a8b28364566c8cb237d9c2319add9cb7cb50a4bc617b627cf682d4eeee1620,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",2,0
+1da48e52c8797c3e47c824f10c1efde83281830c69818f1e41ebdcc1c71003e0,0,V,Candidate gives a different requested numerical value or date.,2,0
+e73580a0499d9d67bd4da43098b73f486528b89a02751b472704f9d9de976d41,0,V,Candidate gives a different requested numerical value or date.,2,0
+1aa590fc994754aa378e786419625b085177001dfc299ac15bff25ea0b0a973a,0,V,Candidate gives a different requested numerical value or date.,2,0
+881cf7c3d11435619442887328bab79e1cc639c835bacc37dc87cace2e0013e9,0,N,Candidate does not answer the question.,2,0
+b245f84900c5aab6020c6e7077b1a39ed75e3090d9ca0d643cbdab8d79b8bcf5,0,N,Candidate does not answer the question.,2,0
+a5833e28841be85ef9a46fd01634d52c9864dc926b884dc64c6df240d3a91301,0,V,Candidate gives a different requested numerical value or date.,2,0
+eb252238a6d67dad34e556fee34fc0b7f04f369276039b3ff3bd2a321c2d7391,0,V,Candidate gives a different requested numerical value or date.,2,0
+499722e8a5eb4ad0786554f82906e074a5aa75737c95cc9a64cf637a774b7a9e,0,N,Candidate does not answer the question.,2,0
+4849e69911685c696c683c5e1e2e750768445cfb7a289ddab3c211c04d1fdb57,1,E,Candidate gives the same requested information.,2,0
+ac755ebee60d0457a0921acb1b325e6c78eddd4dac3336088d29deac90866ec4,0,V,Candidate gives a different requested numerical value or date.,2,0
+27f83ec25a5320dbe6db5edeaab08acd65a4edd8f8e5c251ff4e44aa65bece5e,0,V,Candidate gives a different requested numerical value or date.,2,0
+fc80ee38c8761f6be2f56f8e5dd8472d50ff2becdb2596ae64ffebbd806c72dc,0,V,Candidate gives a different requested numerical value or date.,2,0
+031d658fadb44d775cba652eaefd13613463aff6689c4b4a309704a615e43a5a,0,N,Candidate does not answer the question.,2,0
+3c2127e9f6f79a429c4206252322c9e44db86bd9fd38c4c58a78e9317c3a166e,0,V,Candidate gives a different requested numerical value or date.,2,0
+f97cdb12c08be322b59c6e0ca1801e94623f97a3c21c46fb0e7f92dd711c9aa8,0,V,Candidate gives a different requested numerical value or date.,2,0
+88732ef4355d54deefe99108b3aa2b3f34ab988cca9505e34ce9aa9eb82bf302,0,N,Candidate does not answer the question.,2,0
+650625d61d96448cacdb9090c13c9cbec8e91e38ec55c3c498c24789438d410b,0,V,Candidate gives a different requested numerical value or date.,2,0
+7b908ae5fe9d93ec47a708ee9430a2ae6081edc2517109b7a5dc5b354627c0fe,0,N,Candidate does not answer the question.,2,0
+3eafdc890553c9a56016e5a664c080b7564514058db4631fc3cdc35905987a51,0,V,Candidate gives a different requested numerical value or date.,2,0
+e99bcfed3af17d20f4d5d10f65a31cd7e9c9363ed00c875344e9a7e69a4a9d34,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+4627964636c6285da1e5d8a32c998014260ff82a4c63bc38d87f941432396ef0,0,N,Candidate does not answer the question.,2,0
+62eee7f837360d5dd422408c8b3c69f84f0f6e78a3fceb107f30cbcd4c357378,0,V,Candidate gives a different requested numerical value or date.,2,0
+98b8fb95a1f2ea38f1af53cf8176528fef1bb18b70ec2ddf1edb1fcd78fbfc49,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+8151e08a08ce6096a4f3306f0bf5c86e565348560d17bd8311e269fe78d084c0,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+38617e556b41a52bb3edc65ec3825b3a7b2c42196069d77f46c40217e67b0030,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",2,0
+faf9ac014748eca4f80c49a1fecb313e7dd8fa3c49851fb8c87e931d260eacf2,0,V,Candidate gives a different requested numerical value or date.,2,0
+1cf0287e80f9515af67998cbaa82a233c9fe757544f7411d612ed4ae2f762b98,0,V,Candidate gives a different requested numerical value or date.,2,0
+40fc8976098564c2b80c0a59998d1b6fc3e2aab1cad8f76726d6bf480169bcf2,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+8f97abfeeda14da91ae5738b99f7a9d7db1222cacd871e87df7e58873b1fa039,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+f9c550b7ce8fd280957066537350188ac7b86b637b3c27e269e3afadc9df062b,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+511de9770a1b55bcf80719d8099c072436e473f73e637beebc97dc8c2ce3d833,0,N,Candidate does not answer the question.,2,0
+51844473705106071e6b80c39daf5fd2b0a1c51ef8b53b34bb6481b21096513b,0,V,Candidate gives a different requested numerical value or date.,2,0
+560a065a3a8531339fd995e05ba583fb0524754f279a07ca8dfe21479ba77824,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",2,0
+dbb123dd4a752d2d1546fbc46d7d2f7058ac2706183c1e44dbfe81ce3f185ef4,1,E,Candidate gives the same requested information.,2,0
+0b6571308c3ed3ffa38ea20045cd87125ff291c4a43f8d71ab1bd3af5674b2d9,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",2,0
+db94a647dca0b5562603f706336e6c0f7b9a53d6fa3734f2c22a1983fab6149c,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+aa3596a9ee8658318122cf6584851f7b05d95d0021f8cbce399d26667d3f9e8f,1,E,Candidate gives the same requested information.,2,0
+c9d6511603e40bca3bc583ee9ecdd3b13b81d27487938c68cdfaffd9b7753309,1,E,Candidate gives the same requested information.,2,0
+ca45c84489635a20163d96ba70f3e42d244315d4608a1a1b081a9bf417614af8,1,E,Candidate gives the same requested information.,2,0
+cf95fd8cae9e20692691ae04ee3cfb86b18447f3a5d26783520aad3cc47a31a6,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+9138fafbebc702eb8d3a532f868747201d04e997b0dca3ba6d90e2ecc3e55f3d,1,F,"Candidate gives equivalent formatting, units, or notation.",2,0
+e629b300a4a583acbb3e8d4eee4c740f9178e5ec547ce84e6373aa12adc1e2ce,1,E,Candidate gives the same requested information.,2,0
+6964fe78d7d0dd8614e49e48384a75843db1ba08763fda45180530010231e177,0,N,Candidate does not answer the question.,2,0
+1ca7abf24c681a0f1b03d3b126225a53174a50996eab0200ca79f1e8b5b43aa3,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",2,0
+5c863da765ea71478218b88f6c615dea10c0945492843f360bdf0a00228ef79d,0,V,Candidate gives a different requested numerical value or date.,2,0
+1f576a9c6bf4ea9c078ea506c0439037fde7e28dc2a81d8de0ff162222535056,0,V,Candidate gives a different requested numerical value or date.,2,0
+0574bc67e8b64e4550e6d7426b1470b88e63a857ada60d2a484b027c436fd3f1,0,V,Candidate gives a different requested numerical value or date.,2,0
+1a27fd561e5e93afe2e48ae7389af17256e64f65e21c15ac2ef0beeb8e8e3d23,0,V,Candidate gives a different requested numerical value or date.,2,0
+534e77076ea819ca99de43be3ffdc1d7bf130c0885cc4a797be9e341cf39e066,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+5da90fee0638b80189459ebbd026014305937bf9667053041d5db32369a87cc8,0,V,Candidate gives a different requested numerical value or date.,2,0
+e9060b1e4d99ab2bbc5be64a91a91922e29e019a9118474bd1d8f4536887caaf,0,N,Candidate does not answer the question.,2,0
+382ad7224863ce2e2aae45df64f10abd32127e567b240b43038a4768634eb140,1,E,Candidate gives the same requested information.,2,0
+2ef244001c7c08bf16d5bd36693a459c809891059820ff3c668d30274ac4b664,0,N,Candidate does not answer the question.,2,0
+a06a21e8afa49a0adbcded3f3bc9851b23585108cdc50a03bc8085498e6ad265,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+25046fa968c47f1dc164674692efa271c3143574bb1e22bed594d44ee5af2c54,1,E,Candidate gives the same requested information.,2,0
+d38fd97adc57777d57e09938f5ce940b92770e4738aab540074bb4bd39f8a035,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+9c2454f4e5da3728ddef03dc6a24dfcf3b5e9c4ed5aa448434cccc8866abc220,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+b03eb9a3e413e6d86d3b8a2123a29b21b487f79de75ed2cea2de8b142388c3c8,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+36b97d9ad876499174550668481b52d85e3ec6b05e4aed40b5e984a12e18a9e0,0,V,Candidate gives a different requested numerical value or date.,2,0
+9dd46b9ad52f63b5fd25a7073e2141f3645893b07e712a50d2ec50a47ce3364c,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+e810e8ca2ac9f8159379373111854d5c732332274c1801741e663c2e2fda8538,1,E,Candidate gives the same requested information.,2,0
+ba3ec794fd1e1b11e197f29de9771227528b5e5153a0151631c0bdf9bb62158f,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+fc4e181def5e8ee3c5af5594a1dbd1999dfb784f8f2e4546641c6eb53a3c305d,1,E,Candidate gives the same requested information.,2,0
+65ddd694219caae4b2e2a6de5ca16369f2217a2993c4ed9bbfc4c30cd233db6e,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+fca7c4242c5043ce5100f1384f88beac691c59f01f6c45616710e21eeeb5c627,0,N,Candidate does not answer the question.,2,0
+d40bef7a5ef429969567ef67497007f3d8d7bda586e04903a1d69ec7e10d731f,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+4c06b750a59866287c6a77742c8210f5b8328bded7a3d55e6dc667477fd6ec67,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+2243f5e2b6a0e0d58506f04b1804fca7814e9455bde4d06a38fd006d6dfb87e0,1,E,Candidate gives the same requested information.,2,0
+6f84c26a14c5398ac471d9300a688659abef2e1bf2a607543da352cc608f262e,0,V,Candidate gives a different requested numerical value or date.,2,0
+1b03a550f32a0162f85e60a513c4bfd63e99b05477f1ada53a4675b46f2875b0,1,E,Candidate gives the same requested information.,2,0
+7be1f86921727d4570f1a7d1394729d61749ba8aa5f2d56ac0522e47ef4c35ac,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+4c262e5e0c1ffefb1cf344d34c61936be935bcac4ab17f5076daa5308b5f7e5c,1,E,Candidate gives the same requested information.,2,0
+d4971d3e565812c20303c67bba8e5aac036c7b595be736353afce13f19a8ec0a,1,E,Candidate gives the same requested information.,2,0
+09f79565a59c3729568b45d48dad725db3c89b0369ae1c78b5a6c00fbf31fbde,0,V,Candidate gives a different requested numerical value or date.,2,0
+303da40f985b527814dc88814288ee1bcd4520c184db0c37738852e554e05bc7,0,N,Candidate does not answer the question.,2,0
+2f1663b66c6a5e8aa7492ed55426eb9943fa09622b067e3b9156ad35fd2244ec,1,E,Candidate gives the same requested information.,2,0
+6a9370daa3d902229578cae5ae5a26e72f1beaa61881c2724cbc4e7ee8006e37,1,E,Candidate gives the same requested information.,2,0
+723172f0ff91976cb9a52035850886daf0ada3b6df3bd5e78ee8e4b31b8225e4,1,E,Candidate gives the same requested information.,2,0
+3955cfb61f7eb2f37cfcb9a206a64d308bbf878a7e5c8bac228a4dc248fb9bcf,1,E,"Question asks scorers, not goal times; both names are supplied.",2,0
+dd359b9f915e04d50a623d905707e3db8a11bf8e4cd89f89ba149456b94dce00,1,E,Candidate gives the same requested information.,2,0
+a48a3d6d5211f8f016dd9e4423ec81b637d7772c5af85143ee2f30bfd578a92c,0,N,Candidate does not answer the question.,2,0
+c2311979cd21b11922dc6d1d288c8b64d8bf65d9c0d4ec0e3e96e000402acb89,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",2,0
+3ee0a420358a96bab86605fe3fa70cb220766ecfb9909e0d768aa0e9478ea82c,1,F,"Candidate gives equivalent formatting, units, or notation.",2,0
+1e542a09f4de005da1e6f25b07f2382cfc2365c80446f090b26a4dcf43945880,1,F,"Candidate gives equivalent formatting, units, or notation.",2,0
+d404d4f2e670f828d7d517d5686265c392ae7de0c99832134a1427fbce9e0d74,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+62275c7d93584f1478992d646caf549a92a87a98b64291e9e1234ef8e9b9bb52,0,V,Candidate gives a different requested numerical value or date.,2,0
+83dbe68eabd29fbd535e2e998965851ab119626d3ba75d9239799e5c1e17a61e,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+e3daacce3fd97a74fbaf5ab5ed9460c5980dda121195fd49cfeb7f2b48492df5,0,V,Candidate gives a different requested numerical value or date.,2,0
+396746ee292ca12f69442333885283a005e6b93107d3cff223e0f32959faaa95,0,V,Candidate gives a different requested numerical value or date.,2,0
+b1040f6aa433b64a146c29dc76a3269f56eed19af723aecdfc7bcfb4feb80710,0,V,Candidate gives a different requested numerical value or date.,2,0
+04179140caf902dd5bfcc8269cf504269463b851dc1bb995a266d8676838996c,1,E,Candidate gives the same requested information.,2,0
+11e279ab4af0f0ecfe117d7c88bde7a43d76a1fa15ef62ee4e2761c039b6bcf2,0,M,"Candidate identifies a different entity, attribute, or answer.",2,0
+791b49a2d36a11a683e319216e6836d92c71d6c3f2f57095856783dc2f5ef050,0,N,Candidate does not answer the question.,2,0
+d393fd93fedc9e2f09094cea531076257475df27f56adf896f6442991764bd2c,0,V,Candidate gives a different requested numerical value or date.,2,0
+55db0c9fd2bbff614cc2feea2f9cff2c9480a8b603ea213068e97b193f1642a4,1,F,"Candidate gives equivalent formatting, units, or notation.",2,0
+9554f12bb051c0eb3c4a9e04dbb1f9eadfdc6fc25111a0920e8d625160aaf4db,0,N,Candidate does not answer the question.,2,0
+959e80a7c4ddbe1e811ca916510c28abbd81a38c046d890484a7ef31cf1c0599,1,E,Candidate gives the same requested information.,2,0
+1d7c11c289684024cec0cce0e01658de5c30c3d3817d5a79c2316630dd39af94,0,V,Candidate gives a different requested numerical value or date.,2,0
+7765bbb559eac074b44d3866e693a2ba33137050de6a9c39e92a6ac48ac53e56,0,V,Candidate gives a different requested numerical value or date.,2,0
+07ea4e08a187541076b8de84e25689dbba57b3b0d896a63cfdcfdc17d70af9c5,1,E,Candidate gives the same requested information.,2,0
+91f26b2deb786b900dcd3365a5c9a0c1298f0c35a0dffc322eafe0a6ae9227c1,0,V,Candidate gives a different requested numerical value or date.,1,0
+467fe159b5cc27499c70d189c7e4aa6a8e5fe4ac0d73d23ea6172b51e653865e,0,V,Candidate gives a different requested numerical value or date.,1,0
+1e74f9d4e003a2d1eeb0b1bf80a010cdc87bcb8b0b91f9578c674d21bc749b96,0,V,Candidate gives a different requested numerical value or date.,1,0
+2e085990ef29a3e6a95eb76b41c4c1627706bb39a362d53d16a7c22eed01d17d,0,V,Candidate gives a different requested numerical value or date.,1,0
+1d0cdb9dc5ef5e52f3958a509b5b5c3b1077921be7245297467b3052c2771495,0,V,Candidate gives a different requested numerical value or date.,1,0
+77dba45d4e4659be8ececa6bdbe4a42e9c5d53b356ad6962e41d0dbceea26974,0,V,Candidate gives a different requested numerical value or date.,1,0
+ea28c1d075840f38b3d9def24e6e18831e1d8392bcfda5ba368b033d17d36224,0,V,Candidate gives a different requested numerical value or date.,1,0
+e4d8993560f06cd6e6f2642098c0c44bec8aebbb824a8ae079170466a1156830,0,V,Candidate gives a different requested numerical value or date.,1,0
+41def85c8073fdb7326866702a8627aaa1f9c4d91efb8746600a117ea63b914d,0,V,Candidate gives a different requested numerical value or date.,1,0
+8241c85be97e11ef44a91fb7bda9f0380cb40e7df1302f1d74c15597621dff30,0,V,Candidate gives a different requested numerical value or date.,1,0
+926b39fc7cad62eed706ae5169abd8c26332338869285e3102d10b1df232de9b,0,V,Candidate gives a different requested numerical value or date.,1,0
+528c372bc0759ce0750276122c8f47c3358314a3d80e9ea649e3e10a4a2a4d03,0,V,Candidate gives a different requested numerical value or date.,1,0
+96e4beeacd3979ec1bbb7425e32a3e08c03cf020decc5a6dbb2946cfb499a6fe,0,N,Candidate does not answer the question.,1,0
+2113c1a6c2f99f22b04a495b8bec2afa826d9ffd9907b136f8c750c9073814fa,0,V,Candidate gives a different requested numerical value or date.,1,0
+9908002a883f23c9ff72c435df84501d55c4cd94382e3f8eba7c568719f0f443,0,V,Candidate gives a different requested numerical value or date.,1,0
+8df4867cfb9244bedb342603b2a29411ffa390a444724d3eed55b95ad0fa177a,0,V,Candidate gives a different requested numerical value or date.,1,0
+c6ee6a6a374835b4470199913f53afaf33c8aff0d1507fb048b28684653b9597,0,V,Candidate gives a different requested numerical value or date.,1,0
+d64dd0c83462431287ce7b28e5032a64ff7e67d86908c01bd1e3c46487832cf3,0,V,Candidate gives a different requested numerical value or date.,1,0
+29d7a3bc77d29319ae37b751ac0a593fb084c5f904ea46c2639989b7a414f80a,0,V,Candidate gives a different requested numerical value or date.,1,0
+bd39aec2de54da732eeb7d81a211bc5963045292f19b0d09ce4eb81a54f34b88,0,V,Candidate gives a different requested numerical value or date.,1,0
+e55eb530d0a2111c168d17444c8b94c56da6313b9b71acb060499a019e319771,0,V,Candidate gives a different requested numerical value or date.,1,0
+d948056f5b6225394b26e4b0bfdeaa9f5b8059125e906c6c869a99b35543b5b0,1,F,"Candidate gives equivalent formatting, units, or notation.",1,0
+6e12c696d24a28e771ef2e7a468ec6311f7b830e6a51ef377e243a30becd16d9,0,V,Candidate gives a different requested numerical value or date.,1,0
+ee6bf49fca410b03a815dbe92a870e31aecd2f429e5cc7bf3d4dfafa466abb72,0,V,Candidate gives a different requested numerical value or date.,1,0
+d8c5420c891c620636ab7f68867dd24556bf477226dbabb34edca210b320d1e9,0,N,Candidate does not answer the question.,1,0
+049c3d5d907d062ef54bc619e38cbfaf4466882324f1d11f5658ca248025945a,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+c02393ab23f0974ab3d1728d27b27ad572f16047d1859b01acb7b85f74d853ce,0,N,Candidate does not answer the question.,1,0
+6f13d684819e8133faabc504c96f76f7d5eebca8ca40bb70492fdc5928e97697,0,V,Candidate gives a different requested numerical value or date.,1,0
+8b54a25eb1ec15d7ebcba3aded2d0eca9a98b4b5902ddcb5b7b8894d2b0b0477,0,V,Candidate gives a different requested numerical value or date.,1,0
+b5239bb7aa950859dfb4e8951a7562c66c52f72a743adf636f281a894d7202bd,0,V,Candidate gives a different requested numerical value or date.,1,0
+33cc59ee93ae8f46a8c90b866e2be84aa3b9c09515d8f731bf1431d473c7943c,0,V,Candidate gives a different requested numerical value or date.,1,0
+2d8e410edca7991310f8d42802f5196b269a3a93f46434903b6cbfefad37a928,0,N,Candidate does not answer the question.,1,0
+46cd226f72323ef1fca5f1c2539e37c6b792ba0a163e233b1d2807d34e2b3360,0,V,Candidate gives a different requested numerical value or date.,1,0
+86dd534be767ab97fffbc34b2eb129e62e86f76b77e15f39a375a4145c1c1440,0,N,Candidate does not answer the question.,1,0
+ebc3452c840cfc30ff61ebfda15f45b0c5677d3015be6a093528033752803d3f,0,V,Candidate gives a different requested numerical value or date.,1,0
+064c87b5697caabbb7816485ec7196e11e42a70a5c73c3aa26998015c0f0f859,0,V,Candidate gives a different requested numerical value or date.,1,0
+9f15c334803e5ae61fbcd25766775ab0c764c1243b916a082e88209cfa7a95d8,0,V,Candidate gives a different requested numerical value or date.,1,0
+03ca34ce1d7d6e6f9af85a0bb092f3fcc61d6093198d84cb04ae133476c61152,0,V,Candidate gives a different requested numerical value or date.,1,0
+e94f943bf45ae325548071eae9cdd7a4025f6b7b8fbec29287ec4268d538993a,0,V,Candidate gives a different requested numerical value or date.,1,0
+f2e0468c7d2b631e3a8681332bca42f633ec3f201c19a59fc7bbfa8d46f8e94e,0,V,Candidate gives a different requested numerical value or date.,1,0
+23028817f06da46ca97de2b02b8dd0acecf3fd8a92f9d0b52c3a17d4ac772181,0,V,Candidate gives a different requested numerical value or date.,1,0
+17e8668fb4f2db2d9148c90fe45ff8c34e3993d39ed793e44e1ab2a29195fcb5,0,V,Candidate gives a different requested numerical value or date.,1,0
+ebc9658024b1ae0b661a6598626ddcc4fe9ae8a587cb8d641c0c34a2f6ee3b84,0,V,Candidate gives a different requested numerical value or date.,1,0
+e2cc95e8838e1e9b678208ceabcff03bd0cfd0e9fcd7d73d7a71e051aa4582f0,0,N,Candidate does not answer the question.,1,0
+7c18d2b0bcf9c25048ea21137340f7e52aa7a33a8456d716c03fbdba596e7180,1,F,"Candidate gives equivalent formatting, units, or notation.",1,0
+99a194a85e45ba3bc6ca250ef0ffbb7672d807b3065fc664ac796b346dc75048,1,F,"Candidate gives equivalent formatting, units, or notation.",1,0
+d2e46194ec45d0ff89e189e1ec2426c41547128b5f8eded267c3d00089a6bbca,0,N,Candidate does not answer the question.,1,0
+ed4731137a7cbf0039112c780b89356d0cc4a8ee07bc6403dfcc8ceb79d28c88,0,V,Candidate gives a different requested numerical value or date.,1,0
+b0c600d2263c31ff93409a8b1f9cc8b680f89748b61e2850487070f9a3fead61,0,V,Candidate gives a different requested numerical value or date.,1,0
+bce941cf14d9502c228edbe2819c267587ac06d8babd586eca89c40eb64081e3,0,N,Candidate does not answer the question.,1,0
+c4bb28ac510e2ee27eb3b5ad4ef6a67ec3b2e5736ef18557ed46ab38b6637029,0,V,Candidate gives a different requested numerical value or date.,1,0
+b00fe5401cc50ef299a826dd97f5d922319d7f44cd09be9998f007b2a452bb6e,0,N,Candidate does not answer the question.,1,0
+c56366975f2396279bfb7ddf265fc80604990e59e142a0d44a2168fd611984e4,0,V,Candidate gives a different requested numerical value or date.,1,0
+d9b7779fda28da095dda9b39e47359043b105518ecfd41fc092bcb2ef60bcb42,0,V,Candidate gives a different requested numerical value or date.,1,0
+a3aa508f0d01b344a1b3923dd974f41154a30f9007d4a3b73698141d9916d0a8,0,V,Candidate gives a different requested numerical value or date.,1,0
+589b494e04c3b7decdbd13fb43bcd233b8818d022595993d185f982ad1e59bf8,0,V,Candidate gives a different requested numerical value or date.,1,0
+acf356074e02d99a9012099793a18a488f6ad6bbe1cd5a866d7230972ff4a269,0,V,Candidate gives a different requested numerical value or date.,1,0
+3b6ce0372c3a114aea85c1d1aefe9165c0c1ca73d9bebd828eb11a892f1db1fd,0,V,Candidate gives a different requested numerical value or date.,1,0
+aca66954db7d1ba7d3f65157fab506328e51141665a829c8f0a521cc8dfb62a4,0,V,Candidate gives a different requested numerical value or date.,1,0
+07f7c946235d4cb8e63cd138903aa5a187f662e910be3978122a20016819842e,0,V,Candidate gives a different requested numerical value or date.,1,0
+f9739c44340164a07d61a33e410b718bbd769c33157c2619ab0fbc6cb4fbda41,0,V,Candidate gives a different requested numerical value or date.,1,0
+48fd5bc93faf7c394f675ae12a179b769c331890dd0ae6e98a2d6ad9b9d3c4f4,0,V,Candidate gives a different requested numerical value or date.,1,0
+e66a871fef4b0e53fdda209aad5aa6ceba200508c5f0f123423b7e2e10af8d32,0,V,Candidate gives a different requested numerical value or date.,1,0
+42dd1ba80548a48751912320f87c3bd5139145cec0981f4d95adbcb07f33d048,0,V,Candidate gives a different requested numerical value or date.,1,0
+ddb07aa7b0ebbd9339e99a4e3d035773e586962688f363ee0cdd73938ae3d7f0,0,V,Candidate gives a different requested numerical value or date.,1,0
+54d23c62d2179561fe95bf4a2ce90422e7886a6b31c1c1a3d86a3c40c653a839,0,V,Candidate gives a different requested numerical value or date.,1,0
+2d666517bb970beb1c636999da2e912a1e5c6c7d5176f80bfbda43b018c3b81c,0,N,Candidate does not answer the question.,1,0
+f2cf2a4f332c9fe846d296268d280d1a1a349595d45d6b60384a9a7e394d8ed5,0,V,Candidate gives a different requested numerical value or date.,1,0
+aebc83466959d03362813aed4b47a11a003d3dd47b18048e7760dc66e586925c,1,F,"Candidate gives equivalent formatting, units, or notation.",1,0
+0bfbe702637c67de8c5a8ee03dfd00867ab5e0a061cdfb57b00c9ff5f2444fef,0,V,Candidate gives a different requested numerical value or date.,1,0
+5179d67764200865ed13a3e01e3f4967b4a75b9fdd4cba4f49f262255cdca671,0,V,Candidate gives a different requested numerical value or date.,1,0
+23a0ac997830ef5615eb315b336dfd07b328f704e7155aef05a91a80c218bd3e,0,V,Candidate gives a different requested numerical value or date.,1,0
+925a4a6f228ab90c76a592f49f01f3abea1297f878c1277d90a485106c96c4a0,0,V,Candidate gives a different requested numerical value or date.,1,0
+55078528e1845b7623209e50f023d0e716745c6ac49ea203c1b04338c8561296,0,V,Candidate gives a different requested numerical value or date.,1,0
+9a54088c36a1a1a547b2d9222b1a3fe8fb24ad4b7f232ca29f0349ec69df2356,0,V,Candidate gives a different requested numerical value or date.,1,0
+4e48e69e0ac4bcf3a60858dbb9a273be9bf92aac0d46037c86e803ce0b1fe17f,0,V,Candidate gives a different requested numerical value or date.,1,0
+22a789219b4b259a9e8e3468a5dc3a08e35793801738acc99d7bb17202505e71,0,V,Candidate gives a different requested numerical value or date.,1,0
+25c6e4b19ba03e8780dd3aeb26b79f4eddfb93adc3ba96222d3599de4d8f0bdb,0,V,Candidate gives a different requested numerical value or date.,1,0
+cef38652b66d7fa1ffe5b998ccc86eb6d80c5f012e8e6c3ad4d605c80b046aec,0,V,Candidate gives a different requested numerical value or date.,1,0
+7aa4c49951306f0cf60ac8e61a89e57613a11660b39078adfbb54381087b517a,0,N,Candidate does not answer the question.,1,0
+cb77e5b81ce252615af11012e20ce3e45142b7157137eee03063408a27721621,0,V,Candidate gives a different requested numerical value or date.,1,0
+b2b012d03e21cb811d66fd91b498f4e98cd2f0a0b5e75ebb49fd0dec043d0363,0,V,Candidate gives a different requested numerical value or date.,1,0
+2ff88e00a3d12726d0426d9dc9c76984bd5c55d991e64b06f6858f152393806e,0,N,Candidate does not answer the question.,1,0
+7cc6e1ce50b7735391db8166252b1e0549708bc25d966855bfed0bf82852503a,0,V,Candidate gives a different requested numerical value or date.,1,0
+94e04e30be955687e6f2795c1dcc5e12aa54d8613ef73616fe0074e4b4c34b83,0,V,Candidate gives a different requested numerical value or date.,1,0
+7b55e531a4b8632e12bab09135ef3cf916d7a1a19d5f6cd1cf5325acfa959082,0,N,Candidate does not answer the question.,1,0
+a30a970db408698e4fed84a59a36784ca54cb801f1483c7cf66b69273305c056,0,N,Candidate does not answer the question.,1,0
+bac40885c6d6fbc9d88ffe52e81bdbf7548e1909a308bb540d719f5391c7dfa4,0,V,Candidate gives a different requested numerical value or date.,1,0
+7e29ecc09f483b8777c2cc50a321e67a014a306f6095c3e5b646fb7701e33a42,0,V,Candidate gives a different requested numerical value or date.,1,0
+c1ef81f8df2c98a907ce9533ab377a583bc9f15d4a183b14eeeaf50f7f4fc191,0,V,Candidate gives a different requested numerical value or date.,1,0
+c8c3bb907dbdb78c97e876f63757cb0ce714f812c418ecb0c34bade478234fe7,0,N,Candidate does not answer the question.,1,0
+4d716fbb59ac5a17f8d3dce967f7d4754f3b01e45cb12d9ee5479053458d82cb,0,V,Candidate gives a different requested numerical value or date.,1,0
+e2e6cf2e1cb543ac4e2a62fb37ce883bb2fe60c001478c437cf3212b003da0fa,0,V,Candidate gives a different requested numerical value or date.,1,0
+ef6670a6151c11ed6bc91f9bed5a446d5951d81776d83750ab4e6a21cb952f14,0,V,Candidate gives a different requested numerical value or date.,1,0
+d15cd7c0d662302a0140916132c3bd8b32ecea08a8e6572fde37abd92357e337,0,V,Candidate gives a different requested numerical value or date.,1,0
+75d61e1bc59cb212e4f862ff77b527ddeeeba98f484b1e8c0e4c621b592db55b,0,N,Candidate does not answer the question.,1,0
+9abaf361e1d1a891300d9696a1ce0ac3abe5f69e6d75413d23eb6c515a2b4d88,0,V,Candidate gives a different requested numerical value or date.,1,0
+9c189db1197e3912214c2bb920ac18ee2a4249e5343e4a7ae1545d0b9dbc093d,1,F,"Candidate gives equivalent formatting, units, or notation.",1,0
+9ee73051ff5b9c94164f601bd6a519ce0945482d0978cd5a3e51f3de8e468f71,0,N,Candidate does not answer the question.,1,0
+38c76b74acf93d9a52e148a97efbd49f1931a1126f96155ee23dd079393a8cc6,0,V,Candidate gives a different requested numerical value or date.,1,0
+84840aa3a243097fd4a1596414f331823f53f0db4eb2a9881894f4a1944c90ad,0,V,Candidate gives a different requested numerical value or date.,1,0
+f7abd6abc78699788dd8d5ffe086dbaef28ea75de1ff7ce89175cf1e7356ed8f,0,V,Candidate gives a different requested numerical value or date.,1,0
+bca9d53b37376020496daf85559968277df13183ac78a053f3410fce8b111d8a,0,V,Candidate gives a different requested numerical value or date.,1,0
+57345c2ce73079961d47194617ce819d27bd0eee27db41fb978559e721e8b495,0,V,Candidate gives a different requested numerical value or date.,1,0
+60f31941b384c9b6c9b2a39b3dbc2b135f0601accb8f4d947933a2cc2fbd8578,0,V,Candidate gives a different requested numerical value or date.,1,0
+b0a89e835a9a42ed6ce8b566cf18dd95bc98016f7fff2e815ab591fb074abb10,0,V,Candidate gives a different requested numerical value or date.,1,0
+57da76bde959f71aa9b21a4d891249e349f9e12bd1d3bf2b25843a330629659a,0,V,Candidate gives a different requested numerical value or date.,1,0
+86d6b538f79df40c6b17788709ef7d0568c99de327378df5269191ad37c20cdf,0,N,Candidate does not answer the question.,1,0
+b12b7e611f84949cfb4ba75c39ed2178b3c889d13f42adb18d5cf806fa2569de,0,V,Candidate gives a different requested numerical value or date.,1,0
+6fc53f777615feb627dae29e0571abd0e9033cbc5c7de3f71170bbbb0da75aba,0,N,Candidate does not answer the question.,1,0
+956b1eb0780d419a7510ffc41615fcddf42aaf9057486abea551a090f1385ede,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+2823b956367672ee8960ed1101d2cfc5024eab1ea85c64df7bc8eb0be26f897b,0,V,Candidate gives a different requested numerical value or date.,1,0
+0863f8ccdb865e17285df4e9fd99ab1ba7aed79fe5f5c88be4c10a1858018410,0,V,Candidate gives a different requested numerical value or date.,1,0
+13f755d0bdf6b212c1dcf9be989477cc0b63dce9e2898fb1e0bb7e3f230a5ef6,0,V,Candidate gives a different requested numerical value or date.,1,0
+3f21eb1b97ee28a5bb2d1e422b3a31140f7955ccd9d07e3ae82a11a34311315e,0,V,Candidate gives a different requested numerical value or date.,1,0
+efc85f066f26f4f0bfb15d1b1f191c4bf90045099de0a6342747f72abaec95e1,0,V,Candidate gives a different requested numerical value or date.,1,0
+9e11cd680c127ce5d7974218f70ea38af298d3984cc78993204b884e0614947b,0,V,Candidate gives a different requested numerical value or date.,1,0
+79816ebe7d72d39ffd7c373a54ff7bdcd570a9a3c90a81738e8d347fdc708411,0,V,Candidate gives a different requested numerical value or date.,1,0
+1c4a9fc7ce73a63cef970a352de2cf62c9807340f83364510016ed72b26b2beb,0,V,Candidate gives a different requested numerical value or date.,1,0
+0cab12a69df4d7308120839e77c324164d82be733a42e5ea987c60bcecfad32d,0,V,Candidate gives a different requested numerical value or date.,1,0
+e6b4e513ffe821301a8294287632d1b28eaded79eb6a7e1af0e5cc1a8f4fd44e,0,V,Candidate gives a different requested numerical value or date.,1,0
+626fcd2b843498f9d047ebb0f78f2ce4956c72cb672a3e1d550333852ce8a02e,0,V,Candidate gives a different requested numerical value or date.,1,0
+aa7baec59250664d6b3d37350d76df40bcccadfdf1ddf2c65b1dd2c52d9fa5fd,0,V,Candidate gives a different requested numerical value or date.,1,0
+e78a3d0a8244a3900b779386894e91864ec5e663f576fc8fbb6f68b700938d68,0,V,Candidate gives a different requested numerical value or date.,1,0
+c21260fb1d414f662daab58b00f02081fdef856ab16d4415a21878572739e9e3,0,V,Candidate gives a different requested numerical value or date.,1,0
+6ca5871d9cb92c50e4f548ea5604cb1378aba0f23dc221791b3f6494159d421c,0,N,Candidate does not answer the question.,1,0
+b56326f1fe736ebc806b721fce11e1378303ffbd6699f5d171634844d152d194,0,V,Candidate gives a different requested numerical value or date.,1,0
+012ccc700f438f21d98e2c06bb028e2368fc16a26f33fb90531bc074fcca2bd1,0,V,Candidate gives a different requested numerical value or date.,1,0
+2df4d306e1c591485651c289c7dfc3df2de0a4410e8b536f2986e8ca3ff004cb,0,V,Candidate gives a different requested numerical value or date.,1,0
+480729644a90f60f22d72f2c6bb68a64f7c69086a2eac6465842e39b112b5525,0,V,Candidate gives a different requested numerical value or date.,1,0
+39c1092dd0bfbed46710ebe53d25174722dcafe41d01a5cfdb112be02b566ce4,0,V,Candidate gives a different requested numerical value or date.,1,0
+0619cdb51beaf9d29b32bc6026dca057d4800c384fa41022608fe111ae1a2520,0,V,Candidate gives a different requested numerical value or date.,1,0
+ba0648745d959019938a0ca2f0b64c7b6268f342f9e3a4381bdbaef51f68797e,0,V,Candidate gives a different requested numerical value or date.,1,0
+cbf885e8d8642256fa9d036e91036f1c8149f8a9fe65997477f1e5e16cb24f77,0,V,Candidate gives a different requested numerical value or date.,1,0
+c30343a323dc077845335e5cccf9a556244a98c2037e08d048b2e84f3fae06f7,0,V,Candidate gives a different requested numerical value or date.,1,0
+5d4955c1242ec4f5864e76a7297c1223d886e55a102ce131e0025813deb3de94,0,V,Candidate gives a different requested numerical value or date.,1,0
+67e29b18a94438186d3ea3fe97f0ca20e5e1df5bf11fa25104212c3dd4244406,0,N,Candidate does not answer the question.,1,0
+0b8ddce90410411051c2b6c559ab3b2d8ef1cf3cf4dfb79c571f0dd34a09bdb4,0,V,Candidate gives a different requested numerical value or date.,1,0
+8253a1f854f98c17930e184ef42a338a871e33cd28f69c50ed64a3a746217d75,1,E,Candidate gives the same requested information.,1,0
+4aee7d8aaa9236c02f230e36af9c8b188e600c848c8cc922bd412ecb3e5c60b4,0,V,Candidate gives a different requested numerical value or date.,1,0
+5ac44137cd1c6e929ee2aba75d1431c02830b785328f722c8e1f7aa9e0ce3e5f,0,V,Candidate gives a different requested numerical value or date.,1,0
+30dd93cbad8c03948c838e8006d15d70a51344fd8b792699451872d8b74c266e,0,U,Integer reference has no explicit thousands unit in the judge input; scaling cannot be verified.,1,1
+d81674b2101e28376d0cdc4fcc97e6153bba9201f6aaa6faaef0b2bd70a359b7,0,V,Candidate gives a different requested numerical value or date.,1,0
+85cb6bf1ba0764ce54034b564b2896d595ca212cf42aab20f2818ce69e1d0c9a,0,U,Integer reference has no explicit thousands unit in the judge input; scaling cannot be verified.,1,1
+7774bf394cb09762ddffba4c313cfc4897d08bcd8fbf732e867d211053069c76,0,V,Candidate gives a different requested numerical value or date.,1,0
+d37c2ad50294bcd607518384599e38c5f90dbfb1d00eac6285470fa1f98891b7,0,V,Candidate gives a different requested numerical value or date.,1,0
+56cb7093cd3d87b2b77b75ed2fa9b50a4281c3bb5ebcbd6564f3f71fb7d5deee,0,V,Candidate gives a different requested numerical value or date.,1,0
+957f5fbd5ebdcc660ac087851b4763e5972cce3af838856480e10cdae099d0cd,0,N,Candidate does not answer the question.,1,0
+62c92b0526d381d64f8dd2c1f9516b124acdc3c4e9e9dba80a5d6d72530ec1b0,0,V,Candidate gives a different requested numerical value or date.,1,0
+5a134800f5b3eaa4aec1208bc43ed1887884097d613149366bf4ec6a090b84ee,0,V,Candidate gives a different requested numerical value or date.,1,0
+c28eb956fc69a76fc883895062293eae72f5613364e8c4169ca9e71e22a3801a,0,V,Candidate gives a different requested numerical value or date.,1,0
+fc85d946e7cfaee368c9319a03870cd0f85ef28f64d832c8404ae12281a090b1,0,V,Candidate gives a different requested numerical value or date.,1,0
+9dfdf26811c26af30d335382393681db8166e07ede7d7d7bb519d8e456099f32,0,V,Candidate gives a different requested numerical value or date.,1,0
+53a6c650d5db5318f4ea53be9e64c5d911a8b72455ea40c7654af6d9618ba8ad,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+ad19f69f0a2370b900644805643ba2aff0ed0a465a008fec6b6c9ff58ffb9350,0,V,Candidate gives a different requested numerical value or date.,1,0
+30b513a71482f31ea3b6058b3e321ba10946ff783503bdf06c4efb74d902e35d,0,V,Candidate gives a different requested numerical value or date.,1,0
+cd512f1552f3ac1a5b917a025a5d03eaf3a9955b765c23e8f7e25f6fc32cdaea,0,V,Candidate gives a different requested numerical value or date.,1,0
+d788f816ee4e95ec33dd31b4a69a81fcab565fdc03bad31756090fac2c0405f0,0,V,Candidate gives a different requested numerical value or date.,1,0
+8ae67e986df55b6ce2f85ff4033b3ba27bf520f67692aea6c6c81e97a5163c12,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+c438e856a18f1df4b50966bcab9e8ba4ce5476bc72c28b34c8311bac04d12834,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+8c0ec52389c6802f55bd23e89658a7b03ce2b516bc3c1382fee5533241f894ae,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+e98766b4e79a22d8d0b32963c08bad6be7ddd6e7a36384e4f580d6cc072d88c1,0,V,Candidate gives a different requested numerical value or date.,1,0
+2aaf539cb8bc408c36e4b33d049a95870f7dd154a7c0e429bf623552e99f56b4,0,V,Candidate gives a different requested numerical value or date.,1,0
+afb22f56e62aed1edb06926f3695531328c92329229e03b286d4d83da65292a6,0,V,Candidate gives a different requested numerical value or date.,1,0
+22e5c4978d84aaafbb8f2193bfae67ea65690503098bcbf7f4f5492260a832a4,0,V,Candidate gives a different requested numerical value or date.,1,0
+7fad8518dca3a390e0161dc3f654fe7d5affa7ddf77fd7eab25d1861d43d09a9,0,N,Candidate does not answer the question.,1,0
+29a3085d530ba4e0521699253fc4dd43fb864f3ed041681313ce3f1e3ff94b53,0,V,Candidate gives a different requested numerical value or date.,1,0
+5439d8186c7931fb938f7103b00fd3a8f879eb60bc3f16c6ec1bedc2044a9da0,0,V,Candidate gives a different requested numerical value or date.,1,0
+87a84094e6bca84886b57540de00902c2ed2843d3d202917f1cbe25d1e9bed02,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+14f5ce8261c3558537dd65a83813097470b8bdbd89741120ab1fb22fd3e137a6,0,V,Candidate gives a different requested numerical value or date.,1,0
+f0ebde72dc9e83bbb56a9dc239aa168b287b7a5adf8df3111817a26647565859,0,V,Candidate gives a different requested numerical value or date.,1,0
+ffc95a789a985db80824f54930aebe169d174d17eab82f9332a116dd4d91368c,0,V,Candidate gives a different requested numerical value or date.,1,0
+33ea513ed53361464e7a5f95725a7b94a0452b4757795b5f8e3a720edf500031,0,V,Candidate gives a different requested numerical value or date.,1,0
+b21aba81d305fcf0c711c8f5efd33153fb1eb186a88492ea1d42004780dee65a,0,V,Candidate gives a different requested numerical value or date.,1,0
+41d7f5410d62faacadc412fd4dcdad1e2c05d61a4959a98aa86a550716d1a823,0,V,Candidate gives a different requested numerical value or date.,1,0
+39ae4d3f7c04105c8216445fb235d83f48f6dd64949c1264451c7bb96f13b841,0,V,Candidate gives a different requested numerical value or date.,1,0
+f50e253d134f40ae1929fee1733574dd8707e0a2ae2265ded5e38c382bbd7bfa,0,V,Candidate gives a different requested numerical value or date.,1,0
+8f391a53f6cf1af539b51e386dc12a99dfceaee4087e6359bc8ba7bee483290c,0,V,Candidate gives a different requested numerical value or date.,1,0
+dfbe7f91b84f690d2748e83355c0c8c7811acdf670cd0ff0a2fd5842928aa381,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+2116806facd455dd74e2070b4271cce5c2c03918fd7916e7c627e42701779483,0,V,Candidate gives a different requested numerical value or date.,1,0
+afcee92e0b4d7cd0a1c4d59eb680adbb53468ddefbd242b5d809699b6d4bea3b,0,V,Candidate gives a different requested numerical value or date.,1,0
+948c852a0e923298c2536c6cbbfa4918c6e6a172ada86d5653747c5a97ac5988,0,V,Candidate gives a different requested numerical value or date.,1,0
+17fd836d2b92229552ce8b88d07e7892715dedc0a7f1c80800be71158dd9e26a,0,V,Candidate gives a different requested numerical value or date.,1,0
+0b66ffe120ed68dfbc582b51ba5a24e654f53c6b9f5ea82c6b337ae1ba876ba9,0,N,Candidate does not answer the question.,1,0
+c962d1c9839d75b8fd8b50d7db723c868e017eb0c72f8d985fb546849a03a98c,0,V,Candidate gives a different requested numerical value or date.,1,0
+f0588ad8d74a0d1d7818d40d53da9ad24d0d69af33c2a91bceba390b65ec04f3,0,V,Candidate gives a different requested numerical value or date.,1,0
+7001e98166b877e9db2e02467c9dc7ac525b8df296e09f75087d7ed24ed25636,0,V,Candidate gives a different requested numerical value or date.,1,0
+292de41e46d12e8e2d7db719a7eb4f382261d23cd89b0e2dc2d1d6225f190e4f,0,V,Candidate gives a different requested numerical value or date.,1,0
+9782070efc3afd83d2f4cc629632dda5aeaf36444f6d62d668a30f2aa2187f9a,0,V,Candidate gives a different requested numerical value or date.,1,0
+8d16a3a037826fc2fff669069a1ca4570382dd4d789340f73826eb1a32024e5a,0,V,Candidate gives a different requested numerical value or date.,1,0
+07b866c3d6ec15422b76ce9ae68d80298cbc8ddf32177a88ef9feb5e8e2db2cb,0,V,Candidate gives a different requested numerical value or date.,1,0
+9feb1babea4f46847d80082d59dc49a69880b597417eac96409459f9c7fac748,0,V,Candidate gives a different requested numerical value or date.,1,0
+ba83ee31169a585a7a1da28199734d750809dc7889f0cde6c53b30cdeaa90cac,0,V,Candidate gives a different requested numerical value or date.,1,0
+4d00389b89a13d7d8d1d950612635263ad16d7d2bdc4170ba84fbf7af427a80d,0,V,Candidate gives a different requested numerical value or date.,1,0
+0fb712d5982d8b1aeb2e617717762454309ff97402e8879c6bdda269e98b4b9b,0,V,Candidate gives a different requested numerical value or date.,1,0
+44ff8a40ef7c6e8e10a2189580e8ceedcff3bd142e49e659f5e31c031c1facb1,0,V,Candidate gives a different requested numerical value or date.,1,0
+010578020a6d02ae97371582761f1fcc9f7b522b257b89109667f867954b2ba6,0,V,Candidate gives a different requested numerical value or date.,1,0
+fdb876a5c7db63bc1d51524e4a7c94e6bc75a3fc17527f60b91138ec387ae432,0,V,Candidate gives a different requested numerical value or date.,1,0
+5e0df162f32c20d48f83db125479d7c9adc8afe35ad714bac18a94aa7447059d,0,V,Candidate gives a different requested numerical value or date.,1,0
+59e8120d254a26a2edda82dd57660bd8f0fcde098514b4b4c5c3b36b8d8ccbf5,0,V,Candidate gives a different requested numerical value or date.,1,0
+e74eb851a1fc41df74390ea84209596ec88c4c7ce813cfd9b76937a1558b63c6,0,V,Candidate gives a different requested numerical value or date.,1,0
+3dfb58a1b6c7199f2148343bdc82aa9e505504a9ae3f360a6a8b1a2bab08d8a7,0,V,Candidate gives a different requested numerical value or date.,1,0
+e3bda46779bdaeaeb560d9ed21b6c13254fbf12590bfcdb4abf0c8e4315a08ae,0,V,Candidate gives a different requested numerical value or date.,1,0
+9c53cece5021d1984b16f8aed49b0f8ef503893fe3cae213b7e9e49451d646fd,0,V,Candidate gives a different requested numerical value or date.,1,0
+b48120f2f6c1cffe83e35ea30eb29789b25ce5b7da20f47d4012cbf595b83341,0,V,Candidate gives a different requested numerical value or date.,1,0
+6c601dff5ea47b79802b508b8fa97d9ae80e20a97c5ca484c46e5e643d711e7d,0,V,Candidate gives a different requested numerical value or date.,1,0
+0a4ced086bb17986938234173b349bb05e013b4dafce57232fba862c881592df,0,V,Candidate gives a different requested numerical value or date.,1,0
+b9f798923ba9c5f79938e142f31234f35adf6299dc0217faa155b3725124ae6c,0,V,Candidate gives a different requested numerical value or date.,1,0
+fdc2046a0a8aebcbcaf920fae251bd4788bdbe4526a7549c3a7da22d022f9da8,0,V,Candidate gives a different requested numerical value or date.,1,0
+2529c8c2cfc188296764659d7a9348032ab7359b0b7d0a3cf31f3b1eb3d1c64e,0,V,Candidate gives a different requested numerical value or date.,1,0
+6eff1c78ce96b188cc53c34c87ce99a67fd014fd2ebbbad5c9d34acc10e93454,0,V,Candidate gives a different requested numerical value or date.,1,0
+7ebd6879197d76551d20dd986f24f4bd4f4d5a03501cb0f6f4fcf3b2959c3ea1,0,V,Candidate gives a different requested numerical value or date.,1,0
+0a723087bacb459805fe3cb9dd12e805c6c6c96dd515607555bf9639061e1e2a,0,V,Candidate gives a different requested numerical value or date.,1,0
+59e1b004aabdfdfbaf321445325e84abc75aa58e5c119b28ccbe2eb56edc486b,0,V,Candidate gives a different requested numerical value or date.,1,0
+a3bf9e242771b87a3d82a117bc553f382861ddec250ff61d8316b0599a2f2e19,1,E,Candidate gives the same requested information.,1,0
+f0db27ef55172ccf6a82811276f683b7aec01289e1bac0f2f6d064719859a3fd,0,N,Candidate does not answer the question.,1,0
+ff9187fe01ea89c43955c89c1826db8c3fe6ba32489de3fa3bff2e110b9174fd,1,E,Candidate gives the same requested information.,1,0
+09ae0ec50d0f0034e024456a8b110cab17d8d54d12db24c8c9176221fd46f6dc,0,V,Candidate gives a different requested numerical value or date.,1,0
+167ae6c8615297de5192d096cd904fb6486be4ca6be8131bd58fb64f66309b80,0,V,Candidate gives a different requested numerical value or date.,1,0
+58c96e002fd0a71bf8ee1aa97b2dee38b3e23643b95867a3ce50f6294da610a6,0,V,Candidate gives a different requested numerical value or date.,1,0
+45e8f518ab96e573de029b1dfc406ef42d68490dc826923210b2f2dd47868cbc,0,V,Candidate gives a different requested numerical value or date.,1,0
+ce85cb3890d33a5f309afca3eed9531b21feda5e7548993823895c36e245a866,0,V,Candidate gives a different requested numerical value or date.,1,0
+3c1d2456a9873f4408572d814994ca9c6065772f7665d7e6d196d846b6cf28d1,0,V,Candidate gives a different requested numerical value or date.,1,0
+85875e38bcca0d36cb9c93a51fc5f2e0655af2988eee0b345d3b29e8f33209a2,0,V,Candidate gives a different requested numerical value or date.,1,0
+90d8336c504a28a648edf741c98f34a61a2865412d9b8ba575af56acd6748e83,0,N,Candidate does not answer the question.,1,0
+474aa41875d510b1677330c70790cf853d651a097223500731a6574c3e185c27,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+d9a843256ce86cdafd5b39b312993061239717deeb6443022912ede24b5db771,0,V,Candidate gives a different requested numerical value or date.,1,0
+07afaba1c497f2163d4e95cda1b06fba46d4fca549efde576fb1365b8419d9e2,0,V,Candidate gives a different requested numerical value or date.,1,0
+272f532e057a41b584cd6943958c0e9f61f9224c702ee02995ede76755878976,0,V,Candidate gives a different requested numerical value or date.,1,0
+fa5155666ee142bf2d81842a8afef9768f642118713c6034c9c70179a99feb3e,0,N,Candidate does not answer the question.,1,0
+747cefa2f48316f5c11d926957e72f4ba328580b1d1964db2719138f3f67c9e4,0,V,Candidate gives a different requested numerical value or date.,1,0
+048a74cfe2ca1bf0c3cafac61524c2dd84dec2845b90bab0832128159fddc4c0,0,V,Candidate gives a different requested numerical value or date.,1,0
+27ed107deb2ec84670d708af33e28ee2a6d229802d4ffc317838a6ae69d81ed1,0,V,Candidate gives a different requested numerical value or date.,1,0
+6b0f62d7d0a6405853085747927057d5e1e477b0c285ecf083c9559d4311dea3,0,V,Candidate gives a different requested numerical value or date.,1,0
+68979f1c80a0abf3703346f316a92ff84298217bbdd4d150870ef3b199c63c89,0,V,Candidate gives a different requested numerical value or date.,1,0
+a947f7edd66c0421b489bc93de14bcb9fcdf6492ad111125eb7719de04681ff2,0,V,Candidate gives a different requested numerical value or date.,1,0
+481424c5bfdbe9342092b2e617392873d7168855b95a262c4a985f4d12614389,1,E,Candidate gives the same requested information.,1,0
+524e7f7b7293ffe6a1488daf7b1cedcf7eb838cc21adbc59ef83064202f78006,0,V,Candidate gives a different requested numerical value or date.,1,0
+17f77287ed47c422bd952cbe307fc9e7f6ae682397c414e4138c5d9856713457,0,V,Candidate gives a different requested numerical value or date.,1,0
+096940c7cc20179d1b78ca2b2d09d65817592640b8e7098a5b63babb4da14b70,0,V,Candidate gives a different requested numerical value or date.,1,0
+e08b5766746caac21cf8c21febac7acf1c8d09a4b0cb91cb038c12807299996f,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+52b8b2eb927f8902a9664dd3f68bec65ca78fb53d888ab80defc4006b335072a,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+8d2f63f2db3c652472b286eac86f64af67953c21ee29a1f9421cc071d26ccb75,0,V,Candidate gives a different requested numerical value or date.,1,0
+3ff6525e96622f0df8e3c6b435f0f58995bd1b64f6153d5d94248f7517728fef,0,V,Candidate gives a different requested numerical value or date.,1,0
+47fa62500d65975479e5bf1aba46962852106c33f2b5f1b9dc6b37698d5f4b06,0,N,Candidate does not answer the question.,1,0
+f0b99f6f19ad2a74fb316059e931054ade40ac1c5619999aa3837b08a1eb5c43,0,N,Candidate does not answer the question.,1,0
+3f3c53356bd1d63e7fab11ef901f4b65e4e85656a9bf79ffadc3bd060de797aa,0,V,Candidate gives a different requested numerical value or date.,1,0
+eaec875de15154500e3349b7ded6ad5bd36734c4631a4f1457f54a90055060cc,0,V,Candidate gives a different requested numerical value or date.,1,0
+2067c88be59c28af9074cf1538da98dfb99939d302177976e71255e1c967f29d,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+89c0fe14c408fc4ed8c1011eb7b212fc0d27100d0834d2944489f14683e4dc37,0,V,Candidate gives a different requested numerical value or date.,1,0
+d1c2934c55d09d5d3b02b6e7aad72348087d037bfaff9e9e42df5a754c34424e,0,V,Candidate gives a different requested numerical value or date.,1,0
+441d8d269ce2d518c28cc365bdb64b55aadf4ece2caa11e98b25772c7fd98fd4,0,V,Candidate gives a different requested numerical value or date.,1,0
+c1ccbe4a8d3cdcda1c6d8e5189b258978a4463a3e2a3ae112742c6471d3f803a,0,N,Candidate does not answer the question.,1,0
+473ba85a38e963499b4b9f469c93b5c33a81dd7281cf1fb88decab014835bfa3,0,V,Candidate gives a different requested numerical value or date.,1,0
+5f68cf12a45c14db6f065e34dc584506dd3109fc13e5dff6fd12668c36feccf4,0,V,Candidate gives a different requested numerical value or date.,1,0
+e006c997a17b146d597e325c9bb57c91c40fea5ee7a27786d22f117f2b0c08c8,0,V,Candidate gives a different requested numerical value or date.,1,0
+a646be37a7599a86d6fe85e15f49b668ad20b79993e3abdaa1b989b06676b76c,0,V,Candidate gives a different requested numerical value or date.,1,0
+7fbcc788bd986a492f9466473be4494b9bdd59f88ce6dc038b6a9c61c62b9534,0,V,Candidate gives a different requested numerical value or date.,1,0
+49e244c424590ed655bef1ef661646205c750f60fef2b72c69299259415348a6,0,V,Candidate gives a different requested numerical value or date.,1,0
+4f44866bf34aac195cfbddebbba245a7f272667ab07fb858373bd0fae032b341,0,V,Candidate gives a different requested numerical value or date.,1,0
+b3cc8fa720c24cc1851f42294bea04f0aaaefa91c228ba93fadea327921e2bf0,0,V,Candidate gives a different requested numerical value or date.,1,0
+7286566d2e50ecabb4d37bc0b059e9e0bcac15bd88296a6a47052df2c11829a3,0,V,Candidate gives a different requested numerical value or date.,1,0
+c683810d350b208263d63b18e93b5925640a252ed1f4b8ef5921c4fe9fd905d2,0,V,Candidate gives a different requested numerical value or date.,1,0
+4fd7f12293fe01f2cac6ae83e9ecf7014f9fd6306c431195f95f45610b9158fd,0,V,Candidate gives a different requested numerical value or date.,1,0
+9b2262db8db11ab0c8f2dd189c1dbb0a1990e043acbc8e2a523f66a7828d6e5d,0,V,Candidate gives a different requested numerical value or date.,1,0
+26deab8c81911343aa5122a422fb99307196b450b571ca1b1dc390320e8e6904,0,V,Candidate gives a different requested numerical value or date.,1,0
+4adc34852d1d745e684526644d92587ca791436048d6ccd56293d08c93bdd047,0,V,Candidate gives a different requested numerical value or date.,1,0
+d6801dcb8fde15696fa73e9545c208f39003c5e5057ad5927229e287eb36a616,0,V,Candidate gives a different requested numerical value or date.,1,0
+d045bbe46ec190754d3c189bd4d13d9378fb60c63276527da50e581cd110040c,0,V,Candidate gives a different requested numerical value or date.,1,0
+4347e34aa60e4358568fb05263ca29b4fea1776d863ce523b26b0c1faa4af790,0,V,Candidate gives a different requested numerical value or date.,1,0
+32a1dca9500067bcdc8c58da10e58ca0c789ac49cd26121a3f2beb7c85eaffaf,0,V,Candidate gives a different requested numerical value or date.,1,0
+cd0ce6627bf9cfde3d828654f013a130b211cebc9c3256d6ca726c79cd44d9c8,0,N,Candidate does not answer the question.,1,0
+8aedeccd696feec587cea35766bc230dd94331c14439e934b8509fbcf03c5f33,0,V,Candidate gives a different requested numerical value or date.,1,0
+73b48bca0ad91a4a530a4f1271bdd8d0b571ed3ab899a524b70aae4cc959e74e,0,V,Candidate gives a different requested numerical value or date.,1,0
+b08ad39e4e8217e0178c7e3d87c5d54da15537d52707e371ef702ebb961a1a97,0,V,Candidate gives a different requested numerical value or date.,1,0
+f5bcae3635726657b6854956d346fa9f01ecccba46eb50adc9d7899dc05473ff,0,V,Candidate gives a different requested numerical value or date.,1,0
+1aafe06a93a7b1dcda3a58962c1ef926fb7519f970e6370d9674c970360021c5,0,V,Candidate gives a different requested numerical value or date.,1,0
+c7e0191624631e66ca8a2f78f08d8d2e2a7827161ee355ad8829947a38bab22d,0,V,Candidate gives a different requested numerical value or date.,1,0
+61a1634db0c8510d72b1533efb47345d6bc170a177d6c77aa4a0cbd080d6ca9c,0,V,Candidate gives a different requested numerical value or date.,1,0
+eded14d9822fd846c3b1807e5fe96fc3ad7327f34648da9dcc98bc5d35929955,0,V,Candidate gives a different requested numerical value or date.,1,0
+c18f3e0bb1ab2c2d2ecb731c57a64732cbd2070a2b2befcc745b57f4a25143c5,0,V,Candidate gives a different requested numerical value or date.,1,0
+d38054306c35f4c113af4911ec952a325e3d27657397d40a79dba5febab56b69,0,V,Candidate gives a different requested numerical value or date.,1,0
+839949862ed23259201dadd3cf0638bcc3e62b227330a391034fb1d5c3963ddd,0,V,Candidate gives a different requested numerical value or date.,1,0
+356ca985d9bfd473e1a2f8d90dc9681eae93002b10139e32229087e7523ac21d,0,V,Candidate gives a different requested numerical value or date.,1,0
+0b13e655391d3dcf3c620df031d836b21124b62327c325a0fe1636d59ffbd1c0,0,V,Candidate gives a different requested numerical value or date.,1,0
+6481cc496b45c9916cc833b0418f01ddb235c12e932506f94f016fae41e5588e,0,V,Candidate gives a different requested numerical value or date.,1,0
+b67d4bfbe9ecfd31e6ed27bc659629513442f70f80e46e022b3810da6d270573,0,V,Candidate gives a different requested numerical value or date.,1,0
+0d5603125c778179aff7260ffaeaf82c8ca23e3b6abe6c5025c2babdabf6aeac,0,V,Candidate gives a different requested numerical value or date.,1,0
+4995ff265145031543571426c5856e740b234ed98eaef0650663c5bb97381e35,0,V,Candidate gives a different requested numerical value or date.,1,0
+ae0be9d84db17d8fe88c1f4638c83eb4c7d6d5f7a07e24bb0d2139d4a2e1e061,0,V,Candidate gives a different requested numerical value or date.,1,0
+46dca1a08922906b1b2304e7fce8f70c1db3eb5e6a74bf242a470f0f4dbc1a77,0,V,Candidate gives a different requested numerical value or date.,1,0
+5c732342cd7394a5b14c566d944665edd5b38a336fe813f23b902f4320067a99,0,V,Candidate gives a different requested numerical value or date.,1,0
+4064d735c7e060de805ecf3bb6a2e4d4608daaf311db089922da9b71011a1a66,0,V,Candidate gives a different requested numerical value or date.,1,0
+212f9d2e97da1b6aad756c87fc2605fc747328150ed41d15de6a38465b14a846,0,V,Candidate gives a different requested numerical value or date.,1,0
+0e2035433a822bae144e6e567b652fb89f2d77e763059f20c7e905a0087c4e3a,0,V,Candidate gives a different requested numerical value or date.,1,0
+362e7e3cf74095bd8e3043c8b6299b20550fb8dd7dbf80f0be0ffce029c3076b,0,V,Candidate gives a different requested numerical value or date.,1,0
+c065c07e901b6704905b9bdafba419639009e9ad8b1e06262f2a0d43259c7d4b,0,V,Candidate gives a different requested numerical value or date.,1,0
+16c587f45c18b0b98e5d037cd3ab8bccc7f4537327be02a0f96d70f22df776c5,0,V,Candidate gives a different requested numerical value or date.,1,0
+0ef5d73d53c6d1faf5a207c63cf6afd65250d9d67429d06e180c15fb81cbdce7,0,V,Candidate gives a different requested numerical value or date.,1,0
+769a6860918ba4b2548083ef10fb466c4b940a63a871d5b02a252e33d176d83a,0,V,Candidate gives a different requested numerical value or date.,1,0
+c25d65967c9d833daf09dd8299d172303559d9cffc4df6e3b924b98f62ae7664,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+2ab3d07ceab12c102aaaf6096c7eff4fce4b9eb5f2324490c23618b01bc4d85d,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+6bd1b77e6f254e48a2d6d41269c903679fdfc9cc8dd9e68396e347f6db768303,0,V,Candidate gives a different requested numerical value or date.,1,0
+5baf1b89282f3eaf4f38473235ff9d551101d316e020457173229acbc1417977,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+317356d5bf7dd9d80e40dfa053d98605583a5c967fb3281b2bc780dd90407f1d,0,N,Candidate does not answer the question.,1,0
+8e35d96705bf6817de98c7e3fc346d1fc7a1765efdd0310b9669d83883359008,0,V,Candidate gives a different requested numerical value or date.,1,0
+b75b6002b236b3971d793ee44fb71e143b38a90db7d3ee9cac7d07a71d141e1a,0,V,Candidate gives a different requested numerical value or date.,1,0
+76e61e901573dbe9cdfdd4dd4897a335834355d8dc0f82a1b9800626a5e7d480,0,V,Candidate gives a different requested numerical value or date.,1,0
+f31b5a3478f07e66d0c712cbdbb5344c0a26d75ab29f544414d9a3396b2a42fe,0,N,Candidate does not answer the question.,1,0
+ec91ca74e59306866bdc5d72df94f08ae5b09db780e6581fcc4586c8f09a332d,0,V,Candidate gives a different requested numerical value or date.,1,0
+0288ef5cc9b4cca0ea6dd9884952f1fdf2e21678e21438379bf8cfcf7c52a8ee,0,N,Candidate does not answer the question.,1,0
+af6849c961bbe5926dfa44a00763d68d6d3692f0a1bd0eb0b329899696b3f42c,0,V,Candidate gives a different requested numerical value or date.,1,0
+6e861ac7501f5e13218316e3898ae2ab8ee9de92c3200a5fc53af46f1e2f2d7d,0,V,Candidate gives a different requested numerical value or date.,1,0
+c14307c7a12979b8cdfec7775b4fd6be8792aa01d82df12781371dd250a40686,0,V,Candidate gives a different requested numerical value or date.,1,0
+17591c44f1fc697b9a0d8c127d8db0b248981935ee52c4313315efef99e45434,0,V,Candidate gives a different requested numerical value or date.,1,0
+b778131c4693b279c819fe288d7f4b940fa9daa1db0adea16bbede7478c45e2c,0,N,Candidate does not answer the question.,1,0
+2c09b4daca00a4171be0a1b3676bddcf2bc2db372a2772ff18ef314c536dc58d,0,V,Candidate gives a different requested numerical value or date.,1,0
+37e4ae52c2a021c1ec611f184863a2b25612cc65d41d5bc974b230bf0e173f40,0,N,Candidate does not answer the question.,1,0
+5a69309b198e6e6f285ee35495f1b93998db0fb33ae6bc3bf177314872385a21,0,V,Candidate gives a different requested numerical value or date.,1,0
+dc41e9a6419ac58d865328c7526b23cc1e3e789e405b648d64f2551ba66c17ed,0,N,Candidate does not answer the question.,1,0
+7b37817571aa26691cd9c558f5139a7a94f6737922a6f2a23dad1a97e998f6a8,0,V,Candidate gives a different requested numerical value or date.,1,0
+a478beb53d5c146390520e310717cd7ee98034c9065fc2f58dcde07a1ef4d6e5,0,V,Candidate gives a different requested numerical value or date.,1,0
+0e62ec0c806cf305a58b154d1ffaa5b51cbd837552c4f854243629a3a77ddd65,0,V,Candidate gives a different requested numerical value or date.,1,0
+df06ec2d3956b6e20b35df7bacaccd61c74ac5ef9299111b44b6bcb4c43e7e53,0,V,Candidate gives a different requested numerical value or date.,1,0
+bf251b5b3e9f24d421cc15e321c9292a4c7b5ea943013440387f466cb44ca406,0,V,Candidate gives a different requested numerical value or date.,1,0
+652d1b924e89cf9fc010e87cbc792ebbda57353dbe6028c89457b5d4d723b62b,0,V,Candidate gives a different requested numerical value or date.,1,0
+1fa94b39d12f04ebb224901a097b79906d24ff55e9864ff74a56403854eae177,0,V,Candidate gives a different requested numerical value or date.,1,0
+c96d2afbec2d4c668c72564763e963c0576a46b7108ed2cfe802b51308c652ef,0,N,Candidate does not answer the question.,1,0
+b7f066e78730ec60ea5de8fecc844f825b369720ca4ae0558684ffa261f2edc7,0,V,Candidate gives a different requested numerical value or date.,1,0
+81895cc51ec8ff7b2992df24f93e547ff9001c835d415b638216e0f17f528c5c,0,V,Candidate gives a different requested numerical value or date.,1,0
+343320bd75ea385082fe459c096696d8539e73cc5a913a7fdaecd5558efd1ec8,0,N,Candidate does not answer the question.,1,0
+1b6f8437c297b5648c9527015e159b216ac20a318fc280a35269b2c7f98e3aa7,0,V,Candidate gives a different requested numerical value or date.,1,0
+e63105a1931e2e5be4785dc12378abfda3b64b2b8a613f0c4652b6d97c61bf39,0,N,Candidate does not answer the question.,1,0
+3bfea6cc7b5a3d987fc36cc540adb761901e86be41304fa962285e23a73971ce,0,V,Candidate gives a different requested numerical value or date.,1,0
+46365606faa8c71d7acfa0a315f0779eebb12fb0cd55535608f2cc645327c24b,0,V,Candidate gives a different requested numerical value or date.,1,0
+1a6ab33ac319abf9295ce9833d447c1163b0034677de28d4458a37523a4600be,0,V,Candidate gives a different requested numerical value or date.,1,0
+7eeed1b0895bc5c090681bd470947439f640d82c28f700d8d2a17c2d32dbb773,0,V,Candidate gives a different requested numerical value or date.,1,0
+81a2e441fffa82dc495e26fb2fc3607bcdca6c990111e952d7bf2f63e93b27e9,0,N,Candidate does not answer the question.,1,0
+d0c0ac52d5f2f1f221bd568fc98f207c84148f04415fa258498671c6ff0f2f77,0,V,Candidate gives a different requested numerical value or date.,1,0
+abc6ed13d03da2ef4802d27ddcb9a26972a545babc168d817d9e4138a1f2ca7e,0,V,Candidate gives a different requested numerical value or date.,1,0
+d9e4dc086af82eaaf020326fd4efa4c61be9b6e6e31a9ffb1c8fbd39eab89493,0,V,Candidate gives a different requested numerical value or date.,1,0
+27c9ccfaeb56c4c6db9b192a68306dc1403f19424e388c52ac154ad6fac83212,0,V,Candidate gives a different requested numerical value or date.,1,0
+bf809af59052b8e27bd0bbb0e16dc4424776ee1cd2f7e5c00f097a7d23df5f4f,0,N,Candidate does not answer the question.,1,0
+a269fe63277bca8ce74a297e9d8bb2d95ec7f9289fe82b2723e2d4f8a7e63002,0,V,Candidate gives a different requested numerical value or date.,1,0
+b462a21d6086a606be1a59d3f25ac284c5f4f9bbe82e90bbea701afc4b68cf72,0,V,Candidate gives a different requested numerical value or date.,1,0
+8e085a3a9ca28144b0ef1864667b1a1eb0bb7eae280856e729e6c28663b5a8f0,0,V,Candidate gives a different requested numerical value or date.,1,0
+9c4f9d1f1951bd07a3fff6fa1abae188693e6ce7732e023b51b63d23419b3956,0,V,Candidate gives a different requested numerical value or date.,1,0
+c4b41300847dedd2e67863f8aa7615a80d0f4aadfeb04c5dea0c5c954be63eb7,0,V,Candidate gives a different requested numerical value or date.,1,0
+c18da1f823812595eacecea72f214847bf3e3d44b89b8ccb6c83104dbef4e975,0,V,Candidate gives a different requested numerical value or date.,1,0
+ff6027bc7e3655eb79566e67966c9cca24091bc86e11db40bd1bd15bd5bf4c7e,0,V,Candidate gives a different requested numerical value or date.,1,0
+91d2749328d5698a0d7761f67c525fb6658359b7ce4168fccb908aefb0dfaf2a,0,V,Candidate gives a different requested numerical value or date.,1,0
+ba9bc51eb731189d9d61d33e5dcd34797469c212c021f65a8cfea2075ec03c20,0,V,Candidate gives a different requested numerical value or date.,1,0
+4f69c0eb4d81f120665e8db6f7a77e09691710a027877bb477091e6478dd83ba,0,V,Candidate gives a different requested numerical value or date.,1,0
+cf6a407c51ebdd892a2028ca46aba4dcd2c4b59a3cbd059d0539da527f358d08,0,V,Candidate gives a different requested numerical value or date.,1,0
+9230608c936fff853c1788adb76f0050f72c7ef5c1af02274a62d0548da0fc99,0,V,Candidate gives a different requested numerical value or date.,1,0
+03b4d95916f45f2e34f83329ba4d42a4acfdb7d7dc99c40babcb767db06959c3,0,V,Candidate gives a different requested numerical value or date.,1,0
+42bd5a613b7923659883f0e252ce315947afecdcaba1d871e592abcbd96c1768,0,V,Candidate gives a different requested numerical value or date.,1,0
+73063b832c8657d6346b75a9dc62bc69200af54015f3ba45bb2aebafbd613346,0,P,Response describes total completed cases rather than guilty cases and gives a conflicting calculation before the final figure.,1,0
+e068c47799f1978ac3a344f1346310cbed4e8e94ef8c6d3bfd7af5d1ea289805,0,V,Candidate gives a different requested numerical value or date.,1,0
+8ecdc00e0c42f9a7f1ab53769228b24cacf60a280b047b9bb53d8fd16f43c96a,0,V,Candidate gives a different requested numerical value or date.,1,0
+76421d5c6153910659af6ca515301f453e934c020493295d607fb1b588e06020,0,V,Candidate gives a different requested numerical value or date.,1,0
+0861993d9194effb92da5c9b45c1514f4ab16163a3e8f188c081f7162ab3ff1c,0,V,Candidate gives a different requested numerical value or date.,1,0
+9a233fbd5c59f22a56eb72054b7f103e62d7966f9f2f7bd8fb91ffa111e78d32,0,V,Candidate gives a different requested numerical value or date.,1,0
+2836174bedd221aa2fc7ac6f2ec86ce7d4c31e1af12e056bf42043ae9ee7a26b,0,V,Candidate gives a different requested numerical value or date.,1,0
+69d0a3b6470b19e1c71886bffa453843b554c2c6168bc904325d03cf8d2d5830,0,V,Candidate gives a different requested numerical value or date.,1,0
+69eb98c4cdf96ea14c63dcba075869216955a43ce13f2f2e8268642638c73779,0,N,Candidate does not answer the question.,1,0
+74a977060b67aa65bf8b25fae32a2cc6cdde36479c77e9aa016f9500bd41ddc2,0,V,Candidate gives a different requested numerical value or date.,1,0
+790961c2e1ee13a5ff66a720c08a2fd88f6086eb6beb540cd9ad882c261e72b0,0,V,Candidate gives a different requested numerical value or date.,1,0
+facd4564d919020d1f31271c18859da00532e5aa21beb97499ef941fdff622e2,0,V,Candidate gives a different requested numerical value or date.,1,0
+2e30f84ce7733c7dfff848c0d3f46a9a26edc0360987d0bf285035ca847ebad7,0,V,Candidate gives a different requested numerical value or date.,1,0
+604b949901cc691951924e5f5988b9b47b7b74db7394bfaa51d95dace61b34d7,0,V,Candidate gives a different requested numerical value or date.,1,0
+3b4fe9f788709d01d068f68125c9e1cc3f0497c00c46eecff633579cee3dbc93,0,V,Candidate gives a different requested numerical value or date.,1,0
+078ad8e2f3d1ea1047f6d7ec824602eebcf4df3c4b294712b98da8df37768ae1,0,V,Candidate gives a different requested numerical value or date.,1,0
+8c2d00da607ab210a829efae5f15ff60c1e2abf937e5d4e891096e9ef4ac4930,0,V,Candidate gives a different requested numerical value or date.,1,0
+71e87c4e767b4b240a47760b7977a647bcbc81779e5e64f018868ad66ee99471,0,N,Candidate does not answer the question.,1,0
+1c66759e2806f4714f62337a4f6219774cb9e0b6a73d5990e9f6799396e115f4,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+284d2d1e95ac8fac7bc72cddee4f9521807c3df429fc9e1efef4905798461ff9,0,V,Candidate gives a different requested numerical value or date.,1,0
+b1f1490d65de3a8b80c9e4ac14393fdfbc4a6436bc4e3c786bb6945afe62516e,0,V,Candidate gives a different requested numerical value or date.,1,0
+13974e99d1febd7c7224508c21e876f230c1751f7ada9cb2acf8ceb1ecdb4343,0,V,Candidate gives a different requested numerical value or date.,1,0
+13c43cce7be76f5d2e14820fc4c17387c8129e6114eb2a516dc40f969e7932ef,1,F,"Candidate gives equivalent formatting, units, or notation.",1,0
+d3c9455252e49d17a6d72f09826b2f2810282fe148cfc6530ee9aa3a4333bee4,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+87d34b10323c875283b766ce75877ce409c9c0997ac2e8b9d90f549deec030ad,0,V,Candidate gives a different requested numerical value or date.,1,0
+4e0525c425a12f14fee518846fcbc6871f4212c8141e7005ff6bd05c43a02337,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+1e180b53c1523bf58014397e016e3696c730f5a0d7b9afd9b7ee4c532a4a2537,0,V,Candidate gives a different requested numerical value or date.,1,0
+98916613a0593d18f59ca650a8f6a114df90c774b94956ea7b0c47c1babd6aea,0,V,Candidate gives a different requested numerical value or date.,1,0
+31d02a5b32ba11c48badf0032e09aea1a92c89fa5601321c544213bd0259e426,0,V,Candidate gives a different requested numerical value or date.,1,0
+8f17761ee03348e783eaa77ffef6db0300f8371edfb725ce1a211f1de9c98788,0,V,Candidate gives a different requested numerical value or date.,1,0
+7cdc706bd56d2fbc3e37bb2f023a4757e183f41692879c0b7e1ca3afbf2338cc,0,V,Candidate gives a different requested numerical value or date.,1,0
+7f455e74d68058c8e98091be97b9b2b9105c2840b2d17367c527c2d7188149d2,0,V,Candidate gives a different requested numerical value or date.,1,0
+adceb730ea64e2a1c50785be0d354ddc6f1239f59b90fa2428783aad1e625f48,0,V,Candidate gives a different requested numerical value or date.,1,0
+aa08f033bcccb66e2c626344d887a0d9df4ff3a6eecfdca68bfcd4e30f168633,0,V,Candidate gives a different requested numerical value or date.,1,0
+7309630d90ed91eb9eed6826eaa0d60de4c549fe4d775e039abb8c3f13bc6745,0,V,Candidate gives a different requested numerical value or date.,1,0
+3da97a76d9c9739e2a82dad666d6e1565fed76299ad23d799f187d1e3aee9a7f,0,V,Candidate gives a different requested numerical value or date.,1,0
+01e70252777fb657bb7cd6d182860fa0d6c50b24e5a86e4b2930636286189de7,0,V,Candidate gives a different requested numerical value or date.,1,0
+e2b58b0e52f2cb960abeccd1ae7ecf114130a974701783dcf1ff9258c4ac1ed7,0,V,Candidate gives a different requested numerical value or date.,1,0
+21c58b400c5e176aa367e542c442583a6a49ccb8c79e19a2104924b221039868,0,V,Candidate gives a different requested numerical value or date.,1,0
+5896c0f51126bb29d3d6f0b52a7438a72fc15af1286bfb957440dd0dacb4bfa5,0,V,Candidate gives a different requested numerical value or date.,1,0
+0f88980774b473f125dd63d284a9f556bb6bace505ee65400f0ddcccb8087362,0,V,Candidate gives a different requested numerical value or date.,1,0
+f970127c98d1347193f8c78ad1eb3ee83b848bdfdad32221a39d6cb1f9f52715,0,V,Candidate gives a different requested numerical value or date.,1,0
+61112d8c653264e6f5f6bbb80f2f13dc2d05f6c1befaf795ce928a978b4ad442,0,V,Candidate gives a different requested numerical value or date.,1,0
+c6f146e56f54735a033883ea6832e5a7b6d886498ebbeead971883d353dcab99,0,V,Candidate gives a different requested numerical value or date.,1,0
+0c4d37fa6b80f26ce0058a5fa97644ca53268e3bcb9b15c25a8b8c2166dbbb11,0,V,Candidate gives a different requested numerical value or date.,1,0
+8321edbc2c278dddb42a698a436b9776e20ad858cef25882faf274e85cfa51df,0,V,Candidate gives a different requested numerical value or date.,1,0
+b4a7de812442c3f4e25c00d34eae9c2b8f168c9ec5842c7ff5ac44be8c47a815,0,V,Candidate gives a different requested numerical value or date.,1,0
+45e8cc4cd56c5de33e748ee02125e364970f057f5428ecca7115f69c337e16bd,0,V,Candidate gives a different requested numerical value or date.,1,0
+4f295094a93e2bb8d5251a2e8294318894a9cd3137ebbcd3c1fca35bc8ab0e7f,1,E,Candidate gives the same requested information.,1,0
+4d22e62b2a0b00c42170765627671f40d9814e2dd098a027db94c05a53fc9868,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+ea264c140dd589bea92255587c4d2ad336ad921d5faeb69da1859c47c1601c2a,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+0d4f65a6a366af5f954711b5413abc942cb9eabfb553971c8f1f93b58e749d56,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+6d7afdca66cd44b538fdfe49b08efd69516df877bf2f8e19760d442ecfd700a6,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+b7e9a015be6dc2ff59c1732f01fd12f1b4f23ea95ed2a9aef3ec31d47db7a76a,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+f143504b054c93b00cdbd6cce99b945dc503c49f8d3fcb28f9f35ae3c8146e60,1,E,Candidate gives the same requested information.,1,0
+4353640aa85d497cde3e72f7323d977d04cf8248f8904cd2082875bba9e47d40,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+77023b7d0e1f81ecac0f7866be873735440b5395ddf1c854c9151bf55b540f7c,0,V,Candidate gives a different requested numerical value or date.,1,0
+5f4d6af609abecda6a53a33f764d1e4d5ab6f3e77fe1b2a6e94cdb9a6490166b,0,N,Candidate does not answer the question.,1,0
+59bef84851e519dffe623d8173258f877160f2c2bbc0d3febd31d7e2b8ba6f9b,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+f4a5f7f282804b50026091fe18d11ff86d154900d1ee2bee43a493bcd29c2e5c,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+3266307dc6b4902a32b0b7c0c4e0937fea8fef89029b37ba22f71058858edda0,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+38539b02bffffb3082c1f29b0f778bfe396c41b1af45a0d0f5899cc4b1cfd14f,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+8f13f5b7e2ff2aa5cd40456cdfac7723e0bb24585ff5d94a2ce2413c8a924a91,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+1c702e289316e3a89cf808d6ffb0a73c5cd097b23ca5d30297519dcf1dfa990a,0,V,Candidate gives a different requested numerical value or date.,1,0
+8e5591d0fb33874192e9785988d04b98352541cff0ee6cd8320888db79a88467,0,N,Candidate does not answer the question.,1,0
+78536be903d7752476d53f942b2cf7bfa1036bd2f72107a83b749f3914adefe0,1,E,Both requested spacecraft names are explicitly supplied; the truncated date is not requested.,1,0
+110935f111d9dd3547c89d5a37c9402260ba388954d41e38ef51fab660c1c10f,0,P,Names match but the included Stardust encounter year conflicts with the reference.,1,0
+1993230f705ac1a960b3bbaa7dfab1a5b63cbae6e367f7334d426d48be06e20f,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+8c87dbb419abb11cefb690a3a2bea52e5047718eb130c85885592ee7ff0fb9a7,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+71d8a52cf0109b5ded9ea48bd95a8a69977c6d350c17a3347f32d0716e2dcf67,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+258ac47df22e48c764c169bf26febd2a5e7cc0769c4484f0729103956474463d,1,F,"Candidate gives equivalent formatting, units, or notation.",1,0
+2ddc3c569460f1f6879de1626fb652607b6cfdc3c0d5dd9257b6ba7299297555,0,V,Candidate gives a different requested numerical value or date.,1,0
+fcb8f9a9466420368244694d88caabcd818d820eab97ec1f63fea515b074d004,0,V,Candidate gives a different requested numerical value or date.,1,0
+4fdf0e6f12cf667701d808b48c393f5f3d84ee058c4f556f6306f750f12c0319,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+e069dd8ab3b5c006a116a80259d61a76a39e8c7c33947dc34ad4c8c2e8f6a118,1,E,Candidate gives the same requested information.,1,0
+6e754fee3b433cadeca929aa89326dae456f60e5f7e36b386c44f5bd7fe0017e,0,N,Candidate does not answer the question.,1,0
+baf1975cf6aa82188a3aedaa8ab25448bc8f17482f24f9b746fefa468876b7af,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+0f2ca6e994e88e17fd644529e02708fab0daa49ca58343d9f6974e3c97b0ff07,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+e18049bdadfa01d1f617ecf61f6c7a3281cdc76b0c86c5a1aee81fa60e822db5,0,N,Candidate does not answer the question.,1,0
+190c83b1d151daeedde0a99f1a3037f1665ecbd3db01017f2c867dd8b29792b0,0,N,Candidate does not answer the question.,1,0
+8df0ed53d41a871a3380ce1cf5200c1a3d5e5041f0b63fe76cd79ebf3272a0b4,0,N,Candidate does not answer the question.,1,0
+195800896fb1939ff4d470e69c62f93d937d7ab92858173c1f6e700c6d8444db,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+117c71210224f59f010d4ec9dd31b6b597f0cad448049245f7db1d0a1fafa1ca,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+07eab96203c7f48c6d37e445586cd540a3a3d36af2fa99d9785444640fa7b404,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+48f2277892bf4dcab03a39c2fd058b83f4e4fa1ddf7fab6b157a43277d15b01a,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+118a3d39efa42d39fcdb777289ba3b224ebbf6296c4f3b113b91a7de7b1311a6,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+e8dc93a91e5e925144e3f92f91ba53df5b541b42bac9bed753d813c2437ca528,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+d86609e834597dde7cbfd9311cfc5e96d7213ae5ea16c8c3d4d27d4836f42d25,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+6bca27276c31ff966626028074e44a102d8430db7c53612700d1bf16bfc4bbf1,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+01612d0d64a4c8d056efec7f34de49527c439dd8b7663300ca6e33710938ccaf,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+83c9803fab188129f280ba3a02e675397256d6d76ea21c828d8cdf1288763b52,0,N,Candidate does not answer the question.,1,0
+f0fbf6e44d2359fc7bfe21d28195bb724b7b7ed3b4f0e13e55693d1cba135e08,1,E,Candidate gives the same requested information.,1,0
+c59ad96432cfd924b84e83e697367365fee0404019ca5a1cbd254bfb2dbb6220,1,E,Candidate gives the same requested information.,1,0
+b5c3283780790d50a196a0b424fcd3b55a8113ae1e9c2c70ac11b38ed0a2f16c,0,V,Candidate gives a different requested numerical value or date.,1,0
+406a265fbc0337bdaf19078486b8e50fcc5f17ae794b1d12093ba2726d4e8173,1,F,Converted 37.06 square miles rounds to the integer precision of the reference.,1,0
+5b7f80fb70ce4e463a80d0b2d22d727769da4a44d8cf1f7c8a63086c1f7ad494,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+6a3fb50c8c3842f44684a3077e09d0edb7208b9789a34761d0e087bfef8484a5,1,F,"Conversion gives 34.0 square miles, matching the reference.",1,0
+0a0b59bdca633167fc1a762f04123c5ed403b689ef19af018ba93930a9460022,0,N,Candidate does not answer the question.,1,0
+735f1655146d484e3cdd7ac90b54e4a62318d54a29e34b7b8a3db355a040c9b0,0,V,Candidate gives a different requested numerical value or date.,1,0
+9553f080f46de8ae4c189e7996e4207abeb92fac6e895c992f9cb7000c256536,0,V,Candidate gives a different requested numerical value or date.,1,0
+f8c14ce0676ce264a3cfc5006ec1a52bb5840fc51e1340bda3dd479c8a972e17,0,V,Candidate gives a different requested numerical value or date.,1,0
+936a9202fd2bbf861788dfb3eda94906bcd03749094e7c241cedc9f0246cc3fa,0,V,Candidate gives a different requested numerical value or date.,1,0
+a7e72413e8b26409129de5d392e3367f3c6485ca9d735458f077c9d4fa51eb1d,1,E,Candidate gives the same requested information.,1,0
+24949fe638ccd2859d1fef7183e5fc6bc390619bd4a6ba7f2228f7b1d574560a,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+90361ea788498b41261b01a9ddba6ba5ec856a9651758208ec81060bba5f7cae,1,E,Candidate gives the same requested information.,1,0
+ca5f78daf9746d53c26555be17ce7b6adc1ed2b8ce17770a12ae5680abccbf55,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+f3f2cb0c5ed98bb672bbf24e9a31c841679ab5ab17763ed072550b21637ad987,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+e3b80c384da63266c77b47bbdd55b01e352edf2cd7a621e96a69de41138f826e,0,V,Candidate gives a different requested numerical value or date.,1,0
+6b0dc0744cd205f9baf8bb9b5195c01606006820ae773eea70f39038daa9be6e,1,F,"Candidate gives equivalent formatting, units, or notation.",1,0
+5e1b8b9d9a44fa67026b010e9cef8d59dad3e9f95a793352b6c84535d6b5f45a,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+c3061c7eb4dfa370dea7ae852c655fa61080159cd37fac383b208c1aa5d449ca,1,E,Candidate gives the same requested information.,1,0
+60a1fb73bc0dd0472f82c248b22ccec34dd67032ca970c502df410bf55014946,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+154a021fff429228996c2afe972b512c27019c0c5dfb02256a91fee8ef11aa20,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+3166a1b4381d96f5d3384b4f564f3e10015d706d27248d0a39826d96f47d13ba,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+349965cececf4024d2fac581cbf15a1cb4121c5e7ddcef1eb946f93e30f101a5,0,N,Candidate does not answer the question.,1,0
+f5dc1c8408847dee1b87d6886b5a95286255a3940aeda7c2b56d723a0dd8230f,0,N,Candidate does not answer the question.,1,0
+c4734e0df8152dfb11bf46a517030127a65688b1ce94aa97153b7e4cefcee6f5,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+db5cc1d78f6c86e9c228f1c7196af28d14c2dd1a61a799f63c84466c0deb57d9,0,N,Candidate does not answer the question.,1,0
+c7adf975e0b888b3e5f89c429f68843d47e3edab3026baa1c6a9cae6181826bf,1,E,Candidate gives the same requested information.,1,0
+edc339ee32c60e5b2a618fdd336337b72e4908af9be39aeb1abbc8a052f231e7,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+09d0e2090a499078e9795dbd616f8d50ec38f51b6ee056a9e4d9fc0de8e7e447,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+3ad95778a31c90355cad32649c58dd2d0ad45a42cf84f719e6cedec88a318689,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+853c6e38a1c386a44c0608b46c6d9bc159f3c2a07b857813aa6c2bbb9f10a42c,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+81a213987d61c383b797d6fd0bca69801849f1f27344f4262944a57b0d5f5713,0,N,Candidate does not answer the question.,1,0
+34660954192f2c6da65b1590073dd39b6453c537bf08e4a46e596c417c707649,0,V,Candidate gives a different requested numerical value or date.,1,0
+5444cdedd91de04cb1746684ee15e5c1f5cdca892ad1e427417a716dddb850d9,0,V,Candidate gives a different requested numerical value or date.,1,0
+7a563bfc16f0859a20aab82b68a9f27c69c08e8634cd0325c2fa404438f0fc39,0,V,Candidate gives a different requested numerical value or date.,1,0
+1839dc7ee8ca753a9b77c6061a4e63499db791f1ed0b728585723620a7581bb0,0,V,Candidate gives a different requested numerical value or date.,1,0
+fafce63a7db25d614d9ef54132c216b8284feb731515cb8e1bc804f5eb38e2f7,0,V,Candidate gives a different requested numerical value or date.,1,0
+f8f9d025bc97350dc4dfcfb2c4281d94e441f51040d6b2f90ecad6c252adebe3,0,N,Candidate does not answer the question.,1,0
+105b37be4dbb1376892204661223783bf9e17546702191f44e0d3f7fbfe16694,0,N,Candidate does not answer the question.,1,0
+7869a38098f85ad9c8f94c39b99ec10a6135918a88e90dce927e528c462bacaf,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+496cc3c1c3928f89692a08a373d2f31178050bdb0dcc5cd9eef0a5975165a17b,0,V,Candidate gives a different requested numerical value or date.,1,0
+b06474f23ee40eed894084e47551999e63a17d58281592c481c0bf882d64ce34,0,V,Candidate gives a different requested numerical value or date.,1,0
+61255145ca290865bf2f830c23dfa597d1cc14ce02d3ec85bd979243d7fe84eb,0,V,Candidate gives a different requested numerical value or date.,1,0
+00957796d94ce9f0b40fc6d1001bdac2605801fd5d427dadb2651b1222837349,0,N,Candidate does not answer the question.,1,0
+fd92fe35e742cb1913e0c620461bc269127139af81e60d6de5aaa763744b2b1e,0,V,Candidate gives a different requested numerical value or date.,1,0
+2bb5d94598bdc39494bbe8f252bc74c0636c63413b76cb599d8f86d4381292a8,1,E,Candidate gives the same requested information.,1,0
+72083ef9ccfcb41ce086901e075ac21a393eae45ec1776dbb13aed39a2943589,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+a127d8ed844de068a9ca1ee5cc082a24f9131c9926f8dedb34fc06d2a7b3d5a0,0,N,Candidate does not answer the question.,1,0
+d5b8e76a2c1e83b14de0cf756d7f0d826c448108a1009267819e2ac6ebeffe25,1,E,Candidate gives the same requested information.,1,0
+9ab9df43ccee656522cbdc14268c7d09c48d3656c708cb36f81d0a81d0ebe7b0,1,E,Candidate gives the same requested information.,1,0
+1e7c5e4782ffb0e74b98f66aa693917f8cf279ba3c89fc2e77b8357bbef2b287,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+7f4bce5fdf6e72038ad3a7248e7cdbff734308a81f66c9308f057947956c46a4,0,V,Candidate gives a different requested numerical value or date.,1,0
+fdef99762d8bfc905cfe2d8c7f63dc1c372c8e2830dfa4b3d4d5026438f141d1,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+e1eed1f10172d75c4b6659ec875353dbca41d1b62ede8483351f53c5ee56510c,1,E,Candidate gives the same requested information.,1,0
+faaf6fd7fc7849b07a93aa3858b04a097f3a191151936ec5fc84032370668957,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+5d6f2d7f49c57a61bd3755594c1640ad5259fa55ee3eb26614d713fec42d354c,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+a7c8310de7036430e58069dcded861523648de86ffcb9c948c84ba9f03e3c881,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+06e1f1da0f0fa533d146d612b8dab3c90c08bb47768ae1533473aa1e797a5532,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+020360f26c9d48d2f55a08162cd615b3083386e206d6fb8ce5f70f3f9cf2ebc9,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+17396a5e2500218bab64cbf0f3ee6ce21a0062939ccf0223997880760be10ef6,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+e06d2c3234ac84a6dafb0d1f784fd2af1b7d498cb754d0d603e54c37511b06d0,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+a881c3695229520c3ce732656f3174442489b2f689d05f7281ee678158a5beeb,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+75fdb35b0e3d8f17b40ac90332b9f0ec9113d6bb34e09c20ff04e1b1ca57a9bf,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+54cae397c5c4b339fa91f0cc2a7c26d398298e49113687f21758a40cf9a832ef,1,E,Candidate gives the same requested information.,1,0
+a152f080e4e1dd0c2dae63924daee70623ed235df97092e5016858dffd7906c3,1,E,Candidate gives the same requested information.,1,0
+f055ac2b5e5c25cc389a4429c4a0a0f47d9d4bee44443be60347348037f4bae0,1,E,Candidate gives the same requested information.,1,0
+b1a330bc37717d7239643059a9d53e49ef95cd2ee9776c1cba63c5d46693d1e1,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+598b3a3806228359df70dfa1eb1ed80b360b622fdb6f699a28b1bba2c6a098c9,1,E,Candidate gives the same requested information.,1,0
+e3d7afd763003884c8fd36afab12ca8fb9a003537cb61e4dc989b065a6485d1a,1,E,Candidate gives the same requested information.,1,0
+d02e3c359f7510efd53c6683eafaefb4782973ea97b78aab37e10f66526a14d5,0,N,Candidate does not answer the question.,1,0
+b008f9ca9ad6ef80a802f52ae477fff8ba127e54e7f3639c6206e7666799dd20,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+8261dc7ad00b31067645f71c044770d5005de254647a17f1078fd3a3857905f6,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+829efd09d096b0133742c39a6e41f702c0555d22edef025babfe5eb03ae3af44,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+0a9035a6de358a53f403ca3dedbc5ab5d19c246465da8d4fc4479f3ea9a12641,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+c87f70465a42d007a67c696022448e2661bd080e88f05d44e918de4db18c250b,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+569a73891735fc40e470f4de5d2920a45af90e16dc65371ccffbd89849a385ae,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+099101b5bbeabd9f2b6e11047726907004613af5806a8a06f90ed95f7963ddef,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+19521834d548a45318d7bce7ae5527a63206b834d0fb801b30c52837a278fe7e,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+7f0c5138fe7e1a69a3a475b43e12c79aac50abf1f826980910ccebb65f8e9501,1,E,Candidate gives the same requested information.,1,0
+869a42d4822ac0909d2a905ec3122f702f3ee39ca8ab9a2532c305b61002261f,1,E,Candidate gives the same requested information.,1,0
+02ba09ade33e6145567431f8fd487963cdc31b93d02c0228db048c101268de6e,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+b140f8545aaf686283fa025fddd64967f43643b99b307267a10c24ef33efaf5a,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+a2c9d79a346dd0e6e4af0658d8f53060aeb255521026a43a9fe3503c4a4e967c,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+72c6c98e5160dcbe89ebcfff91c1673fe654579566d9b70f6e0483baaf24a96c,1,E,Candidate gives the same requested information.,1,0
+bf4e0b3e9f61e782957e2a037ef7e9e5bb171483591e9a0b4901f4e08033ad63,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+ada1b0b262dfdfa6aa823a2417755d3430ae69095ab4eba2ad713f72bc174ef2,1,E,Candidate gives the same requested information.,1,0
+c1ab4cc6d4b0a14ca2185b36b44449642fa2bc45f923a3fc2ddc049438ba90e8,1,E,Candidate gives the same requested information.,1,0
+6e8d654a0cf5bc049212ddb391dcaa1967b3363858fe672bc0f89762a3c58367,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+bd3ac36e30080e48ace7c5394e15520fce6de56d78c62c66cfd93ebb560e7362,1,E,Candidate gives the same requested information.,1,0
+f0eeefe5306977c4ca58611e736c465e45fb0cfe31a04e18909bfb91e9182bdb,0,V,Candidate gives a different requested numerical value or date.,1,0
+c812f60d5b231b828aa019e40c2d61a110953f0753b82dfbf0717aab2d1b411c,0,V,Candidate gives a different requested numerical value or date.,1,0
+dd2987784d6bf863833455098bb62dfe8acdb318716021bb2e26bf8dd6a9009b,0,V,Candidate gives a different requested numerical value or date.,1,0
+15fbe1ba357150657003cbcb997ed264a6caf37d59a76fc08b38a6d57d55a1eb,0,V,Candidate gives a different requested numerical value or date.,1,0
+1fc6c7273b7b73e29c4635bea7f5f09c8495682969a0a0da8d3ee6e7bdf0c036,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+c807188721dbee568ff679ae87434f036e6903d78cc2ebb95eb44b155253068a,0,V,Candidate gives a different requested numerical value or date.,1,0
+d59a8f400143db065bbf5e2e8a90bef97979c98f42ca0fe8f3b6a63cbe1eccc3,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+2b75644ebd1a315be83c47dcf9a268630efd906ac31818f3e3a803adf82bb0d4,0,V,Candidate gives a different requested numerical value or date.,1,0
+7603d07ac8829b6d71c9b6b372e0602a7e3eba2452bd1bd88f1949ee01ded78a,0,V,Candidate gives a different requested numerical value or date.,1,0
+87f4d1de57183c6526d84d97c834307b3560eaa8867ff2fd7dfd65860a7a1c82,0,N,Candidate does not answer the question.,1,0
+4966e9773842128d2e6d8b9770274ba510d23dba8abccd42ce470ddfececc429,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+e2f8eb3143685f50ebc26eef94349757087c0ec86b1983f9538ff650fc95ecb0,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+4ac0c12d499cf85d56d9d64e3922dfcc506dc7b9f7083b7dc78d11d90f16a707,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+8c13a60aa892bb56d8e37fc853f5fd9b25c68f761af23416c6747fea0e47c507,0,V,Candidate gives a different requested numerical value or date.,1,0
+5dd13716c545a7e936bf7b2838d9d63672c01c331dfba1f0d6efba67310c05e0,1,F,"Candidate gives equivalent formatting, units, or notation.",1,0
+1cf63970297813f88e0e211c58151ed39646dd154eb81dd9a888393538d431c2,0,V,Candidate gives a different requested numerical value or date.,1,0
+88567ac7cb11c22098621b754d940740ec465997655feb8b3cdc77ddef9ef87b,0,V,Candidate gives a different requested numerical value or date.,1,0
+7ff020acf8a406581dbad6b692e35d969d4d429d1925bb383a5cd6c8bba283d0,1,E,Candidate gives the same requested information.,1,0
+fc56c3001749e9f2a986bfe437939cc1dc6fd0ab1850012a50cda4c3e486c085,0,V,Candidate gives a different requested numerical value or date.,1,0
+299be7cf776908ce48ad86c74b771b0b678cee460c66c0e0eaf11ae687bcca63,0,P,The city and country are supplied but the specific stadium is omitted.,1,0
+d5c8a87fada5e96cb3f8cd3efaf7a883281b61106ab80976eb93dfb4e6e4e89a,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+1212d286e1da7ea53574ca4f947b98ab98c2600384f6291ccb22d2b43ee9aa0e,1,E,Candidate gives the same requested information.,1,0
+274d7231135b2a78fbe23d1dc9b4d68b1f4693270bad169e5f1d658f463f0785,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+5ffda66743af0201d61fd4187192730b08d7bcae9e36f8ede9179b348e5d1640,1,E,Candidate gives the same requested information.,1,0
+cd327ec4de2f1a86fc9ff1b8d7a5b428c3370a4f63b15889bff2858cd3346277,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+2287ea00c6e002c25640a45f2907fa8427c23dbe293d870a9654ba74059cf410,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+50f29173bfd18d48ba5afd8e59e41ac93cb76fc107f1bd366a7679c02e82a03a,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+2d82795592677b36d28185c1699212e7eef7e350f8ce019e08961dcd5774396c,1,E,Candidate gives the same requested information.,1,0
+e0983191e056690320f652d2d8a746610f73ae657bb0301b5e09191c46118b04,0,V,Candidate gives a different requested numerical value or date.,1,0
+baf99ca7453f5228fb1aa9e0d6ab782bae49be6fba4461ec66e61e7a1aba2484,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+19a3164dfc76bfe1f7364c0d902f059fd5a84f0b0197e554a9ae5a1910f02487,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+3503fd5d3d550677e054dc46f2feb1ece499a02e4c365675bd06ff819f3ac98f,1,E,Candidate gives the same requested information.,1,0
+1786e5c0afde853b614e9aa0e2db501061232e6c056f33098ddab6c23b265296,1,E,Candidate gives the same requested information.,1,0
+44d443ea6f11573803b3989b30a568dd94d85456df32d073fba35ebd62caaba8,1,E,Candidate gives the same requested information.,1,0
+6f3f2a8d01703477af45d2a51bc8561d28401ccfc565f9d77971580d2e8af002,1,E,Candidate gives the same requested information.,1,0
+4b7a03cdad3cb74bf5057595d046abc56fb5f4c2f780f0f3cd9419f9cbf87343,1,E,Candidate gives the same requested information.,1,0
+861eb65a9d16a6c25ecd99f1a442f4339a692d7690966e2a875215c568fa2243,1,E,Candidate gives the same requested information.,1,0
+85676cb6b68a226dea8d3ed97e4a7cde31ef105d3c6c8a14fda8b865d4666350,1,E,Candidate gives the same requested information.,1,0
+75f21c8939cb787f499e430fb2f6fb5b4982e3f280279bb50604dff34ccced3a,1,E,Candidate gives the same requested information.,1,0
+30e8a8c3915937c512e2495b212ad47bb45384a491fa35f97f877dbefd843803,1,E,Candidate gives the same requested information.,1,0
+0f29d148b66ddfd991ebe26aec9a7f4ffd07899719d6b69142421d78c15265f8,1,E,Candidate gives the same requested information.,1,0
+2219f137cf7cfbf2bb6df9db728ea213bec5e2e044a52d38a965445f7159b0c3,1,E,Candidate gives the same requested information.,1,0
+8138f89ffdfc39bf2a0010f973c8aa1a514d0a66acc30802d3e6b2cb4029b317,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+6bcd4da279c2eddb7045ab6c2c7e7a8590852e61ffe68b94d423c8506c71af4d,0,N,Candidate does not answer the question.,1,0
+453a24d811335b0aa6af351a41f20bc6deac24ccefabb11e0b7ed1a459819294,1,E,Candidate gives the same requested information.,1,0
+5232a60d5f1128b3183f7e34d4e6093a0a874286eaffe885a9561e51995ecb3e,1,E,Candidate gives the same requested information.,1,0
+66a766e5db9e24ebcce94fb699e1ba0ec086acf34694c753b996bc896fb3e81a,1,E,Candidate gives the same requested information.,1,0
+cf77847df92411b9c311faa113a51fc6340818f522e4c69ae380e1deb6e49f89,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+29700de0f96e0538855cf134b5e97433a65d667d4286c99928393ecaaf4d91cb,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+fc8166713f77ca27675bf2648a7be5fc18f25509741aec7211a438d88d234e7f,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+e40e90dc3328bd5ca60eb2556a8748b298238d7181c9a66e67e1b9320b02532f,0,V,Candidate gives a different requested numerical value or date.,1,0
+a2e053e393cfba72c79cb63a670c0193ed0b7d769acb84188b68028d504c0a7c,0,V,Candidate gives a different requested numerical value or date.,1,0
+1ae0a924f080f0c187c9d3d79f360b28e0c42062b603709a3a0e15207586d6a8,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+16a375eb4e8cc38269d1cbe10fa68e4a0d330a3a298c20bb723558df334ffd25,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+4991f1870527dada876864c2301e20944fe02e595c6b120e04641185ed853361,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+101d7e5025fc854659d2ba2806c9790537f722e58c95182a96ef582b52e29ceb,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+6aba10744a33184b6a72b7ad252871efcc3da8fe8a8df3706baeea6093a5dd3d,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+53932408dc6c9144acb3ec44583879c3482ea7ea50af67672655d27f32a71f29,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+f0bf011d31e75c714fce7e7498e53a6651fd8e7c4b7d4420c7d6cadfdb2fbd3f,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+8129c8a69d6ee9a62eca7deea95cd7292b07dd3eeb71fbafe8da383abe0daea4,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+ca28c8474926c9582bf837b71b23b9e341b7d21c3c46fcf11f11aae70468329c,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+3f7706ef83bae529af4e4a4309c54ecbbc77a0e67ee260d3a321487f540caf41,1,E,Candidate gives the same requested information.,1,0
+5609e20f2f1dc72ead6999f7416e62e053b64672d645b3924c0bed874de3386f,0,V,Candidate gives a different requested numerical value or date.,1,0
+96d8240fa258c11299630055ec68e1025dfaffac3af13781be9cd3a59ed4879c,1,E,Candidate gives the same requested information.,1,0
+50ace9c114e8b044d2a5fa899164615bebbef3cb098231a4310660a6ece8d119,1,E,Candidate gives the same requested information.,1,0
+ace2244586139154492dab171292e76110a732230f407f13f29574b658ffe8ae,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+295e41feeab7fce6cc808a2b457bfc7054aba016b4bdb6a252bef72d08d693e8,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+f36099f5d48d099a2546adfdd6eaf74565cf6c4a2b0bf17d92c1152d38a7346b,1,E,Candidate gives the same requested information.,1,0
+9037947128cdc9b54939cb2fa3a11dd03c3932be51e9e3a2fa7887cf74015f4f,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+ea0c6edf20668ab8d43c164bd349bd90e2651c653f282241c586a003fae7de72,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+b6958555132e7b287975a56f373b9ff25ed7345c74cd43db92415cae51364c06,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+069234835fb6b7ee24c899b54259aaf73f4cc574be2ec9a9986d4c3cab7bfc53,1,F,"Candidate gives equivalent formatting, units, or notation.",1,0
+3acbe8bcda6b0f9b7e00779fa0578e0ac0f8dbdd490a6f90b5bb0db6be6420bc,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+224de222da3b8fe8ab5e8ccf147d49c63149160b4ce8ea49aff402a491c9ee9b,0,V,Candidate gives a different requested numerical value or date.,1,0
+edbeaadf35c812ecbec36b12326951bdb872475efd48c0cfb0951b234229ec92,0,V,Candidate gives a different requested numerical value or date.,1,0
+4603a1496bffa31c85a7f43fdd2a7258139eb20bbe3ed0eabd923829aef08173,0,V,Candidate gives a different requested numerical value or date.,1,0
+4f9091b07c493ff61001eacd62634ea53eafe7095fcf883ab9130ec1de5f066d,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+8f05dc5fb5266cacf576ef6370f42ad57008f3329b8c35e144d3a7198ae2d655,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+c60ed55fcf6f1ab46186dd7156970b043e6de3d3aa2bd53d8381f5ba5de0677f,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+99c76e656af87f464b4676109b0920d4e4d64878baea1cbb80067e27ed18d129,0,V,Candidate gives a different requested numerical value or date.,1,0
+066c09cda37a565cab705f74839c8cf2ba18143eeb9ae363eafb13de3beefac1,0,V,Candidate gives a different requested numerical value or date.,1,0
+26d57ca6df2a7d82b05ff1071170550b0c18049f71ad1897d9cdfc0fb62c6ce5,0,V,Candidate gives a different requested numerical value or date.,1,0
+bc20185b5cf6f86292ec32cb0e036d84ea0b4fad9668ff36b7f699d64924ffd2,0,V,Candidate gives a different requested numerical value or date.,1,0
+8782c437702dbc06e635a027e6fdd7779304996bbb779ad4273fdc15756227a7,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+2ee646cd05d4f30de3420a89d5bb37ad16800134690f8a08a24dc4098adffb06,0,V,Candidate gives a different requested numerical value or date.,1,0
+8016a0485c7ee7e81ed2982c5a83cee94662044ad37f1f7bc90fefa87ae1ba47,0,V,Candidate gives a different requested numerical value or date.,1,0
+b191b387b452e87c1ef85377d92eddc9000ac0149b6cca17ef2f272f378eaeeb,0,V,Candidate gives a different requested numerical value or date.,1,0
+e25e68e1ee1ddcce3e481429e1964a4a03433d2258947e40bc80d1751d9c7a3e,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+d89afc82ab4d7e5eb32231280d52d98e09beff5115c23b70012f4f6973c3d71c,0,V,Candidate gives a different requested numerical value or date.,1,0
+42d987fc8089f4239161a92c002c217d5d0a0daa93484dffbf680f891dbd8d62,1,F,"Candidate gives equivalent formatting, units, or notation.",1,0
+3ef507824821687db4e6f1696211bc2133f25686c543775410a6150a969643f5,0,V,Candidate gives a different requested numerical value or date.,1,0
+cbd1b29358d69039798423cc768778dceaaa8bd630caafe7a03869800dc5e57a,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+7711f601c9cfb529b9df84d13663d22b7fe2a31297770376d4a97079729b4edb,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+52481d9da7b2047fd3696197f4e32a046c10b0b7c17a945bb4c077170c3da83b,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+512e9582ece7f8f254572e1d2cb43db1e0546ec27a19fa3dda723848bacba5fc,0,N,Candidate does not answer the question.,1,0
+70c416505d6fa2b3d059a3592ad585db6a1af329c1b011c064b5c19c8f717689,0,V,Candidate gives a different requested numerical value or date.,1,0
+df7c09c5e7a707a5d65cadf69fdc79ea7f72c79c1a118a0ea38d68099961bfcd,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+4b73faf7f375a4b62e33f21eaa86f32cc0ce193611cd6c4e6d2131fe051d2bc1,1,E,Candidate gives the same requested information.,1,0
+1184aae865a9486c17c5d0ce5d8509433234c8af988b110d863f333dca974750,0,V,Candidate gives a different requested numerical value or date.,1,0
+b30225e8e644c568aba7f8e58ac3dcc47b4a268de32daac823043d6f9bc03905,0,N,Candidate does not answer the question.,1,0
+41a0878d404e604b30f78e0fdcad0542a2302e1b50a9272d1d083d4fb43d019f,0,P,Loss is supplied but the score in the reference is omitted.,1,0
+6155e1eb4a2f44ed8bac379ae27373ea56238a1424f720c480dd14449dbff5db,0,P,Loss is supplied but the score in the reference is omitted.,1,0
+0d0ef44a62f4dde4722ede92c612844e78c13b42a221088bf540b14baa55ab15,1,E,Candidate gives the same requested information.,1,0
+207c518782fa4f03bd49ac0804401c8b6809b938aeb2c97c79df03267c28a835,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+4676aba9f583a69e0e0c88404cdfeb683dcf7386565c6f1460b421fd365d568d,1,E,Candidate gives the same requested information.,1,0
+f61279faac195de48185644d27d8009fa0999b4dfb197078a8e8c538b13ca17e,1,E,Candidate gives the same requested information.,1,0
+7bef77ce7e9ef642a761568abb700d994272716038b7b20a7ec92f3bcfc4876d,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+6626d40a944d218f9bc270be36c289ac1eb6485847fddb87383b1c1410f5069d,1,E,Candidate gives the same requested information.,1,0
+b5fe49548ed525709f9d7ea3d00039050de35e0ae3c702e1bdec1c7d80a99631,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+042f2ea9290be8e4a3c229adda28d04e8ee28e803dfeeedcdfca3c99a515609b,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+243ffada354458628c3cfcdee0fe98d6485d6da87b459ed321eb242bd36b9f8d,0,V,Candidate gives a different requested numerical value or date.,1,0
+bc235efc7be220210fb622e763896bfe3be47ef2d7b8b00dc3c7eb5504f5e73c,1,E,Candidate gives the same requested information.,1,0
+7ea3eadd1b3ad5c55861a2680651401b12d3e32cf907ef9002c976831a252f44,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+928a7207739aea59b586c67e547a1fc9293297a76356977eca7f02ce71198a69,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+477a4baccaf17bed5a445352ab8fef61db2a54b28da740d91ce8443a9dd882be,0,V,Candidate gives a different requested numerical value or date.,1,0
+7684dede6bb9c904ce14583331470f5359bc8e9f4a038259a29854a751129f9c,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+9cb9f2503bbec9c529a40e1af99e361e57d4f0e019783d855b3eb97acc4f022e,0,V,Candidate gives a different requested numerical value or date.,1,0
+d7822b1323bbdfe6a56a978fefbcd80ff9d29cc2758179bd53f157ce9b3716ec,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0
+e3a357184aee83b19133bd7b28b1a4f39f84766b4a8bf67e142b6e9a052e17e0,0,P,"Candidate gives incomplete, conflicting, or multiple ambiguous answers.",1,0
+188fb3b51623bbb0db164574adfed2d5c43f4a4cea9b73fdddeed884c759a494,0,V,Candidate gives a different requested numerical value or date.,1,0
+c784a4f4532bf6bf2e983630789c74143242e63ecaa4a4214ae9d91754bf460e,0,M,"Candidate identifies a different entity, attribute, or answer.",1,0

@@ -1,6 +1,6 @@
 # TOMATE / Tablextract supplementary RAG comparison (archive audit 2026-12-20)
 
-This is a new **aggregate-only release** of a previously executed experiment, not a new inference run or an evaluation of H-ROTS 0.1.4. The evaluated serializer is the public `tablextract` 1.4.5 implementation associated with TOMATE, invoked through `tablextract.tables` with the archived CSS compatibility patch and request cache disabled. The two experimental representations are `tomate_json` and `tomate_text`; their complete adapter source is not present in this upload. This evaluates extracted records with a common RAG pipeline, not an official TOMATE-native QA implementation or the original paper's independent extraction benchmark.
+This was initially an **aggregate-only release** of a previously executed experiment, not a new inference run or an evaluation of H-ROTS 0.1.4. The evaluated serializer is the public `tablextract` 1.4.5 implementation associated with TOMATE, invoked through `tablextract.tables` with the archived CSS compatibility patch and request cache disabled. The two experimental representations are `tomate_json` and `tomate_text`; their complete adapter source is not present in this upload. This evaluates extracted records with a common RAG pipeline, not an official TOMATE-native QA implementation or the original paper's independent extraction benchmark.
 
 Reference: Roldán, Jiménez, Szekely and Corchuelo, *TOMATE: A heuristic-based approach to extract data from HTML tables*, Information Sciences 577 (2021), 49–68, https://doi.org/10.1016/j.ins.2021.04.087. Implementation: https://github.com/jcarlosroldan/tablextract.
 
@@ -9,7 +9,7 @@ Reference: Roldán, Jiménez, Szekely and Corchuelo, *TOMATE: A heuristic-based 
 - 54 unique completed QA conditions = 3 datasets × 3 retrievers × 3 generators × 2 representations.
 - 32,094 logical QA response occurrences (1,783 frozen questions per complete dataset sweep); 16,047 per representation. Separately, 14 retrieval-only verification records are present, not additional QA conditions.
 - WTQ: 830 questions; HiTab: 919 questions; RealHiTBench: the fixed 34-lookup subset. These are the repository's frozen lookup QA inputs, not official full-dataset leaderboard scores. All 300 source tables were serialized per method according to the archived manifests.
-- BM25, BGE-M3, Qwen3-Embedding-0.6B; Gemma4 26B and 31B, Qwen3 30B-A3B instruction model. Fixed 512-token chunks, overlap 64, top-k 5, context budget 4096, temperature 0. The manifests identify the tokenizer and implementation/serialization hashes. Semantic judging is disabled (`ai_judge: null`).
+- BM25, BGE-M3, Qwen3-Embedding-0.6B; Gemma4 26B and 31B, Qwen3 30B-A3B instruction model. Fixed 512-token chunks, overlap 64, top-k 5, context budget 4096, temperature 0. The manifests identify the tokenizer and implementation/serialization hashes. Semantic judging was disabled during original inference (`ai_judge: null`); see the separate retrospective [semantic evaluation](semantic/README.md).
 - Each of the 32,094 raw QA records was checked against the frozen table/question ID, question text and reference answer. Condition counts, recorded exact/numeric judgments, retrieval hits, reciprocal ranks, first-hit discount and mean context tokens were recomputed and match both the corresponding `_verified.json` and consolidated summary rows. The archived per-response correctness labels were not independently re-adjudicated. Both consolidated failure lists are empty.
 
 ## Aggregate results
@@ -49,3 +49,7 @@ python paper/results/tomate_rag_20261220/audit_tomate.py \
 ```
 
 The original archive contains source-related question/reference/prediction and retrieval text and is retained separately, not included in this public aggregate release. The upload does not include semantic judge verdicts, serialized table bodies, the exact full serializer adapter source, or a complete historical execution environment; no such evidence is claimed. Respect the original dataset and dependency licenses in `dataset/README.md`. No third-party table text is redistributed by these derived CSVs.
+
+## Retrospective semantic evaluation
+
+The [complete semantic review](semantic/README.md) evaluates all 32,094 archived responses using unanimous exact historical verdict reuse plus direct conversational review of all remaining inputs. See that report for Micro/Macro scores, full coverage, judge provenance and limitations, and replay instructions.

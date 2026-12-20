@@ -1,0 +1,14 @@
+provenance,source_kind,unique_inputs,responses,correct_responses
+historical_exact_six_field,NL-Sep direct conversational review,1898,23079,21141
+historical_exact_six_field,Qwen index deterministic correct,9,71,71
+historical_exact_six_field,Qwen index deterministic incorrect,48,115,0
+historical_exact_six_field,Qwen index historical correct,14,137,137
+historical_exact_six_field,Qwen index historical incorrect,14,81,0
+historical_exact_six_field,Qwen index question-aware correct,17,34,34
+historical_exact_six_field,Qwen index question-aware incorrect,19,39,0
+historical_exact_six_field,chatgpt_question_aware_review,79,292,254
+historical_exact_six_field,deterministic_equivalence_or_clear_mismatch,44,226,43
+historical_exact_six_field,historical_exact_triple,431,4271,3571
+historical_exact_six_field,new_direct_review,2,3,3
+historical_exact_six_field,reused_previous_verdict,51,302,27
+new_direct_conversational_review,direct conversational GPT-6.2 review,1296,3444,513

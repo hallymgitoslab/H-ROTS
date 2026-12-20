@@ -1,0 +1,3 @@
+method,responses,semantic_correct,semantic_micro_pct,new_direct_responses,semantic_dataset_macro_pct,semantic_table_macro_pct
+tomate_json,16047,12746,79.42917679317006,1858,67.58848490036445,76.75371087651789
+tomate_text,16047,13048,81.3111485012775,1586,67.50279161123073,77.55805760191726

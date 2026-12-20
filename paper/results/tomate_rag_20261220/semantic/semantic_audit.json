@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "9c9c28074facf4b229c947ca49a6c7179f70f7b328be1a32f8edace350500c65",
+  "responses": 32094,
+  "conditions": 54,
+  "unique_inputs": 3922,
+  "historical_unique": 2626,
+  "historical_responses": 28650,
+  "new_unique": 1296,
+  "new_responses": 3444,
+  "new_correct_unique": 177,
+  "new_correct_responses": 513,
+  "historical_conflicts": 10,
+  "missing": 0,
+  "judge": "Direct conversational GPT-6.2; reasoning-effort metadata not independently available; no API; historical labels preserve original provenance",
+  "direct_verdicts_sha256": "584ab99d90a06b1f1f7405afc0edee8c43a842c629f097c6347f7f652df2864e"
+}
