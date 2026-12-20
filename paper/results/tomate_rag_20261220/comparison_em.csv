@@ -1,0 +1,5 @@
+method,conditions,responses,exact_micro_pct,exact_dataset_macro_pct,source
+tomate_json,27,16047,71.93868012712656,58.797822738892016,TOMATE archived QA
+tomate_text,27,16047,74.33788247024366,60.18932115412513,TOMATE archived QA
+proposed_compact,27,16047,80.93724683741509,75.84136541900389,Historical H-ROTS V4 conditions
+proposed_fullpath,27,16047,81.90939116345734,73.31608425351894,Historical H-ROTS V4 conditions

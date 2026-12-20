@@ -63,3 +63,7 @@ The authors also acknowledge Hallym University for its support.
 ## Additional dynamic body context ablation (2026-12-09)
 
 The fresh paired ablation, reproduction instructions, full aggregate CSVs, and manuscript supplement are documented in [dynamic_ablation_20261209](results/dynamic_ablation_20261209/README.md). The separate preliminary hybrid semantic assessment must not be pooled with the manuscript's original direct-LLM scores without harmonizing the protocol.
+
+## TOMATE supplementary RAG baseline (archive audit 2026-12-20)
+
+The [TOMATE / Tablextract comparison](results/tomate_rag_20261220/README.md) adds 54 verified QA conditions (32,094 logical responses) for two extracted-record representations, the three existing frozen lookup datasets, three retrievers and three generators. The aggregate-only release includes audited condition counts, an archive provenance manifest, and an Exact Match comparison with historical H-ROTS V4; no new inference run, semantic labels or raw third-party source contexts are claimed or redistributed.
