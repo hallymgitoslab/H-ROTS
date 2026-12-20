@@ -159,6 +159,56 @@ def _infer_inherited_schema_refresh(rows, origins, row_idx, positions, inherited
     return True
 
 
+def _infer_multirow_schema_refresh(rows, origins, start):
+    """Recognize a grouped, all-TH heading bounded by actual data rows."""
+    if start == 0 or not any(c.name == "td" for c in rows[start - 1].find_all(
+            ["th", "td"], recursive=False)):
+        return None
+    first = rows[start]
+    first_cells = first.find_all(["th", "td"], recursive=False)
+    if len(first_cells) < 2 or not any(
+            process_cell_spans(c)[1] > 1 for c in first_cells):
+        return None
+    # An inherited label or data cell must not be reinterpreted as a schema.
+    if any(c is not None and c.parent is not first for c in origins[start]):
+        return None
+    stop = start
+    while stop < len(rows) and rows[stop].parent is first.parent:
+        cells = rows[stop].find_all(["th", "td"], recursive=False)
+        if not cells or not all(
+                c.name == "th"
+                and str(c.get("scope", "")).lower() in ("", "col", "colgroup")
+                and not c.find("table")
+                and (not _td_numeric_text(_clean_text(c.get_text(" ", strip=True)))
+                     or _td_period_text(_clean_text(c.get_text(" ", strip=True))))
+                for c in cells):
+            break
+        stop += 1
+    if stop - start < 2 or stop >= len(rows):
+        return None
+    following = rows[stop]
+    if following.parent is not first.parent or not any(
+            c.name == "td" for c in following.find_all(["th", "td"], recursive=False)):
+        return None
+    # Require complete aligned column coverage and no span crossing into
+    # the following body record.
+    grid = _cell_origin_grid(rows[start:stop])
+    width = len(grid[0])
+    if (width < 2 or any(any(c is None for c in row) for row in grid)
+            or any(c is None for c in origins[stop][:width])
+            or any(c is not None for c in origins[stop][width:])
+            or any(c is not None and c.parent is not following for c in origins[stop])):
+        return None
+    # A true grouped heading has at least one parent spanning distinct
+    # child cells. A repeated fully-spanned label is not evidence of depth.
+    if not any(
+            len({id(grid[-1][j]) for j, c in enumerate(grid[0]) if c is parent}) > 1
+            for parent in first_cells if process_cell_spans(parent)[1] > 1):
+        return None
+    headers = _build_header_paths_from_rows(rows[start:stop])
+    return (stop, headers) if len(headers) == width else None
+
+
 def _extract_data_with_dynamic_headers(rows: list[Tag], initial_headers: list[str], *,
                                        allow_all_th_schema_refresh: bool = True,
                                        blank_corner_row_headers: bool = False,
@@ -208,7 +258,20 @@ def _extract_data_with_dynamic_headers(rows: list[Tag], initial_headers: list[st
                          rowgroup_contexts=[rowgroup_contexts[i] for i in buffer_indices]))
             buffer_rows = []
             buffer_indices = []
+    skip_until = 0
     for row_idx, tr in enumerate(rows):
+        if row_idx < skip_until:
+            continue
+        if allow_all_th_schema_refresh:
+            multirow = _infer_multirow_schema_refresh(rows, full_origins, row_idx)
+            if multirow is not None:
+                flush_buffer()
+                skip_until, current_headers = multirow
+                current_unit = None
+                current_blank_corner_row_headers = (
+                    _has_blank_corner_header(tr)
+                    and _header_leaf(current_headers[0]) in ("COL", "COL_0"))
+                continue
         unit_text = _detect_unit_row(tr, current_headers)
         if unit_text and row_idx not in inherited_rows and row_idx + 1 < len(rows):
             flush_buffer()
@@ -290,17 +353,21 @@ def _extract_thead_only_rows(header_rows: list[Tag]) -> list[dict]:
     return result
 
 
-def _extract_data_with_headers(tbody: Tag, headers: list[str], table: Tag) -> list[dict]:
+def _extract_data_with_headers(tbody: Tag, headers: list[str], table: Tag, *,
+                               header_rows: list[Tag] | None = None,
+                               rows: list[Tag] | None = None) -> list[dict]:
     if not tbody:
         tbody = table
-    rows = _get_direct_rows(tbody, table)
-    theads = _get_direct_table_children(table, "thead")
-    first_header_row = theads[0].find("tr", recursive=False) if theads else None
+    if rows is None:
+        rows = _get_direct_rows(tbody, table)
+    if header_rows is None:
+        theads = _get_direct_table_children(table, "thead")
+        header_rows = [r for group in theads for r in group.find_all("tr", recursive=False)]
+    first_header_row = header_rows[0] if header_rows else None
     # A full-width trailing THEAD row may be the first section label rather
     # than another column-header level. If the body has the same structural
     # section marker, keep the shared column schema and replace the section
     # label on transition instead of retaining a stale header suffix.
-    header_rows = [r for group in theads for r in group.find_all("tr", recursive=False)]
     if header_rows and not any(
         _clean_text(cell.get_text(" ", strip=True)) or cell.find(True)
         for row in rows for cell in row.find_all(["td", "th"], recursive=False)

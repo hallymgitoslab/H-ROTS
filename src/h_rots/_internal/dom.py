@@ -32,6 +32,40 @@ def _get_direct_rows(container: Tag, owner_table: Tag) -> list[Tag]:
     return rows
 
 
+def _split_explicit_header_sections(table: Tag) -> list[tuple[list[Tag], list[Tag]]]:
+    """Find new THEAD blocks after body data, preserving DOM order.
+
+    Consecutive THEADs without intervening data remain one multi-level
+    header. Return no sections for a table without a real transition.
+    """
+    sections = []
+    header_rows = []
+    body_rows = []
+    has_data = False
+    for child in table.find_all(["thead", "tbody", "tr"], recursive=False):
+        if child.name == "thead":
+            if has_data:
+                if not header_rows:
+                    # Preserve the existing fallback for data before its
+                    # first explicit header.
+                    return []
+                sections.append((header_rows, body_rows))
+                header_rows, body_rows = [], []
+                has_data = False
+            header_rows.extend(child.find_all("tr", recursive=False))
+            continue
+        rows = [child] if child.name == "tr" else _get_direct_rows(child, table)
+        body_rows.extend(rows)
+        has_data = has_data or any(
+            _clean_text(cell.get_text(" ", strip=True)) or cell.find(True)
+            for row in rows
+            for cell in row.find_all(["th", "td"], recursive=False)
+        )
+    if sections:
+        sections.append((header_rows, body_rows))
+    return sections
+
+
 def _extract_caption_text(table: Tag) -> str:
     caption = table.find("caption", recursive=False)
     if not caption:
