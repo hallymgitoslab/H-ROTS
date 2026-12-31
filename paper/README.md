@@ -1,10 +1,4 @@
-# H-ROTS paper validation tools
-
-These scripts read the existing local experiment and dataset files. They do not rewrite the parser, historical outputs, datasets or the main repository. Generated results/configuration remain under `paper/rs`, `paper/variants`, and `paper/*.json` (local configs ignored).
-
-## Research status
-
-The manuscript and detailed findings will be announced after acceptance, when disclosure is appropriate. The following instructions describe local validation tools.
+# H-ROTS Experiments
 
 ## CPU
 
@@ -38,27 +32,6 @@ python3 paper/run_gpu.py > paper/rs/gpu.log 2>&1
 Local scripts tested with the uploaded 2026-11-28 parser snapshot and synthetic fixtures D/E/G, hash match smoke, bootstrap and blind agreement. Real 300-table inputs, raw 26B answers/contexts, local runner and GPU server were not available in the review environment. No real experiment results are asserted by these tools. Python dependencies: beautifulsoup4; tiktoken for tokens; GPU ablations additionally require the existing repository evaluator dependencies (BM25/BGE-M3, etc.).
 
 Optional separate semantic judge (explicit paid API opt-in): `python3 paper/judge_new.py --qa paper/rs/cross_model/qa.jsonl --judge-model gpt-4.1-2025-04-14 --out cross_model_judged --confirm-api`. Use the same judge protocol on both historical and new comparison groups before claiming semantic cross-model differences; otherwise report new EM/numeric independently. Do not call the API if source-data terms prohibit it.
-
-## Project contributors
-
-| GitHub | Role |
-| --- | --- |
-| [@hallymgitoslab](https://github.com/hallymgitoslab) | Lead Developer |
-| [@hero707](https://github.com/hero707) | Project Support |
-| [@Iamjunseok](https://github.com/Iamjunseok) | Development Support |
-| [@waitinghm-creator](https://github.com/waitinghm-creator) | Development Support |
-
-These are project contribution roles, not a declaration of manuscript authorship or author contributions.
-
-## License
-
-The original H-ROTS software and original project documentation are licensed under the [Apache License 2.0](../LICENSE) (SPDX: Apache-2.0). Third-party datasets, source tables, materials, and dependencies retain their original licenses and applicable use and redistribution conditions. This license does not grant additional rights to those materials. See [dataset/README.md](../dataset/README.md) for source-data rights.
-
-## Acknowledgments (지원 및 사사)
-
-본 과제(결과물)는 2026년도 교육부 및 강원특별자치도의 재원으로 강원앵커센터의 지원을 받아 수행된 지역성장 인재양성체계(앵커) 글로컬대학 30의 결과입니다.(2026-ANCHOR-10-009)
-
-The authors also acknowledge Hallym University for its support.
 
 ## Additional dynamic body context ablation (2026-12-09)
 
